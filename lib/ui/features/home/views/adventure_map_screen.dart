@@ -408,14 +408,17 @@ class _AdventureMapScreenState extends State<AdventureMapScreen> {
 
         // 2. FOUR MATH ISLANDS
         Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(
-              '🏝️ Pick a Math Island',
-              style: GoogleFonts.fredoka(
-                fontSize: 22,
-                fontWeight: FontWeight.w700,
-                color: headingColor,
+            Expanded(
+              child: Text(
+                '🏝️ Pick a Math Island',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: GoogleFonts.fredoka(
+                  fontSize: 21,
+                  fontWeight: FontWeight.w700,
+                  color: headingColor,
+                ),
               ),
             ),
             if (vm.selectedOperation != 'all')
@@ -702,16 +705,20 @@ class _AdventureMapScreenState extends State<AdventureMapScreen> {
             child: Column(
               children: [
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text(
-                      '🎒 Star Backpack',
-                      style: GoogleFonts.fredoka(
-                        fontSize: 14,
-                        fontWeight: FontWeight.w700,
-                        color: const Color(0xFF1E293B),
+                    Expanded(
+                      child: Text(
+                        '🎒 Star Backpack',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: GoogleFonts.fredoka(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w700,
+                          color: const Color(0xFF1E293B),
+                        ),
                       ),
                     ),
+                    const SizedBox(width: 8),
                     Text(
                       '⭐ ${vm.progress.totalStars} / $totalPossible',
                       style: GoogleFonts.nunito(

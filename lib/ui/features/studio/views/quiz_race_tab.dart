@@ -250,16 +250,20 @@ class _QuizRaceTabState extends State<QuizRaceTab> {
           child: Column(
             children: [
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    'Question ${_qIdx + 1} / ${_questions.length}',
-                    style: GoogleFonts.fredoka(
-                      fontSize: 14,
-                      fontWeight: FontWeight.w700,
-                      color: const Color(0xFF64748B),
+                  Expanded(
+                    child: Text(
+                      'Question ${_qIdx + 1} / ${_questions.length}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: GoogleFonts.fredoka(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w700,
+                        color: const Color(0xFF64748B),
+                      ),
                     ),
                   ),
+                  const SizedBox(width: 8),
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                     decoration: BoxDecoration(
@@ -267,9 +271,9 @@ class _QuizRaceTabState extends State<QuizRaceTab> {
                       borderRadius: BorderRadius.circular(14),
                     ),
                     child: Text(
-                      '⏱️ ${_elapsedSec}s  •  ✅ $_correctCount',
+                      '⏱️ ${_elapsedSec}s • ✅ $_correctCount',
                       style: GoogleFonts.fredoka(
-                        fontSize: 13.5,
+                        fontSize: 13,
                         fontWeight: FontWeight.w700,
                         color: const Color(0xFFB45309),
                       ),

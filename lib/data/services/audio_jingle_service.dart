@@ -41,9 +41,10 @@ const List<JingleStyleInfo> kJingleStyles = [
 /// Event-only sound & jingle service (no continuous background music!).
 /// Synthesizes crisp 16-bit PCM WAV chimes directly in memory.
 class AudioJingleService {
-  AudioJingleService() : _player = AudioPlayer();
+  AudioJingleService();
 
-  final AudioPlayer _player;
+  AudioPlayer? _player;
+  AudioPlayer get _engine => _player ??= AudioPlayer();
   bool _soundEnabled = true;
   bool _jinglesEnabled = true;
   String _style = 'adventure';
@@ -116,8 +117,8 @@ class AudioJingleService {
         key,
         () => _synthesizeWav(freqs, noteSeconds, wave, volume),
       );
-      await _player.stop();
-      await _player.play(BytesSource(bytes));
+      await _engine.stop();
+      await _engine.play(BytesSource(bytes));
     } catch (_) {
       // Ignore audio errors in tests or muted emulators.
     }

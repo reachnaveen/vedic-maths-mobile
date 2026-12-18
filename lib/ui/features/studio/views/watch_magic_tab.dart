@@ -168,23 +168,27 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
             children: [
               // Stage Header
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFFEDE9FE),
-                      borderRadius: BorderRadius.circular(16),
-                    ),
-                    child: Text(
-                      'Step ${_stepIdx + 1} of ${_walkthrough.length}',
-                      style: GoogleFonts.fredoka(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700,
-                        color: const Color(0xFF6D28D9),
+                  Flexible(
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFEDE9FE),
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      child: Text(
+                        'Step ${_stepIdx + 1} of ${_walkthrough.length}',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: GoogleFonts.fredoka(
+                          fontSize: 13,
+                          fontWeight: FontWeight.w700,
+                          color: const Color(0xFF6D28D9),
+                        ),
                       ),
                     ),
                   ),
+                  const Spacer(),
                   GestureDetector(
                     onTap: () {
                       final next = !voiceOn;

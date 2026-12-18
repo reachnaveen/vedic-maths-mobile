@@ -58,9 +58,10 @@ VoicePersona getVoicePersonaById(String id) {
 }
 
 class SpeechService {
-  SpeechService() : _tts = FlutterTts();
+  SpeechService();
 
-  final FlutterTts _tts;
+  FlutterTts? _tts;
+  FlutterTts get _engine => _tts ??= FlutterTts();
   bool _enabled = true;
   String _personaId = 'pip';
 
@@ -76,11 +77,11 @@ class SpeechService {
 
     final persona = getVoicePersonaById(overridePersonaId ?? _personaId);
     try {
-      await _tts.stop();
-      await _tts.setLanguage('en-US');
-      await _tts.setPitch(persona.pitch);
-      await _tts.setSpeechRate(persona.rate);
-      await _tts.speak(clean);
+      await _engine.stop();
+      await _engine.setLanguage('en-US');
+      await _engine.setPitch(persona.pitch);
+      await _engine.setSpeechRate(persona.rate);
+      await _engine.speak(clean);
     } catch (_) {
       // Gracefully ignore when TTS engine is unavailable (e.g., widget tests).
     }
@@ -93,7 +94,7 @@ class SpeechService {
 
   Future<void> stop() async {
     try {
-      await _tts.stop();
+      await _tts?.stop();
     } catch (_) {
       // Ignore on unsupported platforms.
     }
