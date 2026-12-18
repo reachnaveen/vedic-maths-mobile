@@ -1,0 +1,233 @@
+{
+  "id": "ch13-m3",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "÷9 Flash Trick",
+  "methodName": "BONUS: SHORTCUT FOR DIVISION BY 9",
+  "subtitle": "First digit = answer, sum of digits = remainder! Instant magic!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "⚡",
+    "name": "Divide-by-9 Flash"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g3-shortcut-division-by-9.json",
+  "kidIntro": "Check out the coolest division trick in math: for 42 ÷ 9, the FIRST digit (4) is the answer, and the SUM of the digits (4+2 = 6) is the remainder: 4 r6!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Grab the First Digit",
+      "description": "The tens digit is your starting quotient!",
+      "tip": "In 42 ÷ 9, quotient starts at 4!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add the Two Digits for Remainder",
+      "description": "Add both digits together — that is your remainder!",
+      "tip": "4 + 2 = 6 → 4 r6! Done in HALF a second!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "If Sum ≥ 9, Bump Up by 1!",
+      "description": "If the digit sum is 9 or more (like 65: 6+5=11), add 1 to the quotient and subtract 9 from the remainder!",
+      "tip": "65 ÷ 9 → 6 r11 → 7 r2!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "42 ÷ 9",
+      "answer": "4 r6",
+      "visual": {
+        "mode": "div-by-9",
+        "dividend": "42",
+        "divisor": 9,
+        "tensDigit": 4,
+        "onesDigit": 2,
+        "quotient": "4",
+        "remainder": "6",
+        "steps": [
+          {
+            "chunk": "Tens",
+            "q": "4",
+            "r": "",
+            "note": "First digit = Quotient (4)"
+          },
+          {
+            "chunk": "Sum",
+            "q": "4",
+            "r": "6",
+            "note": "4 + 2 = 6 = Remainder!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Instant ÷9 trick on 42 ÷ 9!",
+        "First digit is 4 → Quotient = 4.",
+        "Add both digits: 4 + 2 = 6 → Remainder = 6.",
+        "Answer: 4 r6! (Check: 4×9 + 6 = 42!)"
+      ],
+      "dragChallenge": {
+        "instruction": "Use the instant ÷9 trick on 42 ÷ 9!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Quotient (1st digit)",
+            "expected": "4",
+            "zoneHint": "Tens digit of 42"
+          },
+          {
+            "id": "rem",
+            "label": "Remainder (4 + 2)",
+            "expected": "6",
+            "zoneHint": "Sum of digits"
+          }
+        ],
+        "tiles": [
+          "4",
+          "6",
+          "2",
+          "5",
+          "3"
+        ],
+        "celebration": "Flash speed! 42 ÷ 9 = 4 r6!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "65 ÷ 9",
+      "answer": "7 r2",
+      "visual": {
+        "mode": "div-by-9",
+        "dividend": "65",
+        "divisor": 9,
+        "tensDigit": 6,
+        "onesDigit": 5,
+        "quotient": "7",
+        "remainder": "2",
+        "steps": [
+          {
+            "chunk": "Start",
+            "q": "6",
+            "r": "11",
+            "note": "First digit 6, sum 6+5=11"
+          },
+          {
+            "chunk": "Carry 9",
+            "q": "7",
+            "r": "2",
+            "note": "11 ≥ 9 → Q+1=7, 11-9=2!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Try 65 ÷ 9 with the ÷9 shortcut!",
+        "First digit = 6; sum = 6 + 5 = 11.",
+        "Since 11 ≥ 9, bump quotient 6 → 7 and subtract 9 from 11 → 2!",
+        "Answer: 7 r2!"
+      ],
+      "dragChallenge": {
+        "instruction": "6 + 5 = 11 (≥ 9) — adjust to finish 65 ÷ 9!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Adjusted Quotient",
+            "expected": "7",
+            "zoneHint": "6 + 1"
+          },
+          {
+            "id": "rem",
+            "label": "Adjusted Remainder",
+            "expected": "2",
+            "zoneHint": "11 - 9"
+          }
+        ],
+        "tiles": [
+          "7",
+          "2",
+          "6",
+          "5",
+          "11"
+        ],
+        "celebration": "Lightning fast! 65 ÷ 9 = 7 r2!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "25 ÷ 9",
+      "answer": "2 r7",
+      "acceptedAnswers": [
+        "2 r7",
+        "2r7"
+      ],
+      "hint": "First digit 2, sum 2+5=7 → 2 r7.",
+      "solutionSteps": [
+        "Quotient = 2.",
+        "Remainder = 2 + 5 = 7 → 2 r7."
+      ],
+      "targetSeconds": 5
+    },
+    {
+      "id": "ty-2",
+      "question": "61 ÷ 9",
+      "answer": "6 r7",
+      "acceptedAnswers": [
+        "6 r7",
+        "6r7"
+      ],
+      "hint": "First digit 6, sum 6+1=7 → 6 r7.",
+      "solutionSteps": [
+        "Quotient = 6.",
+        "Remainder = 6 + 1 = 7 → 6 r7."
+      ],
+      "targetSeconds": 5
+    },
+    {
+      "id": "ty-3",
+      "question": "34 ÷ 9",
+      "answer": "3 r7",
+      "acceptedAnswers": [
+        "3 r7",
+        "3r7"
+      ],
+      "hint": "First digit 3, sum 3+4=7 → 3 r7.",
+      "solutionSteps": [
+        "Quotient = 3.",
+        "Remainder = 3 + 4 = 7 → 3 r7."
+      ],
+      "targetSeconds": 5
+    },
+    {
+      "id": "ty-4",
+      "question": "75 ÷ 9",
+      "answer": "8 r3",
+      "acceptedAnswers": [
+        "8 r3",
+        "8r3"
+      ],
+      "hint": "7+5=12 → bump 7 to 8, 12-9=3 → 8 r3.",
+      "solutionSteps": [
+        "7 r12 → 8 r3."
+      ],
+      "targetSeconds": 7
+    },
+    {
+      "id": "ty-5",
+      "question": "82 ÷ 9",
+      "answer": "9 r1",
+      "acceptedAnswers": [
+        "9 r1",
+        "9r1"
+      ],
+      "hint": "8+2=10 → bump 8 to 9, 10-9=1 → 9 r1.",
+      "solutionSteps": [
+        "8 r10 → 9 r1."
+      ],
+      "targetSeconds": 7
+    }
+  ]
+}

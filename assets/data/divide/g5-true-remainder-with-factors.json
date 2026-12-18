@@ -1,0 +1,148 @@
+{
+  "id": "ch14-m2",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "True Remainders",
+  "methodName": "FINDING THE TRUE REMAINDER WITH FACTORS",
+  "subtitle": "Combine both step remainders with the magic formula: (first divisor × second remainder) + first remainder!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🧩",
+    "name": "Remainder Sleuth"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g5-true-remainder-with-factors.json",
+  "kidIntro": "When factor division leaves remainders at BOTH steps, don’t panic! Combine them into the TRUE remainder with one neat formula!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Divide by First Factor (Keep r1)",
+      "description": "Divide by the first factor and note remainder r1.",
+      "tip": "34,567 ÷ 6 = 5,761 r1."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Divide by Second Factor (Keep r2)",
+      "description": "Divide the new quotient by the second factor and note remainder r2.",
+      "tip": "5,761 ÷ 6 = 960 r1."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Calculate the True Remainder!",
+      "description": "True Remainder = (first divisor × second remainder) + first remainder!",
+      "tip": "(6 × 1) + 1 = 7 → 960 r7!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "34,567 ÷ 36",
+      "answer": "960 r7",
+      "visual": {
+        "mode": "factor-div",
+        "dividend": "34567",
+        "divisor": 36,
+        "factor1": 6,
+        "factor2": 6,
+        "midQuotient": "5761",
+        "r1": 1,
+        "r2": 1,
+        "quotient": "960",
+        "remainder": "7",
+        "steps": [
+          {
+            "chunk": "÷ 6 (step 1)",
+            "q": "5761",
+            "r": "1",
+            "note": "r1 = 1"
+          },
+          {
+            "chunk": "÷ 6 (step 2)",
+            "q": "960",
+            "r": "1",
+            "note": "r2 = 1"
+          },
+          {
+            "chunk": "True Rem",
+            "q": "960",
+            "r": "7",
+            "note": "(6 × 1) + 1 = 7!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divide 34,567 ÷ 36 using factors 6 and 6.",
+        "Step 1: 34,567 ÷ 6 = 5,761 r1.",
+        "Step 2: 5,761 ÷ 6 = 960 r1.",
+        "True remainder: (first divisor 6 × r2 1) + r1 1 = 7 → 960 r7!"
+      ],
+      "dragChallenge": {
+        "instruction": "Find the quotient and TRUE remainder for 34,567 ÷ 36!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Step 1 (÷6)",
+            "expected": "5761",
+            "zoneHint": "34,567 ÷ 6 (r1)"
+          },
+          {
+            "id": "s1",
+            "label": "Step 2 (÷6)",
+            "expected": "960",
+            "zoneHint": "5,761 ÷ 6 (r1)"
+          },
+          {
+            "id": "rem",
+            "label": "True Remainder",
+            "expected": "7",
+            "zoneHint": "(6 × 1) + 1"
+          }
+        ],
+        "tiles": [
+          "5761",
+          "960",
+          "7",
+          "2",
+          "6"
+        ],
+        "celebration": "True remainder mastered! 960 r7!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "2,345 ÷ 36 (with true remainder)",
+      "answer": "65 r5",
+      "acceptedAnswers": [
+        "65 r5",
+        "65r5"
+      ],
+      "hint": "÷6 → 390 r5; ÷6 → 65 r0. True rem = (6×0) + 5 = 5.",
+      "solutionSteps": [
+        "2,345 ÷ 6 = 390 r5.",
+        "390 ÷ 6 = 65 r0.",
+        "True remainder = (6×0) + 5 = 5 → 65 r5."
+      ],
+      "targetSeconds": 15
+    },
+    {
+      "id": "ty-2",
+      "question": "2,713 ÷ 25 (with true remainder)",
+      "answer": "108 r13",
+      "acceptedAnswers": [
+        "108 r13",
+        "108r13"
+      ],
+      "hint": "÷5 → 542 r3; ÷5 → 108 r2. True rem = (5×2) + 3 = 13.",
+      "solutionSteps": [
+        "2,713 ÷ 5 = 542 r3.",
+        "542 ÷ 5 = 108 r2.",
+        "True remainder = (5×2) + 3 = 13 → 108 r13."
+      ],
+      "targetSeconds": 15
+    }
+  ]
+}

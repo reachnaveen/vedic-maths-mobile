@@ -1,0 +1,134 @@
+{
+  "id": "ch12-m3",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "subtract",
+  "operationLabel": "Subtract",
+  "topic": "Subtract from 10",
+  "methodName": "EASY WRITTEN SUBTRACTION (SUBTRACT FROM 10)",
+  "subtitle": "When the bottom digit is bigger, subtract it from 10 and ADD the top digit!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "✍️",
+    "name": "Column Master"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/subtract/g4-easy-written-subtraction.json",
+  "kidIntro": "Hate subtracting 15 - 7 or 16 - 9? Never do it again! Just subtract the bottom digit from 10, then ADD the top digit, and carry 1 to the next bottom digit!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Compare Column Digits",
+      "description": "Work right to left. If the top digit is bigger, subtract normally!",
+      "tip": "If top < bottom, use the 10-complement trick!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Subtract Bottom from 10, Add Top",
+      "description": "For 5 - 7: 10 - 7 = 3, then 3 + 5 = 8! Write 8 and carry 1 to the next bottom digit.",
+      "tip": "Only ever subtract from 10 — super easy!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Carry 1 to Next Bottom Digit",
+      "description": "Bump the next bottom digit up by 1 and repeat across the columns!",
+      "tip": "In 8,265 - 3,897: ones 8 (c1), tens 6 (c1), hundreds 3 (c1), thousands 8-4=4 → 4,368!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "8,265 - 3,897",
+      "answer": "4368",
+      "visual": {
+        "mode": "written-sub",
+        "original": 8265,
+        "subtrahend": 3897,
+        "rounded": 10,
+        "adjust": 1,
+        "stepA": "Ones: (10-7)+5=8 (c1) | Tens: (10-10)+6=6 (c1)",
+        "stepB": "Hundreds: (10-9)+2=3 (c1) | Thousands: 8-4=4",
+        "expression": "4,368",
+        "finalAnswer": 4368
+      },
+      "walkthrough": [
+        "Subtract 8,265 - 3,897 right-to-left using Subtract-from-10!",
+        "Ones (5-7): (10-7)+5 = 8, carry 1 to bottom 9 → 10.",
+        "Tens (6-10): (10-10)+6 = 6, carry 1 to bottom 8 → 9.",
+        "Hundreds (2-9): (10-9)+2 = 3, carry 1 to 3 → 4. Thousands: 8-4 = 4 → 4,368!"
+      ],
+      "dragChallenge": {
+        "instruction": "Build the digits of 8,265 - 3,897 using the Subtract-from-10 trick!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Thousands (8 - 4)",
+            "expected": "4",
+            "zoneHint": "3 + carry 1 = 4"
+          },
+          {
+            "id": "partA",
+            "label": "Hundreds (10-9+2)",
+            "expected": "3",
+            "zoneHint": "1 + 2"
+          },
+          {
+            "id": "partB",
+            "label": "Tens (10-10+6)",
+            "expected": "6",
+            "zoneHint": "0 + 6"
+          },
+          {
+            "id": "final",
+            "label": "Ones (10-7+5)",
+            "expected": "8",
+            "zoneHint": "3 + 5"
+          }
+        ],
+        "tiles": [
+          "4",
+          "3",
+          "6",
+          "8",
+          "5",
+          "2"
+        ],
+        "celebration": "Clean columns! 8,265 - 3,897 = 4,368!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "7,325 - 4,568",
+      "answer": "2757",
+      "hint": "Ones: 10-8+5=7(c1); Tens: 10-7+2=5(c1); Hund: 10-6+3=7(c1); Thou: 7-5=2.",
+      "solutionSteps": [
+        "Ones: (10-8)+5 = 7, carry 1.",
+        "Tens: (10-7)+2 = 5, carry 1.",
+        "Hundreds: (10-6)+3 = 7, carry 1.",
+        "Thousands: 7 - 5 = 2 → 2,757."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "2757"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "5,417 - 3,179",
+      "answer": "2238",
+      "hint": "Ones: 10-9+7=8(c1); Tens: 10-8+1=3(c1); Hund: 4-2=2; Thou: 5-3=2.",
+      "solutionSteps": [
+        "Ones: (10-9)+7 = 8, carry 1.",
+        "Tens: (10-8)+1 = 3, carry 1.",
+        "Hundreds: 4 - 2 = 2.",
+        "Thousands: 5 - 3 = 2 → 2,238."
+      ],
+      "targetSeconds": 14,
+      "acceptedAnswers": [
+        "2238"
+      ]
+    }
+  ]
+}

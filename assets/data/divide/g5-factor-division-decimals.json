@@ -1,0 +1,170 @@
+{
+  "id": "ch14-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Decimal Division",
+  "methodName": "FACTOR DIVISION WITH DECIMALS & ROUNDING",
+  "subtitle": "Keep dividing past the decimal point for super accurate decimal answers!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🎯",
+    "name": "Decimal Precisionist"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g5-factor-division-decimals.json",
+  "kidIntro": "Want a decimal answer instead of a remainder? Just keep carrying zeros past the decimal point on BOTH factor steps — even easier than remainders!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Pick the Easier Factor First",
+      "description": "For ÷28 (4 × 7), divide by 4 first because dividing by 4 makes neat decimals (.25, .5, .75)!",
+      "tip": "1,486 ÷ 4 = 371.5!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Divide the Decimal by the Second Factor",
+      "description": "Now do short division by 7 — line up the decimal point!",
+      "tip": "371.5 ÷ 7 = 53.071..."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Round to 2 Decimal Places",
+      "description": "Look at the 3rd decimal digit: 5 or more rounds up, 4 or less stays!",
+      "tip": "53.071 → 53.07!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "1,486 ÷ 28 (2 d.p.)",
+      "answer": "53.07",
+      "visual": {
+        "mode": "factor-div",
+        "dividend": "1486",
+        "divisor": 28,
+        "factor1": 4,
+        "factor2": 7,
+        "midQuotient": "371.5",
+        "quotient": "53.07",
+        "remainder": "0",
+        "steps": [
+          {
+            "chunk": "Split 28",
+            "q": "4 × 7",
+            "r": "",
+            "note": "Divide by 4 first!"
+          },
+          {
+            "chunk": "÷ 4",
+            "q": "371.5",
+            "r": "",
+            "note": "1,486 ÷ 4 = 371.5"
+          },
+          {
+            "chunk": "÷ 7",
+            "q": "53.07",
+            "r": "",
+            "note": "371.5 ÷ 7 = 53.071 → 53.07!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divide 1,486 ÷ 28 to 2 decimal places using 4 × 7!",
+        "Step 1: 1,486 ÷ 4 = 371.5 (exact!).",
+        "Step 2: 371.5 ÷ 7 = 53.071...",
+        "Round to 2 decimal places: 53.07!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 1,486 ÷ 28 using factors 4 and 7!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Easier factor first",
+            "expected": "4",
+            "zoneHint": "28 = 4 × 7"
+          },
+          {
+            "id": "s1",
+            "label": "1,486 ÷ 4",
+            "expected": "371.5",
+            "zoneHint": "Neat .5 decimal!"
+          },
+          {
+            "id": "s2",
+            "label": "371.5 ÷ 7 (2 d.p.)",
+            "expected": "53.07",
+            "zoneHint": "Final rounded answer"
+          }
+        ],
+        "tiles": [
+          "4",
+          "371.5",
+          "53.07",
+          "53.7",
+          "372.5"
+        ],
+        "celebration": "Bullseye precision! 53.07!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "4,166 ÷ 42 (round to 2 d.p.)",
+      "answer": "99.19",
+      "hint": "42 = 6 × 7: ÷6 = 694.333...; ÷7 = 99.190 → 99.19.",
+      "solutionSteps": [
+        "4,166 ÷ 6 = 694.333...",
+        "694.333 ÷ 7 = 99.190 → 99.19."
+      ],
+      "targetSeconds": 20,
+      "acceptedAnswers": [
+        "99.19"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "2,545 ÷ 35 (round to 2 d.p.)",
+      "answer": "72.71",
+      "hint": "Double both: 5,090 ÷ 70 = 509 ÷ 7 = 72.714 → 72.71.",
+      "solutionSteps": [
+        "Double both → 5,090 ÷ 70 = 509 ÷ 7.",
+        "509 ÷ 7 = 72.714 → 72.71."
+      ],
+      "targetSeconds": 18,
+      "acceptedAnswers": [
+        "72.71"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "4,213 ÷ 27 (round to 2 d.p.)",
+      "answer": "156.04",
+      "hint": "27 = 3 × 9: ÷3 = 1,404.333...; ÷9 = 156.037 → 156.04.",
+      "solutionSteps": [
+        "4,213 ÷ 3 = 1,404.333...",
+        "1,404.333 ÷ 9 = 156.037 → 156.04."
+      ],
+      "targetSeconds": 20,
+      "acceptedAnswers": [
+        "156.04"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "7,817 ÷ 36 (round to 2 d.p.)",
+      "answer": "217.14",
+      "hint": "36 = 4 × 9: ÷4 = 1,954.25; ÷9 = 217.138 → 217.14.",
+      "solutionSteps": [
+        "7,817 ÷ 4 = 1,954.25.",
+        "1,954.25 ÷ 9 = 217.138 → 217.14."
+      ],
+      "targetSeconds": 20,
+      "acceptedAnswers": [
+        "217.14"
+      ]
+    }
+  ]
+}

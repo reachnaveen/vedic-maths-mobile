@@ -1,0 +1,162 @@
+{
+  "id": "bonus-m2",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Percentages",
+  "methodName": "EASY PERCENTAGES",
+  "subtitle": "Find 10% (hop 1 dot left) and 1% (hop 2 dots left) to compute ANY percentage fast!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "💯",
+    "name": "Percent Pro"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/multiply/g6-easy-percentages.json",
+  "kidIntro": "Percent just means \"out of 100\"! Find 10% by hopping the decimal 1 spot left — then double it for 20%, triple it for 30%, or halve it for 5%!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "10% = Hop Decimal 1 Left",
+      "description": "10% of $58 is $5.80! 10% of 2,500 is 250!",
+      "tip": "1% = Hop decimal 2 spots left (1% of 485 is 4.85)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Build Any Percent from 10% & 1%",
+      "description": "Want 30% of $58? Just triple 10%: 3 × $5.80 = $17.40!",
+      "tip": "Want 23% of 485? Do (20% = 97) + (3% = 14.55) = 111.55!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Score as a Percentage",
+      "description": "Got 32 out of 58 on a test? Divide 32 ÷ 58 × 100 = 55.17%!",
+      "tip": "Multiply the top by 100 first (3,200 ÷ 58)!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "30% of $58",
+      "answer": "$17.40",
+      "visual": {
+        "mode": "percent",
+        "original": 58,
+        "percent": 30,
+        "rounded": 5.8,
+        "adjust": 3,
+        "stepA": "10% of 58 = 5.80",
+        "stepB": "3 × 5.80 = 17.40",
+        "expression": "3 × (10% of 58)",
+        "finalAnswer": 17.4
+      },
+      "walkthrough": [
+        "Find 30% of $58 in two quick hops!",
+        "Step 1: Find 10% by hopping the decimal 1 left → $5.80.",
+        "Step 2: 30% is three 10%s → 3 × $5.80 = (3×$6 - 3×$0.20) = $17.40!",
+        "Answer: $17.40!"
+      ],
+      "dragChallenge": {
+        "instruction": "Find 30% of 58 using the 10% building block!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "10% of 58",
+            "expected": "5.8",
+            "zoneHint": "Hop 1 left"
+          },
+          {
+            "id": "partA",
+            "label": "Multiply 10% by",
+            "expected": "3",
+            "zoneHint": "30% = 3 × 10%"
+          },
+          {
+            "id": "partB",
+            "label": "3 × 6 minus",
+            "expected": "0.6",
+            "zoneHint": "3 × 0.2"
+          },
+          {
+            "id": "final",
+            "label": "30% of 58",
+            "expected": "17.4",
+            "zoneHint": "18 - 0.6"
+          }
+        ],
+        "tiles": [
+          "5.8",
+          "3",
+          "0.6",
+          "17.4",
+          "16.4",
+          "58"
+        ],
+        "celebration": "Shopping discount pro! 30% of $58 = $17.40!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "20% of 2,500",
+      "answer": "500",
+      "hint": "10% = 250; double it = 500!",
+      "solutionSteps": [
+        "10% of 2,500 = 250.",
+        "20% = 2 × 250 = 500."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "500"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "30% of 58",
+      "answer": "17.4",
+      "acceptedAnswers": [
+        "17.4",
+        "17.40",
+        "$17.40"
+      ],
+      "hint": "10% = 5.8; 3 × 5.8 = 17.4.",
+      "solutionSteps": [
+        "10% = 5.8.",
+        "3 × 5.8 = 17.4."
+      ],
+      "targetSeconds": 8
+    },
+    {
+      "id": "ty-3",
+      "question": "23% of 485",
+      "answer": "111.55",
+      "hint": "20% = 97; 3% = 3 × 4.85 = 14.55; 97 + 14.55 = 111.55.",
+      "solutionSteps": [
+        "10% = 48.5 → 20% = 97.",
+        "1% = 4.85 → 3% = 14.55.",
+        "97 + 14.55 = 111.55."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "111.55"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "32 out of 58 as a percentage (round to 2 d.p.)",
+      "answer": "55.17%",
+      "acceptedAnswers": [
+        "55.17%",
+        "55.17"
+      ],
+      "hint": "3,200 ÷ 58 = 55.172... → 55.17%.",
+      "solutionSteps": [
+        "32 / 58 × 100 = 3,200 ÷ 58.",
+        "= 55.17%."
+      ],
+      "targetSeconds": 18
+    }
+  ]
+}

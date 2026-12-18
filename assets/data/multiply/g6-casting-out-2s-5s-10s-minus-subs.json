@@ -1,0 +1,146 @@
+{
+  "id": "ch17-m2",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Speed Checks",
+  "methodName": "CASTING OUT 2s, 5s, 10s & MINUS SUBSTITUTES",
+  "subtitle": "Spot the right multiple-choice answer in 2 seconds using last-digit checks and minus substitutes!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "⚡",
+    "name": "Speed Inspector"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/multiply/g6-casting-out-2s-5s-10s-minus-subs.json",
+  "kidIntro": "Super test-taking superpower! Check the LAST digit (casting out 10s), check even/odd (casting out 2s), and use tiny MINUS substitutes (-1 instead of 8, -2 instead of 7)!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Last-Digit Check (Cast Out 10s)",
+      "description": "The last digit of a product MUST match the product of the factors’ last digits!",
+      "tip": "34 × 72: 4 × 2 = 8, so the answer MUST end in 8!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Even/Odd & Five Check",
+      "description": "Even × Anything = Even! Multiple of 5 ends in 0 or 5!",
+      "tip": "Instantly cross out wrong multiple-choice options!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Minus Substitute Trick",
+      "description": "Instead of 8 use -1 (8-9), and instead of 7 use -2 (7-9)!",
+      "tip": "7 × 8 = 56: (-2) × (-1) = +2, and 5 + 6 = 11 → 2!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Minus Subs: 7 × 8 = 56",
+      "answer": "(-2) × (-1) = 2 = 2 (Correct)",
+      "visual": {
+        "operation": "×",
+        "leftNum": "7 (sub -2)",
+        "rightNum": "8 (sub -1)",
+        "claimedAnswer": "56",
+        "leftSub": -2,
+        "rightSub": -1,
+        "combinedSub": 2,
+        "answerSub": 2,
+        "isCorrect": true,
+        "castPairs": []
+      },
+      "walkthrough": [
+        "Shrink big digits 7 and 8 into tiny minus substitutes!",
+        "7 is 2 below 9 (-2). 8 is 1 below 9 (-1).",
+        "Multiply: (-2) × (-1) = +2!",
+        "Check 56: 5 + 6 = 11 → 1 + 1 = 2! Instant match!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use tiny Minus Substitutes to verify 7 × 8 = 56!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Minus sub for 7",
+            "expected": "-2",
+            "zoneHint": "7 - 9"
+          },
+          {
+            "id": "rightSub",
+            "label": "Minus sub for 8",
+            "expected": "-1",
+            "zoneHint": "8 - 9"
+          },
+          {
+            "id": "combinedSub",
+            "label": "(-2) × (-1)",
+            "expected": "2",
+            "zoneHint": "Minus × Minus = +"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 56",
+            "expected": "2",
+            "zoneHint": "5 + 6 = 11 → ?"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-1",
+          "2",
+          "2",
+          "-3",
+          "5"
+        ],
+        "celebration": "Minus-sub master! (-2)×(-1) = 2!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Which MUST be 34 × 72? (A: 2446, B: 2448, C: 2445, D: 2438)",
+      "answer": "2448",
+      "acceptedAnswers": [
+        "2448",
+        "b",
+        "2,448"
+      ],
+      "hint": "Last digit 4×2=8 (rules out A, C). Cast out 9s: 34→7, 72→0 → product sub MUST be 0! 2+4+4+8=18→0!",
+      "solutionSteps": [
+        "Last digit: 4 × 2 = 8 (eliminates A and C).",
+        "72 → 7+2=9 → 0, so answer digits must sum to multiple of 9.",
+        "2+4+4+8 = 18 → 0! Answer: 2,448 (B)!"
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-2",
+      "question": "What is the minus substitute of 8 (relative to 9)?",
+      "answer": "-1",
+      "hint": "8 is 1 below 9 → -1.",
+      "solutionSteps": [
+        "8 - 9 = -1."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "-1"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "What must the last digit of 67 × 89 be?",
+      "answer": "3",
+      "hint": "7 × 9 = 63 → ends in 3!",
+      "solutionSteps": [
+        "Last digits: 7 × 9 = 63 → last digit is 3."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "3"
+      ]
+    }
+  ]
+}

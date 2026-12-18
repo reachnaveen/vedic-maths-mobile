@@ -1,0 +1,248 @@
+{
+  "id": "ch08-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Big ×11",
+  "methodName": "LARGER NUMBERS × 11 (+ CHECK)",
+  "subtitle": "Put a 0 in front and add every digit to its right-hand neighbor!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🚂",
+    "name": "Neighbor Train"
+  },
+  "visualEngine": "multiply-11",
+  "jsonPath": "data/multiply/g4-larger-numbers-times-11.json",
+  "kidIntro": "Even a 10-digit number times 11 takes seconds! Just put a 0 in front, then add every digit to its neighbor on the right!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Put a 0 in Front",
+      "description": "Place a friendly 0 at the very front of your number.",
+      "tip": "123 becomes 0123."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Copy the Last Digit",
+      "description": "Start from the right! The last digit stays the same (it has no right neighbor).",
+      "tip": "Last digit of 0123 is 3."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Add Each Digit to Its Right Neighbor",
+      "description": "Move right-to-left, adding each digit to the neighbor on its right (carry 1 if ≥ 10).",
+      "tip": "2+3=5, 1+2=3, 0+1=1 → 1,353!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Bonus 11-Check!",
+      "description": "Add alternating digits of your answer: the two sums must be equal (or differ by 11)!",
+      "tip": "In 1,353: (1+5=6) and (3+3=6) — Verified!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "123 × 11",
+      "answer": "1353",
+      "visual": {
+        "number": "0123",
+        "digits": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "pairs": [
+          "3",
+          "2+3=5",
+          "1+2=3",
+          "0+1=1"
+        ],
+        "resultDigits": [
+          1,
+          3,
+          5,
+          3
+        ],
+        "finalAnswer": "1353",
+        "mode": "multi-digit"
+      },
+      "walkthrough": [
+        "Put a 0 in front of 123 → 0123.",
+        "Start on the right: copy 3.",
+        "Add right neighbors: 2+3=5, then 1+2=3, then 0+1=1.",
+        "Read it: 1,353! Check: 1+5 = 6 and 3+3 = 6!"
+      ],
+      "dragChallenge": {
+        "instruction": "Build 0123 × 11 by dragging each neighbor-sum digit!",
+        "slots": [
+          {
+            "id": "d0",
+            "label": "0 + 1",
+            "expected": "1",
+            "zoneHint": "Thousands"
+          },
+          {
+            "id": "d1",
+            "label": "1 + 2",
+            "expected": "3",
+            "zoneHint": "Hundreds"
+          },
+          {
+            "id": "d2",
+            "label": "2 + 3",
+            "expected": "5",
+            "zoneHint": "Tens"
+          },
+          {
+            "id": "d3",
+            "label": "Last digit",
+            "expected": "3",
+            "zoneHint": "Ones"
+          }
+        ],
+        "tiles": [
+          "1",
+          "3",
+          "5",
+          "3",
+          "4",
+          "2"
+        ],
+        "celebration": "Choo-choo! 123 × 11 = 1,353!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "471 × 11",
+      "answer": "5181",
+      "visual": {
+        "number": "0471",
+        "digits": [
+          0,
+          4,
+          7,
+          1
+        ],
+        "pairs": [
+          "1",
+          "7+1=8",
+          "4+7=11 (1, c1)",
+          "0+4+1=5"
+        ],
+        "resultDigits": [
+          5,
+          1,
+          8,
+          1
+        ],
+        "finalAnswer": "5181",
+        "mode": "multi-digit"
+      },
+      "walkthrough": [
+        "Put a 0 in front of 471 → 0471.",
+        "Copy last digit: 1. Next: 7 + 1 = 8.",
+        "Next: 4 + 7 = 11 → write 1, carry 1!",
+        "Last: 0 + 4 + carry 1 = 5 → 5,181!"
+      ],
+      "dragChallenge": {
+        "instruction": "Watch the carry as you build 0471 × 11!",
+        "slots": [
+          {
+            "id": "d0",
+            "label": "0 + 4 + carry",
+            "expected": "5",
+            "zoneHint": "Thousands"
+          },
+          {
+            "id": "d1",
+            "label": "4 + 7 = 11 →",
+            "expected": "1",
+            "zoneHint": "Hundreds (carry 1)"
+          },
+          {
+            "id": "d2",
+            "label": "7 + 1",
+            "expected": "8",
+            "zoneHint": "Tens"
+          },
+          {
+            "id": "d3",
+            "label": "Last digit",
+            "expected": "1",
+            "zoneHint": "Ones"
+          }
+        ],
+        "tiles": [
+          "5",
+          "1",
+          "8",
+          "1",
+          "4",
+          "2"
+        ],
+        "celebration": "Genius! 471 × 11 = 5,181!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "234 × 11",
+      "answer": "2574",
+      "hint": "0234 → 0+2=2, 2+3=5, 3+4=7, 4.",
+      "solutionSteps": [
+        "0234: 4, 3+4=7, 2+3=5, 0+2=2.",
+        "Answer: 2,574."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "2574"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "352 × 11",
+      "answer": "3872",
+      "hint": "0352 → 3, 3+5=8, 5+2=7, 2.",
+      "solutionSteps": [
+        "0352: 2, 5+2=7, 3+5=8, 0+3=3.",
+        "Answer: 3,872."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "3872"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "562 × 11",
+      "answer": "6182",
+      "hint": "0562 → 2, 6+2=8, 5+6=11 (carry 1), 0+5+1=6.",
+      "solutionSteps": [
+        "0562: 2, 6+2=8, 5+6=11→1 (c1), 5+1=6.",
+        "Answer: 6,182."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "6182"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "1,234 × 11",
+      "answer": "13574",
+      "hint": "01234 → 1, 1+2=3, 2+3=5, 3+4=7, 4.",
+      "solutionSteps": [
+        "01234 → 1, 3, 5, 7, 4.",
+        "Answer: 13,574."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "13574"
+      ]
+    }
+  ]
+}

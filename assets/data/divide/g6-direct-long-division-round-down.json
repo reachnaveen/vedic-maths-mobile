@@ -1,0 +1,230 @@
+{
+  "id": "ch16-m1",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Direct Division (Down)",
+  "methodName": "DIRECT LONG DIVISION (ROUNDING DOWN)",
+  "subtitle": "Split 32 into 30 and 2 — divide by 30 and subtract (2 × quotient) at each step!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🎯",
+    "name": "Direct Divider"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g6-direct-long-division-round-down.json",
+  "kidIntro": "To divide by 32 directly on ONE line, think of 32 as 30 + 2! Divide by 3 (ignoring the 2), then subtract 2 times your answer digit!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Split Divisor (32 → 30 and 2)",
+      "description": "Write 30 as your main divisor and put the 2 in a little \"adjustment\" pocket!",
+      "tip": "Always divide by 3 (the tens digit) and carry the remainder!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Divide & Bring Down",
+      "description": "For 195 ÷ 32: divide 19 by 3 = 6 with remainder 1 → tuck 1 before 5 to make 15!",
+      "tip": "Now adjust that 15 using your pocket digit 2!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Subtract (Pocket × Quotient)",
+      "description": "Multiply pocket 2 × quotient 6 = 12, and subtract from 15 → remainder 3!",
+      "tip": "195 ÷ 32 = 6 r3! (If the subtraction goes negative, just lower your quotient digit by 1!)"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "195 ÷ 32",
+      "answer": "6 r3",
+      "visual": {
+        "mode": "direct-div",
+        "dividend": "195",
+        "divisor": 32,
+        "helper": "30 (+2 pocket)",
+        "quotient": "6",
+        "remainder": "3",
+        "steps": [
+          {
+            "chunk": "19 ÷ 3",
+            "q": "6",
+            "r": "1",
+            "note": "3×6=18, carry 1 before 5 → 15"
+          },
+          {
+            "chunk": "Adjust -2×6",
+            "q": "6",
+            "r": "3",
+            "note": "15 - (2 × 6) = 15 - 12 = 3!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Split 32 into 30 (main) and 2 (subtract pocket).",
+        "Divide 19 by 3 = 6, remainder 1! Tuck 1 in front of 5 → 15.",
+        "Subtract (pocket 2 × quotient 6 = 12) from 15: 15 - 12 = 3.",
+        "Answer: 6 r3 — done in TWO tiny steps!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Direct Long Division (30 + 2) on 195 ÷ 32!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "19 ÷ 3 (Quotient)",
+            "expected": "6",
+            "zoneHint": "3 × 6 = 18"
+          },
+          {
+            "id": "s1",
+            "label": "Carried chunk",
+            "expected": "15",
+            "zoneHint": "Remainder 1 + 5"
+          },
+          {
+            "id": "s2",
+            "label": "Subtract (2 × 6)",
+            "expected": "12",
+            "zoneHint": "Pocket × Q"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "3",
+            "zoneHint": "15 - 12"
+          }
+        ],
+        "tiles": [
+          "6",
+          "15",
+          "12",
+          "3",
+          "5",
+          "18"
+        ],
+        "celebration": "Direct hit! 195 ÷ 32 = 6 r3!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "240 ÷ 32",
+      "answer": "7 r16",
+      "visual": {
+        "mode": "direct-div",
+        "dividend": "240",
+        "divisor": 32,
+        "helper": "30 (+2 pocket)",
+        "quotient": "7",
+        "remainder": "16",
+        "decimalAnswer": "7.5",
+        "steps": [
+          {
+            "chunk": "24 ÷ 3 = 8?",
+            "q": "7",
+            "r": "3",
+            "note": "8 leaves 0 - 16 (too small!), drop to 7 r3 → 30"
+          },
+          {
+            "chunk": "Adjust -2×7",
+            "q": "7",
+            "r": "16",
+            "note": "30 - (2 × 7) = 30 - 14 = 16! (7.5)"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Try 240 ÷ 32 with 30 and pocket 2!",
+        "24 ÷ 3 = 8 r0 gives 0 - 16 (negative!), so drop quotient to 7 with remainder 3 → 30.",
+        "Subtract 2 × 7 = 14 from 30: 30 - 14 = 16.",
+        "Answer: 7 r16 (which is 7 and 16/32 = 7.5)!"
+      ],
+      "dragChallenge": {
+        "instruction": "Adjust down from 8 to 7 to solve 240 ÷ 32!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Adjusted Quotient",
+            "expected": "7",
+            "zoneHint": "One less than 8"
+          },
+          {
+            "id": "s1",
+            "label": "Carried chunk",
+            "expected": "30",
+            "zoneHint": "24 - 21 = 3 → 30"
+          },
+          {
+            "id": "s2",
+            "label": "Subtract (2 × 7)",
+            "expected": "14",
+            "zoneHint": "Pocket × Q"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "16",
+            "zoneHint": "30 - 14"
+          }
+        ],
+        "tiles": [
+          "7",
+          "30",
+          "14",
+          "16",
+          "8",
+          "12"
+        ],
+        "celebration": "Awesome adjustment! 240 ÷ 32 = 7 r16 (7.5)!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "195 ÷ 32 (with remainder)",
+      "answer": "6 r3",
+      "acceptedAnswers": [
+        "6 r3",
+        "6r3"
+      ],
+      "hint": "19÷3=6 r1 → 15 - (2×6) = 3 → 6 r3.",
+      "solutionSteps": [
+        "19 ÷ 3 = 6 r1 → 15.",
+        "15 - (2 × 6) = 3 → 6 r3."
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-2",
+      "question": "430 ÷ 32 (round to 2 d.p.)",
+      "answer": "13.44",
+      "hint": "430÷32 = 13 r14 → 14/32 = 7/16 = 0.4375 → 13.44.",
+      "solutionSteps": [
+        "43÷32 = 1 r11 → 110.",
+        "110÷32 = 3 r14 → 13 r14.",
+        "14/32 = 0.4375 → 13.44."
+      ],
+      "targetSeconds": 18,
+      "acceptedAnswers": [
+        "13.44"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "224 ÷ 41 (round to 1 d.p.)",
+      "answer": "5.5",
+      "hint": "Split 41 → 40 (+1 pocket): 22÷4=5 r2 → 24 - 5 = 19 → 5 r19 ≈ 5.46 → 5.5!",
+      "solutionSteps": [
+        "22 ÷ 4 = 5 r2 → 24.",
+        "24 - (1 × 5) = 19 → 5 r19.",
+        "190 ÷ 41 ≈ 4.6 → 5.5."
+      ],
+      "targetSeconds": 16,
+      "acceptedAnswers": [
+        "5.5"
+      ]
+    }
+  ]
+}

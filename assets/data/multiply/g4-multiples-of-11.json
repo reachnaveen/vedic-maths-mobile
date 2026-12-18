@@ -1,0 +1,216 @@
+{
+  "id": "ch08-m3",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Multiples of 11",
+  "methodName": "MULTIPLYING BY MULTIPLES OF 11 (22, 33, 44)",
+  "subtitle": "Multiply by the small digit first (2, 3, 4...), then do the ×11 magic!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "👯",
+    "name": "Twin-Digit Pro"
+  },
+  "visualEngine": "multiply-11",
+  "jsonPath": "data/multiply/g4-multiples-of-11.json",
+  "kidIntro": "To multiply by 22, 33, 44, or 55, split the twin number into 2×11, 3×11, 4×11 — multiply by the easy single digit first, then ×11!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Split the Twin Number",
+      "description": "See 22 as 2 × 11, 33 as 3 × 11, 44 as 4 × 11.",
+      "tip": "17 × 22 = (17 × 2) × 11!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply by the Single Digit",
+      "description": "Do the easy small multiplication first!",
+      "tip": "17 × 2 = 34!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Apply the ×11 Split & Add Trick",
+      "description": "Now multiply your result by 11 in one second!",
+      "tip": "34 × 11 → 3 (3+4) 4 = 374!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "17 × 22",
+      "answer": "374",
+      "visual": {
+        "number": "34",
+        "digits": [
+          3,
+          4
+        ],
+        "middleSum": 7,
+        "carry": 0,
+        "resultDigits": [
+          3,
+          7,
+          4
+        ],
+        "finalAnswer": "374",
+        "mode": "two-digit",
+        "preStep": "17 × 2 = 34"
+      },
+      "walkthrough": [
+        "Split 22 into 2 × 11: so 17 × 22 = (17 × 2) × 11.",
+        "Step 1: Double 17 → 34.",
+        "Step 2: Now do 34 × 11! Split 3 _ 4, middle = 3 + 4 = 7.",
+        "Answer: 374!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 17 × 22 by doubling first, then ×11!",
+        "slots": [
+          {
+            "id": "left",
+            "label": "34 → Left digit",
+            "expected": "3",
+            "zoneHint": "17×2 = 34 → 3"
+          },
+          {
+            "id": "mid",
+            "label": "Middle (3+4)",
+            "expected": "7",
+            "zoneHint": "3 + 4"
+          },
+          {
+            "id": "right",
+            "label": "Right digit",
+            "expected": "4",
+            "zoneHint": "Last digit of 34"
+          }
+        ],
+        "tiles": [
+          "3",
+          "7",
+          "4",
+          "8",
+          "2"
+        ],
+        "celebration": "Twin-digit victory! 17 × 22 = 374!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "14 × 33",
+      "answer": "462",
+      "visual": {
+        "number": "42",
+        "digits": [
+          4,
+          2
+        ],
+        "middleSum": 6,
+        "carry": 0,
+        "resultDigits": [
+          4,
+          6,
+          2
+        ],
+        "finalAnswer": "462",
+        "mode": "two-digit",
+        "preStep": "14 × 3 = 42"
+      },
+      "walkthrough": [
+        "Split 33 into 3 × 11.",
+        "Step 1: 14 × 3 = 42.",
+        "Step 2: 42 × 11 → 4 (4+2) 2 = 462!",
+        "Done in two quick hops!"
+      ],
+      "dragChallenge": {
+        "instruction": "14 × 3 = 42 — now finish 42 × 11!",
+        "slots": [
+          {
+            "id": "left",
+            "label": "Left digit",
+            "expected": "4",
+            "zoneHint": "First digit of 42"
+          },
+          {
+            "id": "mid",
+            "label": "Middle (4+2)",
+            "expected": "6",
+            "zoneHint": "4 + 2"
+          },
+          {
+            "id": "right",
+            "label": "Right digit",
+            "expected": "2",
+            "zoneHint": "Last digit of 42"
+          }
+        ],
+        "tiles": [
+          "4",
+          "6",
+          "2",
+          "5",
+          "8"
+        ],
+        "celebration": "Awesome! 14 × 33 = 462!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "16 × 22",
+      "answer": "352",
+      "hint": "16 × 2 = 32; 32 × 11 = 352.",
+      "solutionSteps": [
+        "16 × 2 = 32.",
+        "32 × 11 = 352."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "352"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "7 × 33",
+      "answer": "231",
+      "hint": "7 × 3 = 21; 21 × 11 = 231.",
+      "solutionSteps": [
+        "7 × 3 = 21.",
+        "21 × 11 = 231."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "231"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "14 × 22",
+      "answer": "308",
+      "hint": "14 × 2 = 28; 28 × 11 = 308 (carry 1!).",
+      "solutionSteps": [
+        "14 × 2 = 28.",
+        "28 × 11: 2+8=10 → 308."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "308"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "12 × 44",
+      "answer": "528",
+      "hint": "12 × 4 = 48; 48 × 11 = 528.",
+      "solutionSteps": [
+        "12 × 4 = 48.",
+        "48 × 11: 4+8=12 → 528."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "528"
+      ]
+    }
+  ]
+}

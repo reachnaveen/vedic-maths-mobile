@@ -1,0 +1,218 @@
+{
+  "id": "ch13-m2",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Circle Division",
+  "methodName": "SIMPLE DIVISION USING CIRCLES (BY 7, 8, 9)",
+  "subtitle": "Use the reverse circle trick to divide by 7, 8, and 9 with remainders!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "⭕",
+    "name": "Circle Divider"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g3-simple-division-using-circles.json",
+  "kidIntro": "To divide a two-digit number by 7, 8, or 9, draw a circle below the divisor (how far below 10), multiply by the tens digit, and add the ones digit for your remainder!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Draw Circle Below Divisor",
+      "description": "Write how far below 10 the divisor is (9→1, 8→2, 7→3).",
+      "tip": "For 75 ÷ 9, draw circle (1) under 9."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Try the Tens Digit as Quotient",
+      "description": "Start with the tens digit of the dividend as your trial answer!",
+      "tip": "In 75, tens digit is 7 → try 7! Wait: 7 × 1 + 5 = 12 (bigger than 9!)."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Adjust if Remainder ≥ Divisor",
+      "description": "If the remainder is bigger than the divisor (12 ≥ 9), bump quotient up by 1 and subtract divisor!",
+      "tip": "Quotient 7→8; Remainder 12 - 9 = 3 → 8 r3!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "75 ÷ 9",
+      "answer": "8 r3",
+      "visual": {
+        "mode": "circle-div",
+        "dividend": "75",
+        "divisor": 9,
+        "circleVal": 1,
+        "tensDigit": 7,
+        "onesDigit": 5,
+        "rawRem": 12,
+        "quotient": "8",
+        "remainder": "3",
+        "steps": [
+          {
+            "chunk": "Circle",
+            "q": "1",
+            "r": "",
+            "note": "9 is 1 below 10"
+          },
+          {
+            "chunk": "Trial Q",
+            "q": "7",
+            "r": "12",
+            "note": "7×1 + 5 = 12 (≥ 9!)"
+          },
+          {
+            "chunk": "Adjust",
+            "q": "8",
+            "r": "3",
+            "note": "Q+1=8, 12-9=3 → 8 r3!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divide 75 ÷ 9 using circles!",
+        "9 is 1 below 10 (circle = 1). Tens digit of 75 is 7.",
+        "Multiply tens × circle + ones: (7 × 1) + 5 = 12.",
+        "12 has one more 9 in it! Bump 7 → 8, and 12 - 9 = 3 → 8 r3!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Circle Division to solve 75 ÷ 9!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Circle under 9",
+            "expected": "1",
+            "zoneHint": "10 - 9"
+          },
+          {
+            "id": "s1",
+            "label": "7×1 + 5",
+            "expected": "12",
+            "zoneHint": "Trial remainder"
+          },
+          {
+            "id": "s2",
+            "label": "Final Quotient",
+            "expected": "8",
+            "zoneHint": "7 + 1"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "3",
+            "zoneHint": "12 - 9"
+          }
+        ],
+        "tiles": [
+          "1",
+          "12",
+          "8",
+          "3",
+          "7",
+          "4"
+        ],
+        "celebration": "Circle division unlocked! 75 ÷ 9 = 8 r3!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "76 ÷ 9",
+      "answer": "8 r4",
+      "acceptedAnswers": [
+        "8 r4",
+        "8r4"
+      ],
+      "hint": "7+6=13 → +1 to 7 gives 8, 13-9=4 → 8 r4.",
+      "solutionSteps": [
+        "Circle under 9 is 1.",
+        "7×1 + 6 = 13 (one more 9).",
+        "Quotient 8, remainder 13 - 9 = 4 → 8 r4."
+      ],
+      "targetSeconds": 8
+    },
+    {
+      "id": "ty-2",
+      "question": "76 ÷ 8",
+      "answer": "9 r4",
+      "acceptedAnswers": [
+        "9 r4",
+        "9r4"
+      ],
+      "hint": "Circle 2: 7×2+6 = 20 = 2×8 + 4 → 7+2=9 r4.",
+      "solutionSteps": [
+        "Circle under 8 is 2.",
+        "7×2 + 6 = 20 = two 8s + 4.",
+        "7 + 2 = 9 → 9 r4."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-3",
+      "question": "71 ÷ 8",
+      "answer": "8 r7",
+      "acceptedAnswers": [
+        "8 r7",
+        "8r7"
+      ],
+      "hint": "Circle 2: 7×2+1 = 15 = 1×8 + 7 → 7+1=8 r7.",
+      "solutionSteps": [
+        "Circle under 8 is 2.",
+        "7×2 + 1 = 15 = one 8 + 7.",
+        "7 + 1 = 8 → 8 r7."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-4",
+      "question": "62 ÷ 8",
+      "answer": "7 r6",
+      "acceptedAnswers": [
+        "7 r6",
+        "7r6"
+      ],
+      "hint": "Circle 2: 6×2+2 = 14 = 1×8 + 6 → 6+1=7 r6.",
+      "solutionSteps": [
+        "Circle under 8 is 2.",
+        "6×2 + 2 = 14 = one 8 + 6.",
+        "6 + 1 = 7 → 7 r6."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-5",
+      "question": "45 ÷ 7",
+      "answer": "6 r3",
+      "acceptedAnswers": [
+        "6 r3",
+        "6r3"
+      ],
+      "hint": "Circle 3: 4×3+5 = 17 = 2×7 + 3 → 4+2=6 r3.",
+      "solutionSteps": [
+        "Circle under 7 is 3.",
+        "4×3 + 5 = 17 = two 7s + 3.",
+        "4 + 2 = 6 → 6 r3."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-6",
+      "question": "57 ÷ 9",
+      "answer": "6 r3",
+      "acceptedAnswers": [
+        "6 r3",
+        "6r3"
+      ],
+      "hint": "5+7=12 = 1×9 + 3 → 5+1=6 r3.",
+      "solutionSteps": [
+        "Circle under 9 is 1.",
+        "5 + 7 = 12 = one 9 + 3.",
+        "5 + 1 = 6 → 6 r3."
+      ],
+      "targetSeconds": 8
+    }
+  ]
+}

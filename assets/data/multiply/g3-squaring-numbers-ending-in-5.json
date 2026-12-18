@@ -1,0 +1,214 @@
+{
+  "id": "bonus-m4",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Squares Ending in 5",
+  "methodName": "SQUARING NUMBERS ENDING IN 5",
+  "subtitle": "Multiply the front part by the NEXT number up, then slap 25 on the end!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🌟",
+    "name": "Five-Square Wizard"
+  },
+  "visualEngine": "bonus-trick",
+  "jsonPath": "data/multiply/g3-squaring-numbers-ending-in-5.json",
+  "kidIntro": "Want to square 75 × 75 or 985 × 985 in ONE second? Multiply the front digits by the next number up, then stick 25 on the end!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Split Off the Ending 5",
+      "description": "Separate the front number from the 5 at the end.",
+      "tip": "75 splits into 7 | 5. 135 splits into 13 | 5."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply Front × (Front + 1)",
+      "description": "Multiply the front number by ONE MORE than itself!",
+      "tip": "For 75²: 7 × 8 = 56! For 135²: 13 × 14 = 182!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Slap 25 on the End!",
+      "description": "The answer ALWAYS ends in 25 (from 5 × 5)!",
+      "tip": "56 | 25 → 5,625! And 182 | 25 → 18,225!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "75² (75 × 75)",
+      "answer": "5625",
+      "visual": {
+        "mode": "square-5",
+        "number": 75,
+        "front": 7,
+        "nextFront": 8,
+        "frontProduct": 56,
+        "tail": "25",
+        "finalAnswer": "5625"
+      },
+      "walkthrough": [
+        "Square 75 in one second!",
+        "Split 75 into front 7 and ending 5.",
+        "Multiply 7 × next number (8) = 56.",
+        "Slap 25 on the end → 5,625!"
+      ],
+      "dragChallenge": {
+        "instruction": "Square 75 in a flash with the Ending-in-5 trick!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Front digit",
+            "expected": "7",
+            "zoneHint": "Before the 5"
+          },
+          {
+            "id": "s1",
+            "label": "Next number up",
+            "expected": "8",
+            "zoneHint": "7 + 1"
+          },
+          {
+            "id": "s2",
+            "label": "7 × 8",
+            "expected": "56",
+            "zoneHint": "Front product"
+          },
+          {
+            "id": "s3",
+            "label": "Always ends in",
+            "expected": "25",
+            "zoneHint": "5 × 5"
+          }
+        ],
+        "tiles": [
+          "7",
+          "8",
+          "56",
+          "25",
+          "49",
+          "15"
+        ],
+        "celebration": "Five-square magic! 75² = 5,625!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "135² (135 × 135)",
+      "answer": "18225",
+      "visual": {
+        "mode": "square-5",
+        "number": 135,
+        "front": 13,
+        "nextFront": 14,
+        "frontProduct": 182,
+        "tail": "25",
+        "finalAnswer": "18225"
+      },
+      "walkthrough": [
+        "Even 3-digit 135² works! Split into 13 and 5.",
+        "Multiply 13 × 14 (use Teen Circles: 170 + 12 = 182!).",
+        "Slap 25 on the end!",
+        "Answer: 18,225!"
+      ],
+      "dragChallenge": {
+        "instruction": "Combine Teen Circles + Ending-in-5 to square 135²!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Front part",
+            "expected": "13",
+            "zoneHint": "Before the 5"
+          },
+          {
+            "id": "s1",
+            "label": "Next number up",
+            "expected": "14",
+            "zoneHint": "13 + 1"
+          },
+          {
+            "id": "s2",
+            "label": "13 × 14",
+            "expected": "182",
+            "zoneHint": "Teen circles!"
+          },
+          {
+            "id": "s3",
+            "label": "Ending digits",
+            "expected": "25",
+            "zoneHint": "5 × 5"
+          }
+        ],
+        "tiles": [
+          "13",
+          "14",
+          "182",
+          "25",
+          "169",
+          "75"
+        ],
+        "celebration": "Showstopper! 135² = 18,225!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "35² (35 × 35)",
+      "answer": "1225",
+      "hint": "3 × 4 = 12, then 25 → 1,225.",
+      "solutionSteps": [
+        "3 × 4 = 12.",
+        "Attach 25 → 1,225."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "1225"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "85² (85 × 85)",
+      "answer": "7225",
+      "hint": "8 × 9 = 72, then 25 → 7,225.",
+      "solutionSteps": [
+        "8 × 9 = 72.",
+        "Attach 25 → 7,225."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "7225"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "115² (115 × 115)",
+      "answer": "13225",
+      "hint": "11 × 12 = 132, then 25 → 13,225.",
+      "solutionSteps": [
+        "11 × 12 = 132.",
+        "Attach 25 → 13,225."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "13225"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "985² (985 × 985)",
+      "answer": "970225",
+      "hint": "98 × 99 (Ref 100: -2, -1 → 9,702), then 25 → 970,225!",
+      "solutionSteps": [
+        "98 × 99 = 9,702 (Ref 100).",
+        "Attach 25 → 970,225!"
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "970225"
+      ]
+    }
+  ]
+}

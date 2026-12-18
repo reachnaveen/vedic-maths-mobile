@@ -1,0 +1,180 @@
+{
+  "id": "ch15-m1",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Helper Long Division",
+  "methodName": "ROUNDING THE DIVISOR TO FACTORS (+ DOUBLING)",
+  "subtitle": "Estimate every quotient digit accurately by rounding 29 → 30 or doubling 252 → 504!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🧭",
+    "name": "Long-Div Navigator"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g6-rounding-divisor-to-factors.json",
+  "kidIntro": "Prime numbers like 29 or 389 don’t have nice factors — so round 29 to 30 (3 × 10) to guess each digit in a snap, then subtract using the real 29!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Round the Divisor to an Easy Helper",
+      "description": "Round 29 → 30 (think ÷3 then ÷10), or 389 → 400 (think ÷4 then ÷100)!",
+      "tip": "If divisor starts near 250 (like 252), DOUBLE both numbers → ÷504 (helper 500)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Estimate Each Quotient Digit",
+      "description": "Use the friendly helper to pick the exact quotient digit right away!",
+      "tip": "For 123 ÷ 29, ask 12 ÷ 3 = 4!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply Back by the Real Divisor",
+      "description": "Multiply 4 × 29 (= 4×30 - 4 = 116), subtract from 123 → 7, bring down next digit!",
+      "tip": "If you doubled both numbers at the start, remember to HALVE the final remainder!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "12,345 ÷ 29",
+      "answer": "425 r20",
+      "visual": {
+        "mode": "long-div",
+        "dividend": "12345",
+        "divisor": 29,
+        "helper": "30 (÷3, ÷10)",
+        "quotient": "425",
+        "remainder": "20",
+        "steps": [
+          {
+            "chunk": "123 ÷ 29",
+            "q": "4",
+            "r": "7",
+            "note": "Helper 12÷3=4; 4×29=116; 123-116=7"
+          },
+          {
+            "chunk": "74 ÷ 29",
+            "q": "2",
+            "r": "16",
+            "note": "Helper 7÷3=2; 2×29=58; 74-58=16"
+          },
+          {
+            "chunk": "165 ÷ 29",
+            "q": "5",
+            "r": "20",
+            "note": "Helper 16÷3=5; 5×29=145; 165-145=20!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divide 12,345 ÷ 29 using helper 30!",
+        "123 ÷ 29 → helper 12÷3 = 4. 4×29 = 116, remainder 7 → bring down 4 (74).",
+        "74 ÷ 29 → helper 7÷3 = 2. 2×29 = 58, remainder 16 → bring down 5 (165).",
+        "165 ÷ 29 → helper 16÷3 = 5. 5×29 = 145, remainder 20 → 425 r20!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use helper 30 to find each quotient digit and remainder for 12,345 ÷ 29!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "123 ÷ 29",
+            "expected": "4",
+            "zoneHint": "Helper 12 ÷ 3"
+          },
+          {
+            "id": "s1",
+            "label": "74 ÷ 29",
+            "expected": "2",
+            "zoneHint": "Helper 7 ÷ 3"
+          },
+          {
+            "id": "s2",
+            "label": "165 ÷ 29",
+            "expected": "5",
+            "zoneHint": "Helper 16 ÷ 3"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "20",
+            "zoneHint": "165 - 145"
+          }
+        ],
+        "tiles": [
+          "4",
+          "2",
+          "5",
+          "20",
+          "6",
+          "15"
+        ],
+        "celebration": "Prime divisor tamed! 12,345 ÷ 29 = 425 r20!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "2,456 ÷ 389 (with remainder)",
+      "answer": "6 r122",
+      "acceptedAnswers": [
+        "6 r122",
+        "6r122"
+      ],
+      "hint": "Helper 400: 24÷4 = 6. 6×389 = 6×400 - 6×11 = 2,334. 2,456 - 2,334 = 122.",
+      "solutionSteps": [
+        "Helper 400 → 24 ÷ 4 = 6.",
+        "6 × 389 = 2,334.",
+        "2,456 - 2,334 = 122 → 6 r122."
+      ],
+      "targetSeconds": 20
+    },
+    {
+      "id": "ty-2",
+      "question": "3,456 ÷ 151 (round to 1 d.p.)",
+      "answer": "22.9",
+      "hint": "Double both → 6,912 ÷ 302 (helper 300)! 69÷3≈22.9.",
+      "solutionSteps": [
+        "Double both: 6,912 ÷ 302 (helper 300).",
+        "22 × 302 = 6,644; rem 268.",
+        "2680 ÷ 302 ≈ 8.87 → rounds to 22.9."
+      ],
+      "targetSeconds": 22,
+      "acceptedAnswers": [
+        "22.9"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "241 ÷ 31 (with remainder)",
+      "answer": "7 r24",
+      "acceptedAnswers": [
+        "7 r24",
+        "7r24"
+      ],
+      "hint": "Helper 30: 8×31=248 (too big), so 7×31=217; 241-217=24.",
+      "solutionSteps": [
+        "Try 7: 7 × 31 = 217.",
+        "241 - 217 = 24 → 7 r24."
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-4",
+      "question": "239 ÷ 29 (with remainder)",
+      "answer": "8 r7",
+      "acceptedAnswers": [
+        "8 r7",
+        "8r7"
+      ],
+      "hint": "Helper 30: 8×29 = 240 - 8 = 232; 239 - 232 = 7.",
+      "solutionSteps": [
+        "8 × 29 = 232.",
+        "239 - 232 = 7 → 8 r7."
+      ],
+      "targetSeconds": 12
+    }
+  ]
+}

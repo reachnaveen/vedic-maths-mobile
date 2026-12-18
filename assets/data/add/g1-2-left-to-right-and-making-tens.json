@@ -1,0 +1,233 @@
+{
+  "id": "ch11-m2",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "add",
+  "operationLabel": "Add",
+  "topic": "Making Tens",
+  "methodName": "LEFT-TO-RIGHT ADDITION & MAKING TENS",
+  "subtitle": "Add big place values first, and pair up best-friend numbers that make 10!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🤝",
+    "name": "Ten-Maker"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/add/g1-2-left-to-right-and-making-tens.json",
+  "kidIntro": "Your brain reads numbers from LEFT to RIGHT — so add from LEFT to RIGHT! And when adding a list of numbers, hunt for pairs that make 10!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Add Left to Right",
+      "description": "Start with thousands, then hundreds, then tens, then ones — keeping a running total!",
+      "tip": "5,164 + 2,938: 5,164 + 2,000 = 7,164 → +900 = 8,064 → +30 = 8,094 → +8 = 8,102!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Hunt for Ten-Friends!",
+      "description": "Pair up 1+9, 2+8, 3+7, 4+6, 5+5 first!",
+      "tip": "In 6 + 8 + 4, pair 6 + 4 = 10 first, then + 8 = 18!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Bridge Through 10",
+      "description": "For 8 + 5, borrow 2 from the 5 to make 10, leaving 3 → 13!",
+      "tip": "26 + 32 + 14 → pair 26 + 14 = 40, then + 32 = 72!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "5,164 + 2,938",
+      "answer": "8102",
+      "visual": {
+        "mode": "left-to-right",
+        "original": 5164,
+        "addend": 2938,
+        "rounded": 2000,
+        "adjust": 938,
+        "stepA": "5,164 + 2,000 + 900 = 8,064",
+        "stepB": "8,064 + 30 + 8 = 8,102",
+        "expression": "+2000 → +900 → +30 → +8",
+        "finalAnswer": 8102
+      },
+      "walkthrough": [
+        "Add 5,164 + 2,938 from LEFT to RIGHT!",
+        "Thousands: 5,164 + 2,000 = 7,164.",
+        "Hundreds: 7,164 + 900 = 8,064.",
+        "Tens & Ones: 8,064 + 30 = 8,094, then + 8 = 8,102!"
+      ],
+      "dragChallenge": {
+        "instruction": "Walk left-to-right to add 5,164 + 2,938!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "+ 2,000",
+            "expected": "7164",
+            "zoneHint": "5,164 + 2,000"
+          },
+          {
+            "id": "partA",
+            "label": "+ 900",
+            "expected": "8064",
+            "zoneHint": "7,164 + 900"
+          },
+          {
+            "id": "partB",
+            "label": "+ 30",
+            "expected": "8094",
+            "zoneHint": "8,064 + 30"
+          },
+          {
+            "id": "final",
+            "label": "+ 8 (Final)",
+            "expected": "8102",
+            "zoneHint": "8,094 + 8"
+          }
+        ],
+        "tiles": [
+          "7164",
+          "8064",
+          "8094",
+          "8102",
+          "8002",
+          "7964"
+        ],
+        "celebration": "Left-to-right pro! 8,102!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "26 + 32 + 14",
+      "answer": "72",
+      "visual": {
+        "mode": "make-tens",
+        "original": 26,
+        "addend": 14,
+        "rounded": 40,
+        "adjust": 32,
+        "stepA": "Pair Ten-Friends: 26 + 14 = 40",
+        "stepB": "40 + 32 = 72",
+        "expression": "(26 + 14) + 32",
+        "finalAnswer": 72
+      },
+      "walkthrough": [
+        "Spot the Ten-Friends in 26 + 32 + 14!",
+        "6 and 4 make 10! So pair 26 + 14 first.",
+        "26 + 14 = 40 (a neat round number!).",
+        "Now add 40 + 32 = 72!"
+      ],
+      "dragChallenge": {
+        "instruction": "Pair the Ten-Friends in 26 + 32 + 14!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Friend of 26",
+            "expected": "14",
+            "zoneHint": "6 + 4 = 10!"
+          },
+          {
+            "id": "partA",
+            "label": "26 + 14",
+            "expected": "40",
+            "zoneHint": "Neat round ten"
+          },
+          {
+            "id": "partB",
+            "label": "Remaining number",
+            "expected": "32",
+            "zoneHint": "Left to add"
+          },
+          {
+            "id": "final",
+            "label": "40 + 32",
+            "expected": "72",
+            "zoneHint": "Final sum"
+          }
+        ],
+        "tiles": [
+          "14",
+          "40",
+          "32",
+          "72",
+          "58",
+          "62"
+        ],
+        "celebration": "Best friends forever! 40 + 32 = 72!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "6 + 8 + 4",
+      "answer": "18",
+      "hint": "Pair 6 + 4 = 10, then + 8 = 18.",
+      "solutionSteps": [
+        "6 + 4 = 10.",
+        "10 + 8 = 18."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "18"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "26 + 32 + 14",
+      "answer": "72",
+      "hint": "Pair 26 + 14 = 40, then + 32 = 72.",
+      "solutionSteps": [
+        "26 + 14 = 40.",
+        "40 + 32 = 72."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "72"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "8 + 5",
+      "answer": "13",
+      "hint": "Bridge 10: 8 + 2 = 10, + 3 = 13.",
+      "solutionSteps": [
+        "8 + 2 = 10.",
+        "10 + 3 = 13."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "13"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "7 + 6",
+      "answer": "13",
+      "hint": "Bridge 10: 7 + 3 = 10, + 3 = 13.",
+      "solutionSteps": [
+        "7 + 3 = 10.",
+        "10 + 3 = 13."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "13"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "3,420 + 2,580",
+      "answer": "6000",
+      "hint": "3,420 + 2,000 = 5,420; + 500 = 5,920; + 80 = 6,000!",
+      "solutionSteps": [
+        "3,420 + 2,000 = 5,420.",
+        "5,420 + 500 = 5,920.",
+        "5,920 + 80 = 6,000."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "6000"
+      ]
+    }
+  ]
+}

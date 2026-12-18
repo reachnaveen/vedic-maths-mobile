@@ -1,0 +1,236 @@
+{
+  "id": "ch07-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Any Reference Lab",
+  "methodName": "EXPERIMENTING WITH ANY REFERENCE NUMBER",
+  "subtitle": "Discover that ANY reference number (even 7, 9, or 11!) gives the exact same answer!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🧪",
+    "name": "Math Scientist"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g5-experimenting-reference-numbers.json",
+  "kidIntro": "Did you know the circle method is a real law of algebra? No matter WHICH reference number you pick — 9, 8, 7, 3, or 11 — you ALWAYS get the exact same answer!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Pick Any Reference Number",
+      "description": "Try an unusual reference like (9), (7), or (11) to see the magic prove itself!",
+      "tip": "Let’s test 7 × 8 using Reference (9)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Find Circles Relative to Your Ref",
+      "description": "Compare each number to your chosen reference.",
+      "tip": "With Ref (9): 7 is -2 and 8 is -1!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Crossways × Reference",
+      "description": "Combine diagonally, then multiply by your reference number.",
+      "tip": "7 - 1 = 6 → 6 × 9 = 54."
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add/Sub Circle Product",
+      "description": "Add the circle product — it ALWAYS lands on the exact same answer!",
+      "tip": "2 × 1 = 2 → 54 + 2 = 56! Just like Ref (10)!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "7 × 8 (using Ref 9)",
+      "answer": "56",
+      "visual": {
+        "a": 7,
+        "b": 8,
+        "ref": 9,
+        "diffA": -2,
+        "diffB": -1,
+        "crossResult": 6,
+        "subtotal": 54,
+        "circleProduct": 2,
+        "finalAnswer": 56,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Experiment! Solve 7 × 8 with Reference (9)!",
+        "7 is -2 below 9; 8 is -1 below 9.",
+        "Combine crossways: 7 − 1 = 6.",
+        "Multiply by Reference Number (9): 6 × 9 = 54!",
+        "Circles: 2 × 1 = 2. Add: 54 + 2 = 56 — exact match!"
+      ],
+      "dragChallenge": {
+        "instruction": "Math Lab! Prove that 7 × 8 = 56 even with Reference (9)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 7 (Ref 9)",
+            "expected": "-2",
+            "zoneHint": "7 - 9"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 8 (Ref 9)",
+            "expected": "-1",
+            "zoneHint": "8 - 9"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 9",
+            "expected": "54",
+            "zoneHint": "6 × 9"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "2",
+            "zoneHint": "2 × 1"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-1",
+          "54",
+          "2",
+          "50",
+          "6"
+        ],
+        "celebration": "Science confirmed! 54 + 2 = 56!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "6 × 4 (using Ref 7)",
+      "answer": "24",
+      "visual": {
+        "a": 6,
+        "b": 4,
+        "ref": 7,
+        "diffA": -1,
+        "diffB": -3,
+        "crossResult": 3,
+        "subtotal": 21,
+        "circleProduct": 3,
+        "finalAnswer": 24,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Experiment! Solve 6 × 4 with Reference (7)!",
+        "6 is -1 below 7; 4 is -3 below 7.",
+        "Combine crossways: 6 − 3 = 3.",
+        "Multiply by Reference Number (7): 3 × 7 = 21!",
+        "Circles: 1 × 3 = 3 → 21 + 3 = 24!"
+      ],
+      "dragChallenge": {
+        "instruction": "Test Reference (7) on 6 × 4!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 6 (Ref 7)",
+            "expected": "-1",
+            "zoneHint": "6 - 7"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 4 (Ref 7)",
+            "expected": "-3",
+            "zoneHint": "4 - 7"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 7",
+            "expected": "21",
+            "zoneHint": "3 × 7"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "3",
+            "zoneHint": "1 × 3"
+          }
+        ],
+        "tiles": [
+          "-1",
+          "-3",
+          "21",
+          "3",
+          "25",
+          "4"
+        ],
+        "celebration": "Every reference works! 21 + 3 = 24!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "8 × 8 (try Reference 11!)",
+      "answer": "64",
+      "hint": "Ref 11: -3, -3 → (8-3)×11 = 55; 3×3 = 9; 55+9 = 64.",
+      "solutionSteps": [
+        "Ref 11: -3 and -3.",
+        "8 - 3 = 5 → 5 × 11 = 55.",
+        "3 × 3 = 9.",
+        "55 + 9 = 64!"
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "64"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "9 × 9 (try Reference 11!)",
+      "answer": "81",
+      "hint": "Ref 11: -2, -2 → (9-2)×11 = 77; 2×2 = 4; 77+4 = 81.",
+      "solutionSteps": [
+        "Ref 11: -2 and -2.",
+        "9 - 2 = 7 → 7 × 11 = 77.",
+        "2 × 2 = 4.",
+        "77 + 4 = 81!"
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "81"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "6 × 4 (try Reference 8!)",
+      "answer": "24",
+      "hint": "Ref 8: -2, -4 → (4-2)×8 = 16; 2×4 = 8; 16+8 = 24.",
+      "solutionSteps": [
+        "Ref 8: -2 and -4.",
+        "4 - 2 = 2 → 2 × 8 = 16.",
+        "2 × 4 = 8.",
+        "16 + 8 = 24!"
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "24"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "7 × 8 (try Reference 11!)",
+      "answer": "56",
+      "hint": "Ref 11: -4, -3 → (7-3)×11 = 44; 4×3 = 12; 44+12 = 56.",
+      "solutionSteps": [
+        "Ref 11: -4 and -3.",
+        "7 - 3 = 4 → 4 × 11 = 44.",
+        "4 × 3 = 12.",
+        "44 + 12 = 56!"
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "56"
+      ]
+    }
+  ]
+}

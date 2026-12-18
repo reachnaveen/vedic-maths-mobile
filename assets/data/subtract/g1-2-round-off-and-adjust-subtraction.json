@@ -1,0 +1,246 @@
+{
+  "id": "ch12-m1",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "subtract",
+  "operationLabel": "Subtract",
+  "topic": "Bounce-Back Rounding",
+  "methodName": "ROUND OFF AND ADJUST (SUBTRACTION)",
+  "subtitle": "Subtract a friendly round number, then ADD BACK the extra you took away!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🦘",
+    "name": "Bounce-Back Subtractor"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/subtract/g1-2-round-off-and-adjust-subtraction.json",
+  "kidIntro": "To subtract 68, subtract 70 instead — then give back the extra 2! Much faster and zero borrowing!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Round the Number You Subtract",
+      "description": "Round the subtracted number UP to a neat ten or hundred.",
+      "tip": "68 → 70 (extra 2); 298 → 300 (extra 2)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Subtract the Friendly Number",
+      "description": "Take away the clean round number.",
+      "tip": "284 - 70 = 214!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Give Back the Extra!",
+      "description": "Since you subtracted a little too much, ADD BACK that tiny difference!",
+      "tip": "214 + 2 = 216!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "284 - 68",
+      "answer": "216",
+      "visual": {
+        "mode": "sub-round",
+        "original": 284,
+        "subtrahend": 68,
+        "rounded": 70,
+        "adjust": 2,
+        "stepA": "284 - 70 = 214",
+        "stepB": "214 + 2 = 216",
+        "expression": "284 - 70 + 2",
+        "finalAnswer": 216
+      },
+      "walkthrough": [
+        "Subtract 284 - 68! Round 68 up to friendly 70.",
+        "Step 1: 284 - 70 = 214.",
+        "Step 2: We took away 2 too many, so give 2 back: 214 + 2 = 216!",
+        "Answer: 216!"
+      ],
+      "dragChallenge": {
+        "instruction": "Round 68 to 70 and bounce back to solve 284 - 68!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Round 68 up to",
+            "expected": "70",
+            "zoneHint": "Nearest ten"
+          },
+          {
+            "id": "partA",
+            "label": "284 - 70",
+            "expected": "214",
+            "zoneHint": "Easy subtract"
+          },
+          {
+            "id": "partB",
+            "label": "Give back (+)",
+            "expected": "2",
+            "zoneHint": "70 - 68"
+          },
+          {
+            "id": "final",
+            "label": "214 + 2",
+            "expected": "216",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "70",
+          "214",
+          "2",
+          "216",
+          "212",
+          "8"
+        ],
+        "celebration": "Boing! 284 - 68 = 216!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "537 - 298",
+      "answer": "239",
+      "visual": {
+        "mode": "sub-round",
+        "original": 537,
+        "subtrahend": 298,
+        "rounded": 300,
+        "adjust": 2,
+        "stepA": "537 - 300 = 237",
+        "stepB": "237 + 2 = 239",
+        "expression": "537 - 300 + 2",
+        "finalAnswer": 239
+      },
+      "walkthrough": [
+        "Subtract 537 - 298! 298 is just 2 below 300.",
+        "Subtract 300: 537 - 300 = 237.",
+        "Give back 2: 237 + 2 = 239!",
+        "Zero borrowing needed!"
+      ],
+      "dragChallenge": {
+        "instruction": "Subtract 300 and add back 2 for 537 - 298!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Round 298 up to",
+            "expected": "300",
+            "zoneHint": "Nearest hundred"
+          },
+          {
+            "id": "partA",
+            "label": "537 - 300",
+            "expected": "237",
+            "zoneHint": "Easy subtract"
+          },
+          {
+            "id": "partB",
+            "label": "Give back (+)",
+            "expected": "2",
+            "zoneHint": "300 - 298"
+          },
+          {
+            "id": "final",
+            "label": "237 + 2",
+            "expected": "239",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "300",
+          "237",
+          "2",
+          "239",
+          "235",
+          "8"
+        ],
+        "celebration": "No borrowing, all speed! 239!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "86 - 38",
+      "answer": "48",
+      "hint": "86 - 40 + 2 = 48.",
+      "solutionSteps": [
+        "86 - 40 = 46.",
+        "46 + 2 = 48."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "48"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "42 - 9",
+      "answer": "33",
+      "hint": "42 - 10 + 1 = 33.",
+      "solutionSteps": [
+        "42 - 10 = 32.",
+        "32 + 1 = 33."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "33"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "184 - 57",
+      "answer": "127",
+      "hint": "184 - 60 + 3 = 127.",
+      "solutionSteps": [
+        "184 - 60 = 124.",
+        "124 + 3 = 127."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "127"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "423 - 70",
+      "answer": "353",
+      "hint": "423 - 100 + 30 = 353.",
+      "solutionSteps": [
+        "423 - 100 = 323.",
+        "323 + 30 = 353."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "353"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "651 - 185",
+      "answer": "466",
+      "hint": "651 - 200 + 15 = 466.",
+      "solutionSteps": [
+        "651 - 200 = 451.",
+        "451 + 15 = 466."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "466"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "3,424 - 1,895",
+      "answer": "1529",
+      "hint": "3,424 - 2,000 + 105 = 1,529.",
+      "solutionSteps": [
+        "3,424 - 2,000 = 1,424.",
+        "1,424 + 105 = 1,529."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "1529"
+      ]
+    }
+  ]
+}

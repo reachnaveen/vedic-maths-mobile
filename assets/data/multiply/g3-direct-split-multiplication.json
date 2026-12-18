@@ -1,0 +1,167 @@
+{
+  "id": "ch19-m1",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Split & Multiply",
+  "methodName": "DIRECT SPLIT MULTIPLICATION (& REF 60/70/80)",
+  "subtitle": "Split 6 × 27 into (6 × 20) + (6 × 7) = 120 + 42 = 162 in your head!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "⚡",
+    "name": "Left-to-Right Multiplier"
+  },
+  "visualEngine": "criss-cross",
+  "jsonPath": "data/multiply/g3-direct-split-multiplication.json",
+  "kidIntro": "For a single digit times a 2-digit number (like 7 × 63), multiply the TENS first from left to right, then add the ONES!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Split into Tens + Ones",
+      "description": "Break the two-digit number apart: 63 = 60 + 3!",
+      "tip": "Always multiply the big part FIRST!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply the Tens",
+      "description": "7 × 60 = 420!",
+      "tip": "7 × 6 = 42, stick on a 0 → 420!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Add the Ones Product",
+      "description": "7 × 3 = 21 → 420 + 21 = 441!",
+      "tip": "And for 67 × 67, you can even use Reference (70): 64×70 + 9 = 4,489!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "7 × 63",
+      "answer": "441",
+      "visual": {
+        "mode": "split",
+        "a": 7,
+        "b": 63,
+        "tensPart": 420,
+        "onesPart": 21,
+        "finalAnswer": 441
+      },
+      "walkthrough": [
+        "Split 63 into 60 + 3!",
+        "Tens: 7 × 60 = 420.",
+        "Ones: 7 × 3 = 21.",
+        "Add: 420 + 21 = 441!"
+      ],
+      "dragChallenge": {
+        "instruction": "Split 63 into 60 + 3 to multiply 7 × 63!",
+        "slots": [
+          {
+            "id": "p1",
+            "label": "7 × 60",
+            "expected": "420",
+            "zoneHint": "Tens product"
+          },
+          {
+            "id": "p2",
+            "label": "7 × 3",
+            "expected": "21",
+            "zoneHint": "Ones product"
+          },
+          {
+            "id": "final",
+            "label": "420 + 21",
+            "expected": "441",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "420",
+          "21",
+          "441",
+          "431",
+          "42"
+        ],
+        "celebration": "Split & conquered! 7 × 63 = 441!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "6 × 17",
+      "answer": "102",
+      "hint": "60 + 42 = 102.",
+      "solutionSteps": [
+        "6 × 10 = 60.",
+        "6 × 7 = 42.",
+        "60 + 42 = 102."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "102"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "6 × 27",
+      "answer": "162",
+      "hint": "120 + 42 = 162.",
+      "solutionSteps": [
+        "6 × 20 = 120.",
+        "6 × 7 = 42.",
+        "120 + 42 = 162."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "162"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "6 × 84",
+      "answer": "504",
+      "hint": "480 + 24 = 504.",
+      "solutionSteps": [
+        "6 × 80 = 480.",
+        "6 × 4 = 24.",
+        "480 + 24 = 504."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "504"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "8 × 27",
+      "answer": "216",
+      "hint": "160 + 56 = 216.",
+      "solutionSteps": [
+        "8 × 20 = 160.",
+        "8 × 7 = 56.",
+        "160 + 56 = 216."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "216"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "67 × 67",
+      "answer": "4489",
+      "hint": "Ref 70: -3, -3 → 64×70 = 4,480 + 9 = 4,489.",
+      "solutionSteps": [
+        "Ref 70: -3 and -3.",
+        "67 - 3 = 64 → 64 × 70 = 4,480.",
+        "3 × 3 = 9 → 4,489."
+      ],
+      "targetSeconds": 13,
+      "acceptedAnswers": [
+        "4489"
+      ]
+    }
+  ]
+}

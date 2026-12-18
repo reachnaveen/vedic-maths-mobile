@@ -1,0 +1,362 @@
+{
+  "id": "ch06-m4",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Halving & Doubling",
+  "methodName": "DOUBLING AND HALVING NUMBERS",
+  "subtitle": "Round up to a neat ten, double/halve it, then subtract the tiny extra!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "✂️",
+    "name": "Half & Double Ninja"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/divide/g1-2-doubling-and-halving.json",
+  "kidIntro": "To halve 78 or double 38 in a split second, think of them as 80 minus 2 and 40 minus 2!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "See the Nearest Round Ten",
+      "description": "Think of a tricky number as a neat round ten minus a tiny bit.",
+      "tip": "78 is just 80 - 2! And 38 is just 40 - 2!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Double or Halve the Round Ten",
+      "description": "Round tens are super easy to cut in half or double!",
+      "tip": "Half of 80 is 40. Double 40 is 80."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Double or Halve the Tiny Bit",
+      "description": "Do the exact same thing to the small piece you subtracted.",
+      "tip": "Half of 2 is 1. Double 2 is 4."
+    },
+    {
+      "stepNumber": 4,
+      "title": "Subtract!",
+      "description": "Take away the adjusted tiny bit to get your exact answer!",
+      "tip": "40 - 1 = 39! And 80 - 4 = 76!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "78 ÷ 2",
+      "answer": "39",
+      "visual": {
+        "mode": "halve",
+        "original": 78,
+        "rounded": 80,
+        "adjust": -2,
+        "stepA": "80 ÷ 2 = 40",
+        "stepB": "2 ÷ 2 = 1",
+        "expression": "40 - 1",
+        "finalAnswer": 39
+      },
+      "walkthrough": [
+        "Halve 78! Notice 78 is super close to 80.",
+        "Rewrite 78 as 80 - 2.",
+        "Halve both parts: half of 80 is 40, and half of 2 is 1.",
+        "Subtract: 40 - 1 = 39!"
+      ],
+      "dragChallenge": {
+        "instruction": "Cut 78 in half by rounding up to 80!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Neat round ten",
+            "expected": "80",
+            "zoneHint": "Closest ten above 78"
+          },
+          {
+            "id": "partA",
+            "label": "Half of 80",
+            "expected": "40",
+            "zoneHint": "80 ÷ 2"
+          },
+          {
+            "id": "partB",
+            "label": "Half of 2",
+            "expected": "1",
+            "zoneHint": "2 ÷ 2"
+          },
+          {
+            "id": "final",
+            "label": "40 - 1",
+            "expected": "39",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "80",
+          "40",
+          "1",
+          "39",
+          "38",
+          "2"
+        ],
+        "celebration": "Snip snap! Half of 78 is 39!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "38 × 2",
+      "answer": "76",
+      "visual": {
+        "mode": "double",
+        "original": 38,
+        "rounded": 40,
+        "adjust": -2,
+        "stepA": "40 × 2 = 80",
+        "stepB": "2 × 2 = 4",
+        "expression": "80 - 4",
+        "finalAnswer": 76
+      },
+      "walkthrough": [
+        "Double 38! Think of 38 as 40 - 2.",
+        "Double 40 to get 80.",
+        "Double 2 to get 4.",
+        "Subtract: 80 - 4 = 76!"
+      ],
+      "dragChallenge": {
+        "instruction": "Double 38 using the 40 - 2 shortcut!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Neat round ten",
+            "expected": "40",
+            "zoneHint": "Closest ten above 38"
+          },
+          {
+            "id": "partA",
+            "label": "Double 40",
+            "expected": "80",
+            "zoneHint": "40 × 2"
+          },
+          {
+            "id": "partB",
+            "label": "Double 2",
+            "expected": "4",
+            "zoneHint": "2 × 2"
+          },
+          {
+            "id": "final",
+            "label": "80 - 4",
+            "expected": "76",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "40",
+          "80",
+          "4",
+          "76",
+          "78",
+          "2"
+        ],
+        "celebration": "Double trouble solved! 38 × 2 = 76!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "58 ÷ 2",
+      "answer": "29",
+      "hint": "60 - 2 → 30 - 1 = 29.",
+      "solutionSteps": [
+        "58 = 60 - 2.",
+        "30 - 1 = 29."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "29"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "76 ÷ 2",
+      "answer": "38",
+      "hint": "80 - 4 → 40 - 2 = 38.",
+      "solutionSteps": [
+        "76 = 80 - 4.",
+        "40 - 2 = 38."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "38"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "38 ÷ 2",
+      "answer": "19",
+      "hint": "40 - 2 → 20 - 1 = 19.",
+      "solutionSteps": [
+        "38 = 40 - 2.",
+        "20 - 1 = 19."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "19"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "94 ÷ 2",
+      "answer": "47",
+      "hint": "100 - 6 → 50 - 3 = 47.",
+      "solutionSteps": [
+        "94 = 100 - 6.",
+        "50 - 3 = 47."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "47"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "54 ÷ 2",
+      "answer": "27",
+      "hint": "60 - 6 → 30 - 3 = 27.",
+      "solutionSteps": [
+        "54 = 60 - 6.",
+        "30 - 3 = 27."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "27"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "36 ÷ 2",
+      "answer": "18",
+      "hint": "40 - 4 → 20 - 2 = 18.",
+      "solutionSteps": [
+        "36 = 40 - 4.",
+        "20 - 2 = 18."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "18"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "78 ÷ 2",
+      "answer": "39",
+      "hint": "80 - 2 → 40 - 1 = 39.",
+      "solutionSteps": [
+        "78 = 80 - 2.",
+        "40 - 1 = 39."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "39"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "56 ÷ 2",
+      "answer": "28",
+      "hint": "60 - 4 → 30 - 2 = 28.",
+      "solutionSteps": [
+        "56 = 60 - 4.",
+        "30 - 2 = 28."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "28"
+      ]
+    },
+    {
+      "id": "ty-9",
+      "question": "18 × 2",
+      "answer": "36",
+      "hint": "20 - 2 → 40 - 4 = 36.",
+      "solutionSteps": [
+        "18 = 20 - 2.",
+        "40 - 4 = 36."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "36"
+      ]
+    },
+    {
+      "id": "ty-10",
+      "question": "39 × 2",
+      "answer": "78",
+      "hint": "40 - 1 → 80 - 2 = 78.",
+      "solutionSteps": [
+        "39 = 40 - 1.",
+        "80 - 2 = 78."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "78"
+      ]
+    },
+    {
+      "id": "ty-11",
+      "question": "49 × 2",
+      "answer": "98",
+      "hint": "50 - 1 → 100 - 2 = 98.",
+      "solutionSteps": [
+        "49 = 50 - 1.",
+        "100 - 2 = 98."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "98"
+      ]
+    },
+    {
+      "id": "ty-12",
+      "question": "67 × 2",
+      "answer": "134",
+      "hint": "70 - 3 → 140 - 6 = 134.",
+      "solutionSteps": [
+        "67 = 70 - 3.",
+        "140 - 6 = 134."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "134"
+      ]
+    },
+    {
+      "id": "ty-13",
+      "question": "77 × 2",
+      "answer": "154",
+      "hint": "80 - 3 → 160 - 6 = 154.",
+      "solutionSteps": [
+        "77 = 80 - 3.",
+        "160 - 6 = 154."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "154"
+      ]
+    },
+    {
+      "id": "ty-14",
+      "question": "48 × 2",
+      "answer": "96",
+      "hint": "50 - 2 → 100 - 4 = 96.",
+      "solutionSteps": [
+        "48 = 50 - 2.",
+        "100 - 4 = 96."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "96"
+      ]
+    }
+  ]
+}

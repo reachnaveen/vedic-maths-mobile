@@ -1,0 +1,300 @@
+{
+  "id": "ch04-m1",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Above & Below",
+  "methodName": "ONE ABOVE & ONE BELOW THE REFERENCE",
+  "subtitle": "Follow the sign of the circle, and subtract the circle product!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "⚖️",
+    "name": "Balance Wizard"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g4-above-and-below-reference.json",
+  "kidIntro": "What if one number is BELOW 100 (like 97) and the other is ABOVE 100 (like 125)? One circle goes below (-), one floats above (+), and we SUBTRACT their product!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "One Below (-), One Above (+)",
+      "description": "Put a minus circle below the smaller number and a plus balloon above the larger number.",
+      "tip": "97 gets -3 below; 125 gets +25 above."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Follow the Sign Crossways",
+      "description": "Either subtract the minus circle OR add the plus balloon diagonally — both match!",
+      "tip": "125 - 3 = 122, and 97 + 25 = 122! Pick the easier one!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by Reference",
+      "description": "Multiply your crossways answer by the reference number (100 or 10).",
+      "tip": "122 × 100 = 12,200."
+    },
+    {
+      "stepNumber": 4,
+      "title": "SUBTRACT the Circle Product",
+      "description": "A plus times a minus is MINUS! Subtract the circle product from the subtotal.",
+      "tip": "Shortcut for subtracting 75: subtract 100, then add back 25! 12,200 - 100 + 25 = 12,125!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "97 × 125",
+      "answer": "12125",
+      "visual": {
+        "a": 97,
+        "b": 125,
+        "ref": 100,
+        "diffA": -3,
+        "diffB": 25,
+        "crossResult": 122,
+        "subtotal": 12200,
+        "circleProduct": -75,
+        "finalAnswer": 12125,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Reference (100) sits right between 97 and 125!",
+        "97 gets -3 below; 125 gets +25 above.",
+        "Combine crossways: 97 + 25 = 122.",
+        "Multiply by Reference Number (100): 122 × 100 = 12,200!",
+        "Circles: (-3) × (+25) = -75. Subtract: 12,200 - 75 = 12,125!"
+      ],
+      "dragChallenge": {
+        "instruction": "Balance one below and one above for 97 × 125!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 97",
+            "expected": "-3",
+            "zoneHint": "97 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 125",
+            "expected": "+25",
+            "zoneHint": "125 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "12200",
+            "zoneHint": "(125 - 3) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Subtract circle product",
+            "expected": "-75",
+            "zoneHint": "-3 × 25"
+          }
+        ],
+        "tiles": [
+          "-3",
+          "+25",
+          "12200",
+          "-75",
+          "+75",
+          "12800"
+        ],
+        "celebration": "Perfect balance! 12,200 - 75 = 12,125!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "8 × 42",
+      "answer": "336",
+      "visual": {
+        "a": 8,
+        "b": 42,
+        "ref": 10,
+        "diffA": -2,
+        "diffB": 32,
+        "crossResult": 40,
+        "subtotal": 400,
+        "circleProduct": -64,
+        "finalAnswer": 336,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Try Reference (10) on 8 × 42!",
+        "8 gets -2 below; 42 gets +32 above.",
+        "Combine crossways: 8 + 32 = 40.",
+        "Multiply by Reference Number (10): 40 × 10 = 400!",
+        "Circles: (-2) × (+32) = -64. Subtract: 400 - 64 = 336!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 8 × 42 using one below and one above Reference (10)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 8",
+            "expected": "-2",
+            "zoneHint": "8 - 10"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 42",
+            "expected": "+32",
+            "zoneHint": "42 - 10"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "400",
+            "zoneHint": "(42 - 2) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Subtract circle product",
+            "expected": "-64",
+            "zoneHint": "-2 × 32"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "+32",
+          "400",
+          "-64",
+          "+64",
+          "380"
+        ],
+        "celebration": "Magic! 400 - 64 = 336!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "98 × 145",
+      "answer": "14210",
+      "hint": "Ref 100: -2, +45 → 14,300 - 90.",
+      "solutionSteps": [
+        "Circles: -2 and +45.",
+        "145 - 2 = 143 → 14,300.",
+        "2 × 45 = 90 (subtract!).",
+        "14,300 - 90 = 14,210."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "14210"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "98 × 125",
+      "answer": "12250",
+      "hint": "Ref 100: -2, +25 → 12,300 - 50.",
+      "solutionSteps": [
+        "Circles: -2 and +25.",
+        "125 - 2 = 123 → 12,300.",
+        "2 × 25 = 50 (subtract!).",
+        "12,300 - 50 = 12,250."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "12250"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "95 × 120",
+      "answer": "11400",
+      "hint": "Ref 100: -5, +20 → 11,500 - 100.",
+      "solutionSteps": [
+        "Circles: -5 and +20.",
+        "120 - 5 = 115 → 11,500.",
+        "5 × 20 = 100 (subtract!).",
+        "11,500 - 100 = 11,400."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "11400"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "96 × 125",
+      "answer": "12000",
+      "hint": "Ref 100: -4, +25 → 12,100 - 100.",
+      "solutionSteps": [
+        "Circles: -4 and +25.",
+        "125 - 4 = 121 → 12,100.",
+        "4 × 25 = 100 (subtract!).",
+        "12,100 - 100 = 12,000."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "12000"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "98 × 146",
+      "answer": "14308",
+      "hint": "Ref 100: -2, +46 → 14,400 - 92.",
+      "solutionSteps": [
+        "Circles: -2 and +46.",
+        "146 - 2 = 144 → 14,400.",
+        "2 × 46 = 92 (subtract!).",
+        "14,400 - 92 = 14,308."
+      ],
+      "targetSeconds": 13,
+      "acceptedAnswers": [
+        "14308"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "9 × 15",
+      "answer": "135",
+      "hint": "Ref 10: -1, +5 → 140 - 5.",
+      "solutionSteps": [
+        "Circles: -1 and +5.",
+        "15 - 1 = 14 → 140.",
+        "1 × 5 = 5 (subtract!).",
+        "140 - 5 = 135."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "135"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "8 × 12",
+      "answer": "96",
+      "hint": "Ref 10: -2, +2 → 100 - 4.",
+      "solutionSteps": [
+        "Circles: -2 and +2.",
+        "12 - 2 = 10 → 100.",
+        "2 × 2 = 4 (subtract!).",
+        "100 - 4 = 96."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "96"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "7 × 12",
+      "answer": "84",
+      "hint": "Ref 10: -3, +2 → 90 - 6.",
+      "solutionSteps": [
+        "Circles: -3 and +2.",
+        "12 - 3 = 9 → 90.",
+        "3 × 2 = 6 (subtract!).",
+        "90 - 6 = 84."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "84"
+      ]
+    }
+  ]
+}

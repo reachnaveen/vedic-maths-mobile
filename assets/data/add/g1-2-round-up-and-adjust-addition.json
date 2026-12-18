@@ -1,0 +1,396 @@
+{
+  "id": "ch11-m1",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "add",
+  "operationLabel": "Add",
+  "topic": "Round & Adjust",
+  "methodName": "ROUND UP & ADJUST (AND SPLIT & ADD)",
+  "subtitle": "Turn 297 into 300, add it fast, then take away the extra 3!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🎈",
+    "name": "Round-Up Adder"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/add/g1-2-round-up-and-adjust-addition.json",
+  "kidIntro": "Adding 9, 8, 48, or 297 is SO easy when you round up to a friendly zero number (10, 50, 300), add it, and hop back the tiny extra!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Spot the Friendly Neighbor",
+      "description": "Round the near-round number up to the nearest 10, 100, or 1,000!",
+      "tip": "9 → 10 (-1); 48 → 50 (-2); 297 → 300 (-3)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add the Friendly Number",
+      "description": "Adding a round number only changes one digit — super easy!",
+      "tip": "531 + 300 = 831!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Hop Back the Tiny Extra",
+      "description": "Subtract the tiny amount you added when rounding up!",
+      "tip": "831 - 3 = 828!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "531 + 297",
+      "answer": "828",
+      "visual": {
+        "mode": "add-round",
+        "original": 531,
+        "addend": 297,
+        "rounded": 300,
+        "adjust": -3,
+        "stepA": "531 + 300 = 831",
+        "stepB": "831 - 3 = 828",
+        "expression": "531 + 300 - 3",
+        "finalAnswer": 828
+      },
+      "walkthrough": [
+        "Add 531 + 297! Notice 297 is only 3 away from 300!",
+        "Step 1: Add the friendly 300 → 531 + 300 = 831.",
+        "Step 2: We added 3 too much, so hop back 3: 831 - 3 = 828!",
+        "Instant mental addition: 828!"
+      ],
+      "dragChallenge": {
+        "instruction": "Round 297 up to 300 and adjust to solve 531 + 297!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Round 297 up to",
+            "expected": "300",
+            "zoneHint": "Nearest hundred"
+          },
+          {
+            "id": "partA",
+            "label": "531 + 300",
+            "expected": "831",
+            "zoneHint": "Easy add!"
+          },
+          {
+            "id": "partB",
+            "label": "Hop back (subtract)",
+            "expected": "3",
+            "zoneHint": "300 - 297"
+          },
+          {
+            "id": "final",
+            "label": "831 - 3",
+            "expected": "828",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "300",
+          "831",
+          "3",
+          "828",
+          "834",
+          "200"
+        ],
+        "celebration": "Smooth operator! 531 + 297 = 828!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "2,351 + 489",
+      "answer": "2840",
+      "visual": {
+        "mode": "add-round",
+        "original": 2351,
+        "addend": 489,
+        "rounded": 500,
+        "adjust": -11,
+        "stepA": "2,351 + 500 = 2,851",
+        "stepB": "2,851 - 11 = 2,840",
+        "expression": "2,351 + 500 - 11",
+        "finalAnswer": 2840
+      },
+      "walkthrough": [
+        "Add 2,351 + 489! 489 is just 11 below 500.",
+        "Add 500 first: 2,351 + 500 = 2,851.",
+        "Take away 11 (take away 10 → 2,841, then 1 → 2,840)!",
+        "Answer: 2,840!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 2,351 + 489 by jumping +500 and hopping back -11!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Round 489 up to",
+            "expected": "500",
+            "zoneHint": "Nearest hundred"
+          },
+          {
+            "id": "partA",
+            "label": "2,351 + 500",
+            "expected": "2851",
+            "zoneHint": "Easy add!"
+          },
+          {
+            "id": "partB",
+            "label": "Hop back",
+            "expected": "11",
+            "zoneHint": "500 - 489"
+          },
+          {
+            "id": "final",
+            "label": "2,851 - 11",
+            "expected": "2840",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "500",
+          "2851",
+          "11",
+          "2840",
+          "2862",
+          "9"
+        ],
+        "celebration": "Speed addition champ! 2,840!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "24 + 10",
+      "answer": "34",
+      "hint": "Just bump the tens digit by 1!",
+      "solutionSteps": [
+        "24 + 10 = 34."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "34"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "38 + 10",
+      "answer": "48",
+      "hint": "Bump the tens digit by 1!",
+      "solutionSteps": [
+        "38 + 10 = 48."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "48"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "83 + 10",
+      "answer": "93",
+      "hint": "8 tens + 1 ten = 9 tens → 93.",
+      "solutionSteps": [
+        "83 + 10 = 93."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "93"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "67 + 10",
+      "answer": "77",
+      "hint": "6 tens + 1 ten = 7 tens → 77.",
+      "solutionSteps": [
+        "67 + 10 = 77."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "77"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "25 + 9",
+      "answer": "34",
+      "hint": "25 + 10 - 1 = 34.",
+      "solutionSteps": [
+        "25 + 10 = 35.",
+        "35 - 1 = 34."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "34"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "46 + 9",
+      "answer": "55",
+      "hint": "46 + 10 - 1 = 55.",
+      "solutionSteps": [
+        "46 + 10 = 56.",
+        "56 - 1 = 55."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "55"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "72 + 9",
+      "answer": "81",
+      "hint": "72 + 10 - 1 = 81.",
+      "solutionSteps": [
+        "72 + 10 = 82.",
+        "82 - 1 = 81."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "81"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "56 + 8",
+      "answer": "64",
+      "hint": "56 + 10 - 2 = 64.",
+      "solutionSteps": [
+        "56 + 10 = 66.",
+        "66 - 2 = 64."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "64"
+      ]
+    },
+    {
+      "id": "ty-9",
+      "question": "37 + 8",
+      "answer": "45",
+      "hint": "37 + 10 - 2 = 45.",
+      "solutionSteps": [
+        "37 + 10 = 47.",
+        "47 - 2 = 45."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "45"
+      ]
+    },
+    {
+      "id": "ty-10",
+      "question": "65 + 7",
+      "answer": "72",
+      "hint": "65 + 10 - 3 = 72.",
+      "solutionSteps": [
+        "65 + 10 = 75.",
+        "75 - 3 = 72."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "72"
+      ]
+    },
+    {
+      "id": "ty-11",
+      "question": "26 + 21",
+      "answer": "47",
+      "hint": "Split: 26 + 20 = 46, then + 1 = 47.",
+      "solutionSteps": [
+        "26 + 20 = 46.",
+        "46 + 1 = 47."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "47"
+      ]
+    },
+    {
+      "id": "ty-12",
+      "question": "43 + 32",
+      "answer": "75",
+      "hint": "43 + 30 = 73, + 2 = 75.",
+      "solutionSteps": [
+        "43 + 30 = 73.",
+        "73 + 2 = 75."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "75"
+      ]
+    },
+    {
+      "id": "ty-13",
+      "question": "64 + 12",
+      "answer": "76",
+      "hint": "64 + 10 = 74, + 2 = 76.",
+      "solutionSteps": [
+        "64 + 10 = 74.",
+        "74 + 2 = 76."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "76"
+      ]
+    },
+    {
+      "id": "ty-14",
+      "question": "56 + 41",
+      "answer": "97",
+      "hint": "56 + 40 = 96, + 1 = 97.",
+      "solutionSteps": [
+        "56 + 40 = 96.",
+        "96 + 1 = 97."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "97"
+      ]
+    },
+    {
+      "id": "ty-15",
+      "question": "531 + 297",
+      "answer": "828",
+      "hint": "531 + 300 - 3 = 828.",
+      "solutionSteps": [
+        "531 + 300 = 831.",
+        "831 - 3 = 828."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "828"
+      ]
+    },
+    {
+      "id": "ty-16",
+      "question": "333 + 249",
+      "answer": "582",
+      "hint": "333 + 250 - 1 = 582.",
+      "solutionSteps": [
+        "333 + 250 = 583.",
+        "583 - 1 = 582."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "582"
+      ]
+    },
+    {
+      "id": "ty-17",
+      "question": "4,537 + 388",
+      "answer": "4925",
+      "hint": "4,537 + 400 - 12 = 4,925.",
+      "solutionSteps": [
+        "4,537 + 400 = 4,937.",
+        "4,937 - 12 = 4,925."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "4925"
+      ]
+    }
+  ]
+}

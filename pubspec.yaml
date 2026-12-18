@@ -1,0 +1,30 @@
+name: speed_math_adventure
+description: "Kid-friendly Speed Math Adventure with animations, 3D cube, drag-and-drop, voice narration, and 60 math tricks"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.5.3
+  flutter_tts: ^4.2.3
+  audioplayers: ^6.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/data/multiply/
+    - assets/data/add/
+    - assets/data/subtract/
+    - assets/data/divide/

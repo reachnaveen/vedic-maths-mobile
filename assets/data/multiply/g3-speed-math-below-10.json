@@ -1,0 +1,300 @@
+{
+  "id": "ch01-m1",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Magic Circles",
+  "methodName": "THE SPEED MATHEMATICS METHOD",
+  "subtitle": "Multiply numbers just below 10 with magic circles",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🎯",
+    "name": "Circle Starter"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g3-speed-math-below-10.json",
+  "kidIntro": "Forget memorizing boring times tables! Draw two little circles under the numbers and watch the answer appear like magic.",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Set Reference Number (10) & Draw Circles",
+      "description": "Put reference number (10) on the left and draw a circle underneath each number showing how far below 10 it is.",
+      "tip": "For 8, write -2 below 10. For 6, write -4 below 10."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Subtract Crossways",
+      "description": "Subtract diagonally — either way gives the exact same number!",
+      "tip": "8 - 4 = 4 (or 6 - 2 = 4). Pick whichever diagonal feels easier!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by the Reference Number (× 10)",
+      "description": "Multiply your crossways answer by the reference number 10 (just stick a zero on the end) to get your subtotal!",
+      "tip": "4 × 10 = 40! That is why 4 becomes the tens place!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Multiply the Circles & Add",
+      "description": "Multiply the two numbers inside the circles together and add that to your subtotal!",
+      "tip": "2 × 4 = 8 → 40 + 8 = 48!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "8 × 6",
+      "answer": "48",
+      "visual": {
+        "a": 8,
+        "b": 6,
+        "ref": 10,
+        "diffA": -2,
+        "diffB": -4,
+        "crossResult": 4,
+        "subtotal": 40,
+        "circleProduct": 8,
+        "finalAnswer": 48,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Start with 8 × 6 using Reference Number (10) on the left!",
+        "Draw circles below: 8 is 2 below 10 (-2), and 6 is 4 below 10 (-4).",
+        "Subtract crossways: 8 - 4 = 4 (or 6 - 2 = 4).",
+        "Multiply by Reference Number (10): 4 × 10 = 40!",
+        "Multiply the circles (2 × 4 = 8) and add: 40 + 8 = 48!"
+      ],
+      "dragChallenge": {
+        "instruction": "Drag the missing numbers into the magic circles, ×10 subtotal, and circle product for 8 × 6!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 8",
+            "expected": "-2",
+            "zoneHint": "8 - 10 = ?"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 6",
+            "expected": "-4",
+            "zoneHint": "6 - 10 = ?"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "40",
+            "zoneHint": "(8 - 4) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Multiply circles",
+            "expected": "8",
+            "zoneHint": "2 × 4 = ?"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-4",
+          "40",
+          "8",
+          "60",
+          "6"
+        ],
+        "celebration": "Woohoo! (4 × 10) + (2 × 4) = 40 + 8 = 48!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "7 × 8",
+      "answer": "56",
+      "visual": {
+        "a": 7,
+        "b": 8,
+        "ref": 10,
+        "diffA": -3,
+        "diffB": -2,
+        "crossResult": 5,
+        "subtotal": 50,
+        "circleProduct": 6,
+        "finalAnswer": 56,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Start with 7 × 8 using Reference Number (10) on the left!",
+        "7 is 3 below 10 (-3). 8 is 2 below 10 (-2).",
+        "Subtract crossways: 7 - 2 = 5 (or 8 - 3 = 5).",
+        "Multiply by Reference Number (10): 5 × 10 = 50!",
+        "Multiply the circles (3 × 2 = 6) and add: 50 + 6 = 56!"
+      ],
+      "dragChallenge": {
+        "instruction": "Build the circle + Reference (10) solution for 7 × 8!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 7",
+            "expected": "-3",
+            "zoneHint": "7 - 10 = ?"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 8",
+            "expected": "-2",
+            "zoneHint": "8 - 10 = ?"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "50",
+            "zoneHint": "(7 - 2) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Multiply circles",
+            "expected": "6",
+            "zoneHint": "3 × 2 = ?"
+          }
+        ],
+        "tiles": [
+          "-3",
+          "-2",
+          "50",
+          "6",
+          "40",
+          "5"
+        ],
+        "celebration": "Spot on! (5 × 10) + (3 × 2) = 50 + 6 = 56!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "9 × 9",
+      "answer": "81",
+      "hint": "Circles below 10: 1 and 1. Crossways: 9 - 1 = 8. Circles: 1 × 1 = 1.",
+      "solutionSteps": [
+        "9 is 1 below 10; 9 is 1 below 10.",
+        "9 - 1 = 8 (tens digit).",
+        "1 × 1 = 1 (ones digit).",
+        "Answer: 81."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "81"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "8 × 8",
+      "answer": "64",
+      "hint": "Circles below 10: 2 and 2. Crossways: 8 - 2 = 6. Circles: 2 × 2 = 4.",
+      "solutionSteps": [
+        "8 is 2 below 10; 8 is 2 below 10.",
+        "8 - 2 = 6.",
+        "2 × 2 = 4.",
+        "Answer: 64."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "64"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "7 × 7",
+      "answer": "49",
+      "hint": "Circles below 10: 3 and 3. Crossways: 7 - 3 = 4. Circles: 3 × 3 = 9.",
+      "solutionSteps": [
+        "7 is 3 below 10; 7 is 3 below 10.",
+        "7 - 3 = 4.",
+        "3 × 3 = 9.",
+        "Answer: 49."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "49"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "7 × 9",
+      "answer": "63",
+      "hint": "Circles below 10: 3 and 1. Crossways: 7 - 1 = 6. Circles: 3 × 1 = 3.",
+      "solutionSteps": [
+        "7 is 3 below 10; 9 is 1 below 10.",
+        "7 - 1 = 6 (or 9 - 3 = 6).",
+        "3 × 1 = 3.",
+        "Answer: 63."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "63"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "8 × 9",
+      "answer": "72",
+      "hint": "Circles below 10: 2 and 1. Crossways: 8 - 1 = 7. Circles: 2 × 1 = 2.",
+      "solutionSteps": [
+        "8 is 2 below 10; 9 is 1 below 10.",
+        "8 - 1 = 7.",
+        "2 × 1 = 2.",
+        "Answer: 72."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "72"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "9 × 6",
+      "answer": "54",
+      "hint": "Circles below 10: 1 and 4. Crossways: 6 - 1 = 5. Circles: 1 × 4 = 4.",
+      "solutionSteps": [
+        "9 is 1 below 10; 6 is 4 below 10.",
+        "6 - 1 = 5 (or 9 - 4 = 5).",
+        "1 × 4 = 4.",
+        "Answer: 54."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "54"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "5 × 9",
+      "answer": "45",
+      "hint": "Circles below 10: 5 and 1. Crossways: 5 - 1 = 4. Circles: 5 × 1 = 5.",
+      "solutionSteps": [
+        "5 is 5 below 10; 9 is 1 below 10.",
+        "5 - 1 = 4.",
+        "5 × 1 = 5.",
+        "Answer: 45."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "45"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "8 × 7",
+      "answer": "56",
+      "hint": "Circles below 10: 2 and 3. Crossways: 8 - 3 = 5. Circles: 2 × 3 = 6.",
+      "solutionSteps": [
+        "8 is 2 below 10; 7 is 3 below 10.",
+        "8 - 3 = 5.",
+        "2 × 3 = 6.",
+        "Answer: 56."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "56"
+      ]
+    }
+  ]
+}

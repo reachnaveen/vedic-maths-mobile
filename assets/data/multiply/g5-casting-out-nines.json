@@ -1,0 +1,245 @@
+{
+  "id": "ch05-m2",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Casting Out 9s",
+  "methodName": "CASTING OUT NINES SHORTCUT",
+  "subtitle": "Zap every 9 and every pair that adds to 9 — they act like zero!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "💥",
+    "name": "Nine Zapper"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/multiply/g5-casting-out-nines.json",
+  "kidIntro": "Here is a mind-blowing secret: whenever you add 9 to a digit sum, it comes right back to the same digit! So you can ZAP every 9 and every pair adding to 9!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Zap Every 9",
+      "description": "Cross out any digit 9 immediately — it counts as 0!",
+      "tip": "In 89,045, zap the 9 right away!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Zap Pairs Adding to 9",
+      "description": "Cross out any digits that add to 9 (like 4+5, 3+6, 2+7, 1+8)!",
+      "tip": "In 89,045, zap 4 and 5 too — only 8 is left!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply Remaining Digits",
+      "description": "Multiply the leftover substitute digits (if everything vanished, the substitute is 0!).",
+      "tip": "Anything times 0 is 0!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Catch Mistakes Fast",
+      "description": "Zap 9s in the claimed answer. If the leftover digit does not match, you caught a bug!",
+      "tip": "In 456 × 831 = 368,936, left gives 0, answer gives 8 — caught!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Check: 137 × 456 = 62,472",
+      "answer": "3 = 3 (Correct)",
+      "visual": {
+        "operation": "×",
+        "leftNum": "137",
+        "rightNum": "456",
+        "claimedAnswer": "62472",
+        "leftSub": 2,
+        "rightSub": 6,
+        "combinedSub": 3,
+        "answerSub": 3,
+        "isCorrect": true,
+        "castPairs": [
+          "4+5",
+          "2+7"
+        ]
+      },
+      "walkthrough": [
+        "Let’s zap nines in 137 × 456 = 62,472!",
+        "137 → 1+3+7=11 → 2. In 456, zap 4+5=9, leaving 6!",
+        "Multiply substitutes: 2 × 6 = 12 → 1+2 = 3.",
+        "In 62,472, zap 2+7=9! Leftover: 6+4+2=12 → 3. Match!"
+      ],
+      "dragChallenge": {
+        "instruction": "Zap the 9s and drag the surviving substitutes for 137 × 456 = 62,472!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 137",
+            "expected": "2",
+            "zoneHint": "1 + 3 + 7 = 11 → ?"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 456 (zap 4+5)",
+            "expected": "6",
+            "zoneHint": "Zap 4+5, left with ?"
+          },
+          {
+            "id": "combinedSub",
+            "label": "2 × 6 reduced",
+            "expected": "3",
+            "zoneHint": "12 → 1 + 2"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 62,472",
+            "expected": "3",
+            "zoneHint": "Zap 2+7, then 6+4+2 → ?"
+          }
+        ],
+        "tiles": [
+          "2",
+          "6",
+          "3",
+          "3",
+          "9",
+          "5"
+        ],
+        "celebration": "Nine-Zapper victory! 3 = 3!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "Catch the Bug: 456 × 831 = 368,936",
+      "answer": "0 ≠ 8 (Wrong! Fix: 378,936)",
+      "visual": {
+        "operation": "×",
+        "leftNum": "456",
+        "rightNum": "831",
+        "claimedAnswer": "368936",
+        "leftSub": 6,
+        "rightSub": 3,
+        "combinedSub": 0,
+        "answerSub": 8,
+        "isCorrect": false,
+        "castPairs": [
+          "4+5",
+          "8+1",
+          "3+6",
+          "9"
+        ]
+      },
+      "walkthrough": [
+        "Detective alert! Check 456 × 831 = 368,936.",
+        "456: zap 4+5 → 6. 831: zap 8+1 → 3.",
+        "Multiply: 6 × 3 = 18 → zap 1+8 = 9 → 0!",
+        "In 368,936: zap 3+6, zap 9, zap 3+6 → leaves 8! 0 ≠ 8 — MISTAKE CAUGHT! (Real answer: 378,936 → 0!)"
+      ],
+      "dragChallenge": {
+        "instruction": "Catch the bug in 456 × 831 = 368,936!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 456",
+            "expected": "6",
+            "zoneHint": "Zap 4+5"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 831",
+            "expected": "3",
+            "zoneHint": "Zap 8+1"
+          },
+          {
+            "id": "combinedSub",
+            "label": "6 × 3 (cast out 9)",
+            "expected": "0",
+            "zoneHint": "18 → 9 → 0"
+          },
+          {
+            "id": "answerSub",
+            "label": "Leftover in 368,936",
+            "expected": "8",
+            "zoneHint": "Zap 3+6, 9, 3+6"
+          }
+        ],
+        "tiles": [
+          "6",
+          "3",
+          "0",
+          "8",
+          "1",
+          "4"
+        ],
+        "celebration": "Bug busted! 0 ≠ 8 — changing 6 to 7 makes 378,936!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Cast out 9s to find the substitute of 89,045",
+      "answer": "8",
+      "hint": "Zap 9 and zap 4+5. Only 8 remains!",
+      "solutionSteps": [
+        "Zap 9.",
+        "Zap 4 + 5 = 9.",
+        "0 + 8 = 8."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "8"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "Cast out 9s to find the substitute of 12,345,678",
+      "answer": "0",
+      "acceptedAnswers": [
+        "0",
+        "9"
+      ],
+      "hint": "Pair up: 1+8, 2+7, 3+6, 4+5 — every single digit zaps!",
+      "solutionSteps": [
+        "1+8=9, 2+7=9, 3+6=9, 4+5=9.",
+        "Everything zaps → 0!"
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-3",
+      "question": "Is 456 × 831 = 378,936 right or wrong?",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "true",
+        "correct"
+      ],
+      "hint": "456→6, 831→3, 6×3=18→0. In 378,936: zap 3+6, 9, and 3+7+8=18→0!",
+      "solutionSteps": [
+        "456 → 6; 831 → 3; 6×3=18 → 0.",
+        "378,936: zap 9, 3+6, then 7+8+3=18 → 0.",
+        "0 = 0 — Right!"
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-4",
+      "question": "Is 234 × 198 = 46,322 right or wrong?",
+      "answer": "wrong",
+      "acceptedAnswers": [
+        "wrong",
+        "no",
+        "false",
+        "incorrect"
+      ],
+      "hint": "234→0 (2+3+4=9), so answer must give 0. Check 4+6+3+2+2=17→8 ≠ 0!",
+      "solutionSteps": [
+        "234 → 2+3+4=9 → 0.",
+        "Product substitute must be 0.",
+        "46,322 → 4+6+3+2+2=17 → 8 ≠ 0.",
+        "Wrong! (Real answer: 46,332.)"
+      ],
+      "targetSeconds": 12
+    }
+  ]
+}

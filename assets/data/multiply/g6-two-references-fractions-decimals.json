@@ -1,0 +1,234 @@
+{
+  "id": "ch10-m3",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Fraction & Decimal Refs",
+  "methodName": "FRACTIONS, DIVISION & DECIMALS AS FACTORS",
+  "subtitle": "Use (100 ÷ 2), (100 × 3½), or (100 × 0.6) to unlock ANY pair of numbers!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "👑",
+    "name": "Reference Grandmaster"
+  },
+  "visualEngine": "two-references",
+  "jsonPath": "data/multiply/g6-two-references-fractions-decimals.json",
+  "kidIntro": "Your second reference doesn’t even have to be bigger — you can DIVIDE by 2 (100 ÷ 2 = 50), or multiply by 0.6 (60) or 3½ (350)!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Choose a Smart Factor",
+      "description": "For 96 × 48, pick (100 ÷ 2) → refs 100 and 50! For 98 × 58, pick (100 × 0.6) → refs 100 and 60!",
+      "tip": "Pick a factor that divides evenly into your first circle!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Apply Factor to First Circle",
+      "description": "Divide (or multiply) the first circle by your factor!",
+      "tip": "For 96 × 48: -4 ÷ 2 = -2!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Combine Crossways & × Main Ref",
+      "description": "Combine with the second number, then multiply by 100!",
+      "tip": "48 - 2 = 46 → ×100 = 4,600!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add Original Circle Product",
+      "description": "Multiply the original two circles (-4 × -2 = 8) and add!",
+      "tip": "4,600 + 8 = 4,608!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "96 × 48",
+      "answer": "4608",
+      "visual": {
+        "a": 96,
+        "b": 48,
+        "baseRef": 100,
+        "factorLabel": "÷ 2",
+        "secondRef": 50,
+        "diffA": -4,
+        "diffB": -2,
+        "scaledDiffA": -2,
+        "crossResult": 46,
+        "subtotal": 4600,
+        "circleProduct": 8,
+        "finalAnswer": 4608
+      },
+      "walkthrough": [
+        "Use (100 ÷ 2) for 96 × 48 (refs 100 and 50).",
+        "96 is -4 below 100; 48 is -2 below 50.",
+        "Divide first circle by 2: -4 ÷ 2 = -2. Crossways: 48 - 2 = 46 → 4,600!",
+        "Original circles: 4 × 2 = 8 → 4,608!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use (100 ÷ 2) to solve 96 × 48!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle for 96 (ref 100)",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "scaledDiffA",
+            "label": "Scaled (-4 ÷ 2)",
+            "expected": "-2",
+            "zoneHint": "-4 ÷ 2"
+          },
+          {
+            "id": "subtotal",
+            "label": "(48 - 2) × 100",
+            "expected": "4600",
+            "zoneHint": "46 × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Original circles (-4×-2)",
+            "expected": "8",
+            "zoneHint": "4 × 2"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-2",
+          "4600",
+          "8",
+          "4400",
+          "4"
+        ],
+        "celebration": "Division-factor wizard! 96 × 48 = 4,608!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "94 × 345",
+      "answer": "32430",
+      "visual": {
+        "a": 94,
+        "b": 345,
+        "baseRef": 100,
+        "factorLabel": "× 3½",
+        "secondRef": 350,
+        "diffA": -6,
+        "diffB": -5,
+        "scaledDiffA": -21,
+        "crossResult": 324,
+        "subtotal": 32400,
+        "circleProduct": 30,
+        "finalAnswer": 32430
+      },
+      "walkthrough": [
+        "Use (100 × 3½) for 94 × 345 (refs 100 and 350).",
+        "94 is -6 below 100; 345 is -5 below 350.",
+        "Scale -6 × 3½ = -21. Crossways: 345 - 21 = 324 → 32,400!",
+        "Original circles: 6 × 5 = 30 → 32,430!"
+      ],
+      "dragChallenge": {
+        "instruction": "Tackle 94 × 345 using (100 × 3½)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle for 94",
+            "expected": "-6",
+            "zoneHint": "94 - 100"
+          },
+          {
+            "id": "scaledDiffA",
+            "label": "Scaled (-6 × 3½)",
+            "expected": "-21",
+            "zoneHint": "-18 + -3"
+          },
+          {
+            "id": "subtotal",
+            "label": "(345 - 21) × 100",
+            "expected": "32400",
+            "zoneHint": "324 × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Original circles (-6×-5)",
+            "expected": "30",
+            "zoneHint": "6 × 5"
+          }
+        ],
+        "tiles": [
+          "-6",
+          "-21",
+          "32400",
+          "30",
+          "32700",
+          "18"
+        ],
+        "celebration": "Grandmaster unlocked! 94 × 345 = 32,430!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "92 × 147",
+      "answer": "13524",
+      "hint": "(100 × 1½): 92(-8), 147(-3). Scale -8×1.5=-12 → (147-12)×100 = 13,500 + 24.",
+      "solutionSteps": [
+        "Ref (100 × 1½): 92(-8), 147(-3).",
+        "-8 × 1½ = -12; 147 - 12 = 135 → 13,500.",
+        "8 × 3 = 24 → 13,524."
+      ],
+      "targetSeconds": 16,
+      "acceptedAnswers": [
+        "13524"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "88 × 172",
+      "answer": "15136",
+      "hint": "(100 × 1¾) or (100 × 2): with (100×2), 88(-12), 172(-28) → scale -24 → 14,800 + 336 = 15,136.",
+      "solutionSteps": [
+        "Ref (100 × 1¾): 88(-12), 172(-3).",
+        "-12 × 1¾ = -21; 172 - 21 = 151 → 15,100.",
+        "12 × 3 = 36 → 15,136."
+      ],
+      "targetSeconds": 18,
+      "acceptedAnswers": [
+        "15136"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "94 × 68",
+      "answer": "6392",
+      "hint": "(100 × 0.7): 94(-6), 68(-2). Scale -6×0.7=-4.2 → (68-4.2)×100 = 6,380 + 12.",
+      "solutionSteps": [
+        "Ref (100 × 0.7): 94(-6), 68(-2).",
+        "-6 × 0.7 = -4.2; 68 - 4.2 = 63.8 → 6,380.",
+        "6 × 2 = 12 → 6,392."
+      ],
+      "targetSeconds": 18,
+      "acceptedAnswers": [
+        "6392"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "96 × 372",
+      "answer": "35712",
+      "hint": "(100 × 3¾): 96(-4), 372(-3). Scale -4×3.75=-15 → (372-15)×100 = 35,700 + 12.",
+      "solutionSteps": [
+        "Ref (100 × 3¾): 96(-4), 372(-3).",
+        "-4 × 3¾ = -15; 372 - 15 = 357 → 35,700.",
+        "4 × 3 = 12 → 35,712."
+      ],
+      "targetSeconds": 18,
+      "acceptedAnswers": [
+        "35712"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "ch02-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Double Circles",
+  "methodName": "DOUBLE MULTIPLICATION",
+  "subtitle": "Stack a second pair of circles when the first circles are tricky to multiply!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🫧",
+    "name": "Double Bubble Pro"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g5-double-multiplication.json",
+  "kidIntro": "What if you forget 8 × 6 when solving 92 × 94? Just draw a SECOND row of circles underneath to solve 8 × 6 too!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "First Row (Ref 100)",
+      "description": "Write (100) and find how far each number is below 100.",
+      "tip": "92 is -8 and 94 is -6."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Crossways Subtotal",
+      "description": "Subtract crossways and multiply by 100.",
+      "tip": "92 - 6 = 86 → 8,600!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Second Row (Ref 10)",
+      "description": "Draw mini circles below 8 and 6 using reference (10): -2 and -4!",
+      "tip": "8 - 4 = 4 (tens), 2 × 4 = 8 (ones) → 48!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Combine Both Results",
+      "description": "Add the mini-circle result (48) to your subtotal (8,600)!",
+      "tip": "8,600 + 48 = 8,648!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "92 × 94",
+      "answer": "8648",
+      "visual": {
+        "a": 92,
+        "b": 94,
+        "ref": 100,
+        "diffA": -8,
+        "diffB": -6,
+        "crossResult": 86,
+        "subtotal": 8600,
+        "circleProduct": 48,
+        "finalAnswer": 8648,
+        "showRef": true,
+        "nested": {
+          "a": 8,
+          "b": 6,
+          "ref": 10,
+          "diffA": -2,
+          "diffB": -4,
+          "result": 48
+        }
+      },
+      "walkthrough": [
+        "Start 92 × 94 with Reference (100). Circles: -8 and -6.",
+        "Crossways: 92 - 6 = 86 → ×100 = 8,600.",
+        "Combine crossways: 92 − 6 = 86.",
+        "Multiply by Reference Number (100): 86 × 100 = 8,600!",
+        "Add together: 8,600 + 48 = 8,648!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Double Multiplication to solve 92 × 94!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 92",
+            "expected": "-8",
+            "zoneHint": "92 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 94",
+            "expected": "-6",
+            "zoneHint": "94 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "8600",
+            "zoneHint": "(92 - 6) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Nested 8 × 6 result",
+            "expected": "48",
+            "zoneHint": "Mini circles -2, -4 → 48"
+          }
+        ],
+        "tiles": [
+          "-8",
+          "-6",
+          "8600",
+          "48",
+          "8800",
+          "42"
+        ],
+        "celebration": "Double-bubble mastery! 92 × 94 = 8,648!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "92 × 94",
+      "answer": "8648",
+      "hint": "Ref 100: -8, -6 → 8,600. Nested 8×6 (Ref 10: -2, -4) = 48.",
+      "solutionSteps": [
+        "Ref 100 circles: -8 and -6.",
+        "92 - 6 = 86 → 8,600.",
+        "8 × 6 = 48 (nested circles -2, -4).",
+        "8,600 + 48 = 8,648."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "8648"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "93 × 92",
+      "answer": "8556",
+      "hint": "Ref 100: -7, -8 → 8,500. Nested 7×8 = 56.",
+      "solutionSteps": [
+        "Circles: -7 and -8.",
+        "93 - 8 = 85 → 8,500.",
+        "7 × 8 = 56 (nested -3, -2).",
+        "8,500 + 56 = 8,556."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "8556"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "91 × 93",
+      "answer": "8463",
+      "hint": "Ref 100: -9, -7 → 8,400. Nested 9×7 = 63.",
+      "solutionSteps": [
+        "Circles: -9 and -7.",
+        "91 - 7 = 84 → 8,400.",
+        "9 × 7 = 63.",
+        "8,400 + 63 = 8,463."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "8463"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "94 × 93",
+      "answer": "8742",
+      "hint": "Ref 100: -6, -7 → 8,700. Nested 6×7 = 42.",
+      "solutionSteps": [
+        "Circles: -6 and -7.",
+        "94 - 7 = 87 → 8,700.",
+        "6 × 7 = 42.",
+        "8,700 + 42 = 8,742."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "8742"
+      ]
+    }
+  ]
+}

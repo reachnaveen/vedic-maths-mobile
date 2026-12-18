@@ -1,0 +1,292 @@
+{
+  "id": "ch09-m1",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Decimals",
+  "methodName": "IGNORING & PLACING THE DECIMAL POINT",
+  "subtitle": "Ignore the dots, multiply normally, then hop the dot back in!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🐸",
+    "name": "Decimal Hopper"
+  },
+  "visualEngine": "decimal-shift",
+  "jsonPath": "data/multiply/g5-multiplying-decimals.json",
+  "kidIntro": "Decimals are NOT scary! Hide the decimal points, multiply with your Speed Math circles, then count the total hops and drop the dot back in!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Hide the Decimal Points",
+      "description": "Pretend the decimal points aren’t there and multiply the whole numbers.",
+      "tip": "1.2 × 1.4 becomes 12 × 14 = 168!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Count Digits After the Dots",
+      "description": "Count EVERY digit to the right of the decimal point in BOTH numbers.",
+      "tip": "1.2 has 1 digit; 1.4 has 1 digit → Total = 2 hops!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Frog-Hop Left!",
+      "description": "Start at the right end of your answer and hop left that many places!",
+      "tip": "168 → hop 2 left → 1.68! Add leading zeros if you run out of digits (0.0182)!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "1.2 × 1.4",
+      "answer": "1.68",
+      "visual": {
+        "factorA": "1.2",
+        "factorB": "1.4",
+        "wholeA": 12,
+        "wholeB": 14,
+        "wholeResult": "168",
+        "decimalsA": 1,
+        "decimalsB": 1,
+        "totalHops": 2,
+        "finalAnswer": "1.68",
+        "paddedDigits": "168",
+        "dotIndex": 1
+      },
+      "walkthrough": [
+        "Hide the dots: 1.2 × 1.4 becomes 12 × 14.",
+        "Use Teen Circles on 12 × 14: 160 + 8 = 168.",
+        "Count decimal places: 1 in 1.2 + 1 in 1.4 = 2 total hops!",
+        "Hop the dot 2 places left in 168 → 1.68!"
+      ],
+      "dragChallenge": {
+        "instruction": "Hop the decimal point into the exact right spot for 1.2 × 1.4 (12 × 14 = 168)!",
+        "slots": [
+          {
+            "id": "hops",
+            "label": "Total decimal hops",
+            "expected": "2",
+            "zoneHint": "1 + 1"
+          },
+          {
+            "id": "placed",
+            "label": "Final decimal answer",
+            "expected": "1.68",
+            "zoneHint": "Hop 2 left in 168"
+          }
+        ],
+        "tiles": [
+          "2",
+          "1.68",
+          "16.8",
+          "0.168",
+          "1",
+          "3"
+        ],
+        "celebration": "Ribbit! Right on the lily pad: 1.68!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "0.13 × 0.14",
+      "answer": "0.0182",
+      "visual": {
+        "factorA": "0.13",
+        "factorB": "0.14",
+        "wholeA": 13,
+        "wholeB": 14,
+        "wholeResult": "182",
+        "decimalsA": 2,
+        "decimalsB": 2,
+        "totalHops": 4,
+        "finalAnswer": "0.0182",
+        "paddedDigits": "00182",
+        "dotIndex": 1
+      },
+      "walkthrough": [
+        "Hide the dots: 13 × 14 = 182.",
+        "Count decimal digits: 2 in 0.13 + 2 in 0.14 = 4 total hops!",
+        "182 only has 3 digits, so add a helper zero in front: 0182.",
+        "Hop 4 places left → 0.0182!"
+      ],
+      "dragChallenge": {
+        "instruction": "Careful — 4 decimal hops! Place the decimal for 0.13 × 0.14 (13 × 14 = 182).",
+        "slots": [
+          {
+            "id": "hops",
+            "label": "Total decimal hops",
+            "expected": "4",
+            "zoneHint": "2 + 2"
+          },
+          {
+            "id": "placed",
+            "label": "Final decimal answer",
+            "expected": "0.0182",
+            "zoneHint": "4 digits after dot!"
+          }
+        ],
+        "tiles": [
+          "4",
+          "0.0182",
+          "0.182",
+          "1.82",
+          "3",
+          "2"
+        ],
+        "celebration": "Super precision! 0.0182!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "1.2 × 1.2",
+      "answer": "1.44",
+      "hint": "12 × 12 = 144; 2 hops left → 1.44.",
+      "solutionSteps": [
+        "12 × 12 = 144.",
+        "1 + 1 = 2 decimal places.",
+        "Answer: 1.44."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "1.44"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "1.4 × 1.4",
+      "answer": "1.96",
+      "hint": "14 × 14 = 196; 2 hops left → 1.96.",
+      "solutionSteps": [
+        "14 × 14 = 196.",
+        "2 decimal places.",
+        "Answer: 1.96."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "1.96"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "12 × 0.14",
+      "answer": "1.68",
+      "hint": "12 × 14 = 168; 0 + 2 = 2 hops left.",
+      "solutionSteps": [
+        "12 × 14 = 168.",
+        "0 + 2 = 2 decimal places.",
+        "Answer: 1.68."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "1.68"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "96 × 0.97",
+      "answer": "93.12",
+      "hint": "96 × 97 = 9,312; 2 hops left.",
+      "solutionSteps": [
+        "96 × 97 = 9,312.",
+        "2 decimal places.",
+        "Answer: 93.12."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "93.12"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "0.96 × 9.6",
+      "answer": "9.216",
+      "hint": "96 × 96 = 9,216; 2 + 1 = 3 hops left.",
+      "solutionSteps": [
+        "96 × 96 = 9,216.",
+        "2 + 1 = 3 decimal places.",
+        "Answer: 9.216."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "9.216"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "5 × 1.5",
+      "answer": "7.5",
+      "hint": "5 × 15 = 75; 1 hop left.",
+      "solutionSteps": [
+        "5 × 15 = 75.",
+        "1 decimal place.",
+        "Answer: 7.5."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "22 × 2.4",
+      "answer": "52.8",
+      "hint": "22 × 24 = 528 (Ref 20); 1 hop left.",
+      "solutionSteps": [
+        "22 × 24 = 528.",
+        "1 decimal place.",
+        "Answer: 52.8."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "52.8"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "0.48 × 4.8",
+      "answer": "2.304",
+      "hint": "48 × 48 = 2,304 (Ref 50); 2 + 1 = 3 hops.",
+      "solutionSteps": [
+        "48 × 48 = 2,304.",
+        "3 decimal places.",
+        "Answer: 2.304."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "2.304"
+      ]
+    },
+    {
+      "id": "ty-9",
+      "question": "0.048 × 0.48",
+      "answer": "0.02304",
+      "hint": "48 × 48 = 2,304; 3 + 2 = 5 hops left.",
+      "solutionSteps": [
+        "48 × 48 = 2,304.",
+        "3 + 2 = 5 decimal places.",
+        "Answer: 0.02304."
+      ],
+      "targetSeconds": 13,
+      "acceptedAnswers": [
+        "0.02304"
+      ]
+    },
+    {
+      "id": "ty-10",
+      "question": "0.0023 × 0.23",
+      "answer": "0.000529",
+      "hint": "23 × 23 = 529 (Ref 20); 4 + 2 = 6 hops left.",
+      "solutionSteps": [
+        "23 × 23 = 529.",
+        "4 + 2 = 6 decimal places.",
+        "Answer: 0.000529."
+      ],
+      "targetSeconds": 14,
+      "acceptedAnswers": [
+        "0.000529"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "ch02-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Reference 100",
+  "methodName": "USING 100 AS A REFERENCE NUMBER",
+  "subtitle": "Never get tripped up by zeros like 98 × 98 = 9,604!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "💯",
+    "name": "Century Ace"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g4-reference-number-100.json",
+  "kidIntro": "When you multiply by reference (100), you get two zeros at the end — so adding a single digit like 4 gives 9,604 automatically!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Set Reference (100)",
+      "description": "Write (100) to the left and draw minus circles below both numbers.",
+      "tip": "98 is -2 below 100."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Subtract Crossways",
+      "description": "Subtract diagonally to get the hundreds value.",
+      "tip": "98 - 2 = 96."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by 100",
+      "description": "Attach two zeros to make your subtotal.",
+      "tip": "96 × 100 = 9,600!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add the Circle Product",
+      "description": "Multiply the circle numbers and add to the subtotal.",
+      "tip": "2 × 2 = 4, and 9,600 + 4 = 9,604 (not 964!)."
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "98 × 98",
+      "answer": "9604",
+      "visual": {
+        "a": 98,
+        "b": 98,
+        "ref": 100,
+        "diffA": -2,
+        "diffB": -2,
+        "crossResult": 96,
+        "subtotal": 9600,
+        "circleProduct": 4,
+        "finalAnswer": 9604,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Use reference number (100) for 98 × 98.",
+        "Both 98s are -2 below 100.",
+        "Combine crossways: 98 − 2 = 96.",
+        "Multiply by Reference Number (100): 96 × 100 = 9,600!",
+        "Multiply circles: 2 × 2 = 4. Add: 9,600 + 4 = 9,604!"
+      ],
+      "dragChallenge": {
+        "instruction": "Watch that zero! Drag the right tiles for 98 × 98 with Reference (100).",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 98",
+            "expected": "-2",
+            "zoneHint": "98 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 98",
+            "expected": "-2",
+            "zoneHint": "98 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "9600",
+            "zoneHint": "96 × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "4",
+            "zoneHint": "2 × 2"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-2",
+          "9600",
+          "4",
+          "960",
+          "8"
+        ],
+        "celebration": "Zero-trap dodged! 9,600 + 4 = 9,604!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "96 × 97",
+      "answer": "9312",
+      "visual": {
+        "a": 96,
+        "b": 97,
+        "ref": 100,
+        "diffA": -4,
+        "diffB": -3,
+        "crossResult": 93,
+        "subtotal": 9300,
+        "circleProduct": 12,
+        "finalAnswer": 9312,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Write (100) to the left of 96 × 97.",
+        "Circles below: -4 and -3.",
+        "Combine crossways: 96 − 3 = 93.",
+        "Multiply by Reference Number (100): 93 × 100 = 9,300!",
+        "Circles: 4 × 3 = 12 → 9,300 + 12 = 9,312!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 96 × 97 using Reference (100)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 96",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 97",
+            "expected": "-3",
+            "zoneHint": "97 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "9300",
+            "zoneHint": "93 × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "12",
+            "zoneHint": "4 × 3"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-3",
+          "9300",
+          "12",
+          "9200",
+          "7"
+        ],
+        "celebration": "Spot on! 9,300 + 12 = 9,312!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "96 × 96",
+      "answer": "9216",
+      "hint": "Ref 100: -4, -4. 9,200 + 16.",
+      "solutionSteps": [
+        "Circles: -4, -4.",
+        "96 - 4 = 92 → 9,200.",
+        "4 × 4 = 16.",
+        "9,200 + 16 = 9,216."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9216"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "97 × 97",
+      "answer": "9409",
+      "hint": "Ref 100: -3, -3. 9,400 + 9 = 9,409 (remember the 0!).",
+      "solutionSteps": [
+        "Circles: -3, -3.",
+        "97 - 3 = 94 → 9,400.",
+        "3 × 3 = 9.",
+        "9,400 + 9 = 9,409."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9409"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "99 × 99",
+      "answer": "9801",
+      "hint": "Ref 100: -1, -1. 9,800 + 1 = 9,801.",
+      "solutionSteps": [
+        "Circles: -1, -1.",
+        "99 - 1 = 98 → 9,800.",
+        "1 × 1 = 1.",
+        "9,800 + 1 = 9,801."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "9801"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "95 × 95",
+      "answer": "9025",
+      "hint": "Ref 100: -5, -5. 9,000 + 25.",
+      "solutionSteps": [
+        "Circles: -5, -5.",
+        "95 - 5 = 90 → 9,000.",
+        "5 × 5 = 25.",
+        "9,000 + 25 = 9,025."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9025"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "98 × 97",
+      "answer": "9506",
+      "hint": "Ref 100: -2, -3. 9,500 + 6 = 9,506.",
+      "solutionSteps": [
+        "Circles: -2, -3.",
+        "97 - 2 = 95 → 9,500.",
+        "2 × 3 = 6.",
+        "9,500 + 6 = 9,506."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9506"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "ch12-m5",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "subtract",
+  "operationLabel": "Subtract",
+  "topic": "Subtraction Checks",
+  "methodName": "CHECKING SUBTRACTION BY CASTING OUT NINES",
+  "subtitle": "Add the bottom two substitutes upward to check any subtraction!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🕵️‍♂️",
+    "name": "Error Buster"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/subtract/g5-checking-subtraction-casting-nines.json",
+  "kidIntro": "To check a subtraction like 8,465 - 3,896 = 4,569, just ADD upward! The substitute of the answer plus the subtracted number must equal the top number’s substitute!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Find Substitutes for All Three Numbers",
+      "description": "Cast out 9s in the top number, the subtracted number, and your answer.",
+      "tip": "8,465 → 5; 3,896 → 8; 4,569 → 6."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add Upward!",
+      "description": "Add the answer’s substitute + the subtracted number’s substitute (reduce to 1 digit).",
+      "tip": "6 + 8 = 14 → 1 + 4 = 5!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Compare with the Top Number",
+      "description": "If it matches the top number’s substitute, your subtraction checks out!",
+      "tip": "5 matches 5 — Confirmed!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Check: 8,465 - 3,896 = 4,569",
+      "answer": "6 + 8 → 5 = 5 (Correct)",
+      "visual": {
+        "operation": "-",
+        "leftNum": "4569 (ans)",
+        "rightNum": "3896 (sub)",
+        "claimedAnswer": "8465",
+        "leftSub": 6,
+        "rightSub": 8,
+        "combinedSub": 5,
+        "answerSub": 5,
+        "isCorrect": true,
+        "castPairs": [
+          "4+5",
+          "9",
+          "3+6"
+        ]
+      },
+      "walkthrough": [
+        "Check 8,465 - 3,896 = 4,569 by adding upward!",
+        "4,569: zap 4+5 and 9 → 6. 3,896: zap 3+6 and 9 → 8.",
+        "Add upward: 6 + 8 = 14 → 1 + 4 = 5.",
+        "Top number 8,465: zap 4+5 → 8+6=14 → 5! 5 = 5, correct!"
+      ],
+      "dragChallenge": {
+        "instruction": "Add upward with substitutes to check 8,465 - 3,896 = 4,569!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 4,569",
+            "expected": "6",
+            "zoneHint": "Zap 4+5 and 9"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 3,896",
+            "expected": "8",
+            "zoneHint": "Zap 3+6 and 9"
+          },
+          {
+            "id": "combinedSub",
+            "label": "6 + 8 reduced",
+            "expected": "5",
+            "zoneHint": "14 → 1 + 4"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for top 8,465",
+            "expected": "5",
+            "zoneHint": "Zap 4+5, then 8+6 → ?"
+          }
+        ],
+        "tiles": [
+          "6",
+          "8",
+          "5",
+          "5",
+          "7",
+          "2"
+        ],
+        "celebration": "Upward check passed! 5 = 5!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Check: 5,672 - 2,596 = 3,076 (right or wrong?)",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "correct",
+        "true"
+      ],
+      "hint": "3,076→7; 2,596→4; 7+4=11→2. Top 5,672→2. Match!",
+      "solutionSteps": [
+        "3,076 → 7; 2,596 → 4.",
+        "7 + 4 = 11 → 2.",
+        "Top 5,672 → 2. Right!"
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-2",
+      "question": "Check: 8,542 - 1,495 = 7,147 (right or wrong?)",
+      "answer": "wrong",
+      "acceptedAnswers": [
+        "wrong",
+        "no",
+        "incorrect",
+        "false"
+      ],
+      "hint": "7,147→1; 1,495→1; 1+1=2. Top 8,542→1! 2 ≠ 1 — Wrong! (Real: 7,047.)",
+      "solutionSteps": [
+        "7,147 → 1; 1,495 → 1 → 1+1=2.",
+        "Top 8,542 → 1 (≠ 2!).",
+        "Wrong! Correct answer is 7,047."
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-3",
+      "question": "Check: 5,967 - 3,758 = 2,209 (right or wrong?)",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "correct",
+        "true"
+      ],
+      "hint": "2,209→4; 3,758→5; 4+5=9→0. Top 5,967→0. Match!",
+      "solutionSteps": [
+        "2,209 → 4; 3,758 → 5.",
+        "4 + 5 = 9 → 0.",
+        "Top 5,967 → 0. Right!"
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-4",
+      "question": "Check: 3,694 - 1,236 = 2,458 (right or wrong?)",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "correct",
+        "true"
+      ],
+      "hint": "2,458→1; 1,236→3; 1+3=4. Top 3,694→4. Match!",
+      "solutionSteps": [
+        "2,458 → 1; 1,236 → 3.",
+        "1 + 3 = 4.",
+        "Top 3,694 → 4. Right!"
+      ],
+      "targetSeconds": 12
+    }
+  ]
+}

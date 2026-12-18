@@ -1,0 +1,206 @@
+{
+  "id": "bonus-m5",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Speed Sprint",
+  "methodName": "SPEED SPRINT DRILL CHALLENGE",
+  "subtitle": "Race the clock through our classic Speed Math Sprint Drills!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🏁",
+    "name": "Speed Sprint Champion"
+  },
+  "visualEngine": "bonus-trick",
+  "jsonPath": "data/multiply/g6-speed-practice-sheets.json",
+  "kidIntro": "Ready for the ultimate speed workout? These drills come packed with mixed speed drills — try Beat the Calculator mode!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Warm Up (Ref 10 & 100)",
+      "description": "Start fast with below-10 and below-100 circle multiplications!",
+      "tip": "Visualize the circles in your head without writing!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Power Up (Teens & Above/Below)",
+      "description": "Switch seamlessly between plus balloons and mixed signs!",
+      "tip": "Remember: opposite signs SUBTRACT the circle product!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Turbo Finish (Ref 20 & 50)",
+      "description": "Double for 20, halve for 50 — race the Calculator Bot!",
+      "tip": "Try to beat your personal best time!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Speed Sprint Combo: 48 × 46",
+      "answer": "2208",
+      "visual": {
+        "mode": "strategy",
+        "problem": "48 × 46",
+        "chosenTrick": "Reference (50) Drill",
+        "steps": [
+          "Circles below 50: -2 and -4",
+          "Crossways: 46 - 2 = 44 → ×50 = 2,200",
+          "Circles: 2 × 4 = 8 → 2,208!"
+        ],
+        "finalAnswer": "2,208"
+      },
+      "walkthrough": [
+        "Speed Sprint combo: 48 × 46!",
+        "Use Reference (50): circles -2 and -4.",
+        "46 - 2 = 44 → half is 22 → 2,200.",
+        "2 × 4 = 8 → 2,208!"
+      ],
+      "dragChallenge": {
+        "instruction": "Complete the Speed Sprint drill for 48 × 46!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Circle under 48",
+            "expected": "-2",
+            "zoneHint": "48 - 50"
+          },
+          {
+            "id": "s1",
+            "label": "Circle under 46",
+            "expected": "-4",
+            "zoneHint": "46 - 50"
+          },
+          {
+            "id": "s2",
+            "label": "44 × 50",
+            "expected": "2200",
+            "zoneHint": "Half of 44, add 00"
+          },
+          {
+            "id": "s3",
+            "label": "Final Answer",
+            "expected": "2208",
+            "zoneHint": "2,200 + 8"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-4",
+          "2200",
+          "2208",
+          "2212",
+          "4400"
+        ],
+        "celebration": "Checkered flag! 48 × 46 = 2,208!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Sprint: 7 × 9",
+      "answer": "63",
+      "hint": "Ref 10: -3, -1 → 60 + 3.",
+      "solutionSteps": [
+        "60 + 3 = 63."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "63"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "Sprint: 94 × 98",
+      "answer": "9212",
+      "hint": "Ref 100: -6, -2 → 9,200 + 12.",
+      "solutionSteps": [
+        "9,200 + 12 = 9,212."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "9212"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "Sprint: 14 × 15",
+      "answer": "210",
+      "hint": "Ref 10: +4, +5 → 190 + 20.",
+      "solutionSteps": [
+        "190 + 20 = 210."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "210"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "Sprint: 97 × 112",
+      "answer": "10864",
+      "hint": "Ref 100: -3, +12 → 10,900 - 36.",
+      "solutionSteps": [
+        "10,900 - 36 = 10,864."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "10864"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "Sprint: 22 × 23",
+      "answer": "506",
+      "hint": "Ref 20: +2, +3 → 25×20 = 500 + 6.",
+      "solutionSteps": [
+        "500 + 6 = 506."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "506"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "Sprint: 46 × 48",
+      "answer": "2208",
+      "hint": "Ref 50: -4, -2 → 44×50 = 2,200 + 8.",
+      "solutionSteps": [
+        "2,200 + 8 = 2,208."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "2208"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "Sprint: 53 × 54",
+      "answer": "2862",
+      "hint": "Ref 50: +3, +4 → 57×50 = 2,850 + 12.",
+      "solutionSteps": [
+        "2,850 + 12 = 2,862."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "2862"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "Bonus Sprint: 65²",
+      "answer": "4225",
+      "hint": "6 × 7 = 42, slap on 25 → 4,225.",
+      "solutionSteps": [
+        "6 × 7 = 42 → 4,225."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "4225"
+      ]
+    }
+  ]
+}

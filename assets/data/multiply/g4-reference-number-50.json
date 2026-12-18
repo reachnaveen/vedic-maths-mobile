@@ -1,0 +1,362 @@
+{
+  "id": "ch06-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Reference 50",
+  "methodName": "USING 50 AS A REFERENCE NUMBER",
+  "subtitle": "50 is half of 100! Multiply by 100, then cut in half!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🪙",
+    "name": "Half-Century Hero"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g4-reference-number-50.json",
+  "kidIntro": "To multiply by 50 super fast, just multiply by 100 and cut the answer in HALF! It makes numbers in the 40s, 50s, and 60s effortless.",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Set Reference (50)",
+      "description": "Put (50) on the left and write how far above (+) or below (-) 50 each number is.",
+      "tip": "47 is -3; 45 is -5."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Combine Crossways",
+      "description": "Add or subtract diagonally.",
+      "tip": "45 - 3 = 42."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by 50 (×100 ÷ 2)",
+      "description": "Attach two zeros (×100), then halve it (or halve first, then ×100)!",
+      "tip": "Half of 42 is 21 → 2,100! (If odd like 43, half is 21.5 → 2,150!)"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add/Subtract Circle Product",
+      "description": "Multiply the circles and add (or subtract if mixed signs) to the subtotal!",
+      "tip": "3 × 5 = 15 → 2,100 + 15 = 2,115!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "47 × 45",
+      "answer": "2115",
+      "visual": {
+        "a": 47,
+        "b": 45,
+        "ref": 50,
+        "diffA": -3,
+        "diffB": -5,
+        "crossResult": 42,
+        "subtotal": 2100,
+        "circleProduct": 15,
+        "finalAnswer": 2115,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Reference (50) for 47 × 45.",
+        "Circles below: -3 and -5.",
+        "Combine crossways: 47 − 5 = 42.",
+        "Multiply by Reference Number (50): 42 × 50 = 2,100!",
+        "Circles: 3 × 5 = 15 → 2,100 + 15 = 2,115!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Reference (50) to solve 47 × 45!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 47",
+            "expected": "-3",
+            "zoneHint": "47 - 50"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 45",
+            "expected": "-5",
+            "zoneHint": "45 - 50"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 50",
+            "expected": "2100",
+            "zoneHint": "42 × 100 ÷ 2"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "15",
+            "zoneHint": "3 × 5"
+          }
+        ],
+        "tiles": [
+          "-3",
+          "-5",
+          "2100",
+          "15",
+          "4200",
+          "8"
+        ],
+        "celebration": "Half-hundred hero! 47 × 45 = 2,115!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "53 × 57",
+      "answer": "3021",
+      "visual": {
+        "a": 53,
+        "b": 57,
+        "ref": 50,
+        "diffA": 3,
+        "diffB": 7,
+        "crossResult": 60,
+        "subtotal": 3000,
+        "circleProduct": 21,
+        "finalAnswer": 3021,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Reference (50) for 53 × 57.",
+        "Balloons above: +3 and +7.",
+        "Combine crossways: 53 + 7 = 60.",
+        "Multiply by Reference Number (50): 60 × 50 = 3,000!",
+        "Circles: 3 × 7 = 21 → 3,000 + 21 = 3,021!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 53 × 57 with Reference (50)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 53",
+            "expected": "+3",
+            "zoneHint": "53 - 50"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 57",
+            "expected": "+7",
+            "zoneHint": "57 - 50"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 50",
+            "expected": "3000",
+            "zoneHint": "60 × 50"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "21",
+            "zoneHint": "3 × 7"
+          }
+        ],
+        "tiles": [
+          "+3",
+          "+7",
+          "3000",
+          "21",
+          "6000",
+          "10"
+        ],
+        "celebration": "Spot on! 3,000 + 21 = 3,021!"
+      }
+    },
+    {
+      "id": "ex-3",
+      "problem": "51 × 64",
+      "answer": "3264",
+      "visual": {
+        "a": 51,
+        "b": 64,
+        "ref": 50,
+        "diffA": 1,
+        "diffB": 14,
+        "crossResult": 65,
+        "subtotal": 3250,
+        "circleProduct": 14,
+        "finalAnswer": 3264,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Odd crossways alert! Reference (50) for 51 × 64.",
+        "Balloons above: +1 and +14.",
+        "Combine crossways: 51 + 14 = 65.",
+        "Multiply by Reference Number (50): 65 × 50 = 3,250!",
+        "Circles: 1 × 14 = 14 → 3,250 + 14 = 3,264!"
+      ],
+      "dragChallenge": {
+        "instruction": "Handle the odd crossways (65 × 50 = 3,250) in 51 × 64!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 51",
+            "expected": "+1",
+            "zoneHint": "51 - 50"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 64",
+            "expected": "+14",
+            "zoneHint": "64 - 50"
+          },
+          {
+            "id": "subtotal",
+            "label": "65 × 50",
+            "expected": "3250",
+            "zoneHint": "6,500 ÷ 2"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "14",
+            "zoneHint": "1 × 14"
+          }
+        ],
+        "tiles": [
+          "+1",
+          "+14",
+          "3250",
+          "14",
+          "3200",
+          "15"
+        ],
+        "celebration": "You handled the odd half like a pro! 3,264!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "45 × 45",
+      "answer": "2025",
+      "hint": "Ref 50: -5, -5 → 40×50 = 2,000 + 25.",
+      "solutionSteps": [
+        "-5 and -5.",
+        "45 - 5 = 40 → ×50 = 2,000.",
+        "5 × 5 = 25.",
+        "2,000 + 25 = 2,025."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "2025"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "49 × 49",
+      "answer": "2401",
+      "hint": "Ref 50: -1, -1 → 48×50 = 2,400 + 1.",
+      "solutionSteps": [
+        "-1 and -1.",
+        "49 - 1 = 48 → ×50 = 2,400.",
+        "1 × 1 = 1.",
+        "2,400 + 1 = 2,401."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "2401"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "47 × 43",
+      "answer": "2021",
+      "hint": "Ref 50: -3, -7 → 40×50 = 2,000 + 21.",
+      "solutionSteps": [
+        "-3 and -7.",
+        "47 - 7 = 40 → ×50 = 2,000.",
+        "3 × 7 = 21.",
+        "2,000 + 21 = 2,021."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "2021"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "44 × 44",
+      "answer": "1936",
+      "hint": "Ref 50: -6, -6 → 38×50 = 1,900 + 36.",
+      "solutionSteps": [
+        "-6 and -6.",
+        "44 - 6 = 38 → ×50 = 1,900.",
+        "6 × 6 = 36.",
+        "1,900 + 36 = 1,936."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "1936"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "51 × 57",
+      "answer": "2907",
+      "hint": "Ref 50: +1, +7 → 58×50 = 2,900 + 7.",
+      "solutionSteps": [
+        "+1 and +7.",
+        "57 + 1 = 58 → ×50 = 2,900.",
+        "1 × 7 = 7.",
+        "2,900 + 7 = 2,907."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "2907"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "54 × 56",
+      "answer": "3024",
+      "hint": "Ref 50: +4, +6 → 60×50 = 3,000 + 24.",
+      "solutionSteps": [
+        "+4 and +6.",
+        "54 + 6 = 60 → ×50 = 3,000.",
+        "4 × 6 = 24.",
+        "3,000 + 24 = 3,024."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "3024"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "51 × 68",
+      "answer": "3468",
+      "hint": "Ref 50: +1, +18 → 69×50 = 3,450 + 18.",
+      "solutionSteps": [
+        "+1 and +18.",
+        "68 + 1 = 69 → ×50 = 3,450.",
+        "1 × 18 = 18.",
+        "3,450 + 18 = 3,468."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "3468"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "51 × 72",
+      "answer": "3672",
+      "hint": "Ref 50: +1, +22 → 73×50 = 3,650 + 22.",
+      "solutionSteps": [
+        "+1 and +22.",
+        "72 + 1 = 73 → ×50 = 3,650.",
+        "1 × 22 = 22.",
+        "3,650 + 22 = 3,672."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "3672"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "title": "Speed Math Adventure",
+  "totalGrades": 5,
+  "totalOperations": 4,
+  "totalMethods": 60,
+  "totalExamples": 105,
+  "totalExercises": 325,
+  "grades": [
+    {
+      "id": "g1-2",
+      "label": "Grade 1–2",
+      "shortLabel": "Grades 1–2",
+      "emoji": "🌱",
+      "tagline": "Playful mental math foundations with 5s, 10s & friendly numbers",
+      "color": "from-emerald-400 to-teal-500"
+    },
+    {
+      "id": "g3",
+      "label": "Grade 3",
+      "shortLabel": "Grade 3",
+      "emoji": "🌟",
+      "tagline": "Magic circles below 10, teens, ×11 tricks & snappy division",
+      "color": "from-amber-400 to-orange-500"
+    },
+    {
+      "id": "g4",
+      "label": "Grade 4",
+      "shortLabel": "Grade 4",
+      "emoji": "🚀",
+      "tagline": "Big numbers near 100, 20 & 50, butterfly fractions & rainbow subtraction",
+      "color": "from-sky-400 to-blue-600"
+    },
+    {
+      "id": "g5",
+      "label": "Grade 5",
+      "shortLabel": "Grade 5",
+      "emoji": "⚡",
+      "tagline": "Decimals, double circles, two references, criss-cross & divisibility X-ray",
+      "color": "from-violet-500 to-purple-600"
+    },
+    {
+      "id": "g6",
+      "label": "Grade 6+",
+      "shortLabel": "Grade 6+",
+      "emoji": "🏆",
+      "tagline": "Direct long division, percentages, fraction factors & math genius mastery",
+      "color": "from-rose-500 to-fuchsia-600"
+    }
+  ],
+  "operations": [
+    {
+      "id": "multiply",
+      "label": "Multiply",
+      "symbol": "×",
+      "emoji": "✖️",
+      "description": "Magic circles, reference numbers, ×11, decimals, squares & criss-cross!",
+      "color": "from-amber-400 to-orange-500",
+      "badgeBg": "bg-amber-100 text-amber-900 border-amber-300"
+    },
+    {
+      "id": "add",
+      "label": "Add",
+      "symbol": "+",
+      "emoji": "➕",
+      "description": "Round & adjust, making tens, left-to-right & butterfly fraction addition!",
+      "color": "from-emerald-400 to-teal-500",
+      "badgeBg": "bg-emerald-100 text-emerald-900 border-emerald-300"
+    },
+    {
+      "id": "subtract",
+      "label": "Subtract",
+      "symbol": "−",
+      "emoji": "➖",
+      "description": "Bridge 100, bounce-back rounding, All from 9 Last from 10 & fraction subtraction!",
+      "color": "from-rose-400 to-pink-600",
+      "badgeBg": "bg-rose-100 text-rose-900 border-rose-300"
+    },
+    {
+      "id": "divide",
+      "label": "Divide",
+      "symbol": "÷",
+      "emoji": "➗",
+      "description": "One-line short division, ÷9 flash, factor ladders, direct division & divisibility!",
+      "color": "from-sky-400 to-indigo-600",
+      "badgeBg": "bg-sky-100 text-sky-900 border-sky-300"
+    }
+  ],
+  "methods": [
+    {
+      "id": "ch07-m1",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Reference Circles",
+      "methodName": "USING 5 AS A REFERENCE NUMBER",
+      "subtitle": "Multiply small numbers like 4 × 4 and 6 × 4 with Reference (5)!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🖐️",
+        "name": "High-Five Wiz"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g1-2-reference-number-5.json",
+      "exampleCount": 2,
+      "exerciseCount": 6
+    },
+    {
+      "id": "ch07-m2",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Fast ×5",
+      "methodName": "MULTIPLICATION BY 5",
+      "subtitle": "Times 10, then cut in half — works for ANY even or odd number!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "⭐",
+        "name": "Five-Star Flyer"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/multiply/g1-2-multiplying-by-5.json",
+      "exampleCount": 2,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch11-m1",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Round & Adjust",
+      "methodName": "ROUND UP & ADJUST (AND SPLIT & ADD)",
+      "subtitle": "Turn 297 into 300, add it fast, then take away the extra 3!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🎈",
+        "name": "Round-Up Adder"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/add/g1-2-round-up-and-adjust-addition.json",
+      "exampleCount": 2,
+      "exerciseCount": 17
+    },
+    {
+      "id": "ch11-m2",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Making Tens",
+      "methodName": "LEFT-TO-RIGHT ADDITION & MAKING TENS",
+      "subtitle": "Add big place values first, and pair up best-friend numbers that make 10!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🤝",
+        "name": "Ten-Maker"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/add/g1-2-left-to-right-and-making-tens.json",
+      "exampleCount": 2,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch12-m1",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Bounce-Back Rounding",
+      "methodName": "ROUND OFF AND ADJUST (SUBTRACTION)",
+      "subtitle": "Subtract a friendly round number, then ADD BACK the extra you took away!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🦘",
+        "name": "Bounce-Back Subtractor"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/subtract/g1-2-round-off-and-adjust-subtraction.json",
+      "exampleCount": 2,
+      "exerciseCount": 6
+    },
+    {
+      "id": "ch12-m2",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Bridge 10 & 100",
+      "methodName": "SUBTRACTING NUMBERS AROUND 100 (AND 10)",
+      "subtitle": "Cross the 100 bridge! Turn 123 - 75 into easy addition: 23 + 25 = 48!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🌉",
+        "name": "Bridge Builder"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/subtract/g1-2-numbers-around-100.json",
+      "exampleCount": 2,
+      "exerciseCount": 10
+    },
+    {
+      "id": "ch06-m4",
+      "gradeId": "g1-2",
+      "gradeLabel": "Grade 1–2",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Halving & Doubling",
+      "methodName": "DOUBLING AND HALVING NUMBERS",
+      "subtitle": "Round up to a neat ten, double/halve it, then subtract the tiny extra!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "✂️",
+        "name": "Half & Double Ninja"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/divide/g1-2-doubling-and-halving.json",
+      "exampleCount": 2,
+      "exerciseCount": 14
+    },
+    {
+      "id": "ch01-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Magic Circles",
+      "methodName": "THE SPEED MATHEMATICS METHOD",
+      "subtitle": "Multiply numbers just below 10 with magic circles",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🎯",
+        "name": "Circle Starter"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g3-speed-math-below-10.json",
+      "exampleCount": 2,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch02-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Reference 10",
+      "methodName": "USING 10 AS A REFERENCE NUMBER",
+      "subtitle": "Handle tricky two-digit circle products like 6 × 7 effortlessly!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🔟",
+        "name": "Ref-10 Explorer"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g3-reference-number-10.json",
+      "exampleCount": 2,
+      "exerciseCount": 6
+    },
+    {
+      "id": "ch03-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Teens Magic",
+      "methodName": "MULTIPLYING NUMBERS IN THE TEENS",
+      "subtitle": "Put plus circles ABOVE the numbers and ADD crossways!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🎈",
+        "name": "Teen Balloonist"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g3-multiplying-teens-ref-10.json",
+      "exampleCount": 3,
+      "exerciseCount": 10
+    },
+    {
+      "id": "ch08-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "×11 Trick",
+      "methodName": "TWO-DIGIT NUMBER × 11",
+      "subtitle": "Split the two digits apart and pop their sum right in the middle!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🪄",
+        "name": "Eleven Magician"
+      },
+      "visualEngine": "multiply-11",
+      "jsonPath": "data/multiply/g3-two-digit-times-11.json",
+      "exampleCount": 3,
+      "exerciseCount": 6
+    },
+    {
+      "id": "bonus-m4",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Squares Ending in 5",
+      "methodName": "SQUARING NUMBERS ENDING IN 5",
+      "subtitle": "Multiply the front part by the NEXT number up, then slap 25 on the end!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🌟",
+        "name": "Five-Square Wizard"
+      },
+      "visualEngine": "bonus-trick",
+      "jsonPath": "data/multiply/g3-squaring-numbers-ending-in-5.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch19-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Split & Multiply",
+      "methodName": "DIRECT SPLIT MULTIPLICATION (& REF 60/70/80)",
+      "subtitle": "Split 6 × 27 into (6 × 20) + (6 × 7) = 120 + 42 = 162 in your head!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "⚡",
+        "name": "Left-to-Right Multiplier"
+      },
+      "visualEngine": "criss-cross",
+      "jsonPath": "data/multiply/g3-direct-split-multiplication.json",
+      "exampleCount": 1,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch13-m1",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "One-Line Division",
+      "methodName": "ONE-LINE SHORT DIVISION",
+      "subtitle": "Divide huge numbers on ONE tidy line by carrying tiny remainders forward!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🍕",
+        "name": "Pizza Slicer"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g3-one-line-short-division.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch13-m3",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "÷9 Flash Trick",
+      "methodName": "BONUS: SHORTCUT FOR DIVISION BY 9",
+      "subtitle": "First digit = answer, sum of digits = remainder! Instant magic!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "⚡",
+        "name": "Divide-by-9 Flash"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g3-shortcut-division-by-9.json",
+      "exampleCount": 2,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch13-m2",
+      "gradeId": "g3",
+      "gradeLabel": "Grade 3",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Circle Division",
+      "methodName": "SIMPLE DIVISION USING CIRCLES (BY 7, 8, 9)",
+      "subtitle": "Use the reverse circle trick to divide by 7, 8, and 9 with remainders!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "⭕",
+        "name": "Circle Divider"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g3-simple-division-using-circles.json",
+      "exampleCount": 1,
+      "exerciseCount": 6
+    },
+    {
+      "id": "ch01-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Below 100",
+      "methodName": "MULTIPLYING NUMBERS JUST BELOW 100",
+      "subtitle": "Beat a calculator on big numbers like 96 × 97!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "⚡",
+        "name": "Calculator Beater"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-multiplying-below-100.json",
+      "exampleCount": 3,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch02-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Reference 100",
+      "methodName": "USING 100 AS A REFERENCE NUMBER",
+      "subtitle": "Never get tripped up by zeros like 98 × 98 = 9,604!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "💯",
+        "name": "Century Ace"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-reference-number-100.json",
+      "exampleCount": 2,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch05-m1",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Answer Checks",
+      "methodName": "SUBSTITUTE NUMBERS (DIGIT SUM CHECK)",
+      "subtitle": "Shrink big numbers into single-digit clues to verify any multiplication!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🔎",
+        "name": "Clue Finder"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/multiply/g4-substitute-numbers.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "bonus-m3",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Quick Estimating",
+      "methodName": "QUICK ESTIMATING",
+      "subtitle": "Round numbers to friendly zeros to know the ballpark answer in 1 second!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🔭",
+        "name": "Ballpark Spotter"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/multiply/g4-quick-estimating.json",
+      "exampleCount": 1,
+      "exerciseCount": 3
+    },
+    {
+      "id": "ch03-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Above 100",
+      "methodName": "MULTIPLYING NUMBERS ABOVE 100",
+      "subtitle": "Multiply huge three-digit numbers like 113 × 102 in your head!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🚀",
+        "name": "Rocket Multiplier"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-multiplying-above-100.json",
+      "exampleCount": 2,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch04-m1",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Above & Below",
+      "methodName": "ONE ABOVE & ONE BELOW THE REFERENCE",
+      "subtitle": "Follow the sign of the circle, and subtract the circle product!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "⚖️",
+        "name": "Balance Wizard"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-above-and-below-reference.json",
+      "exampleCount": 2,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch06-m1",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Reference 20",
+      "methodName": "USING 20 AS A REFERENCE NUMBER",
+      "subtitle": "Multiply by 20 fast: double the number, then stick a zero on the end!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "✌️",
+        "name": "Ref-20 Ace"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-reference-number-20.json",
+      "exampleCount": 3,
+      "exerciseCount": 6
+    },
+    {
+      "id": "ch06-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Reference 50",
+      "methodName": "USING 50 AS A REFERENCE NUMBER",
+      "subtitle": "50 is half of 100! Multiply by 100, then cut in half!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🪙",
+        "name": "Half-Century Hero"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g4-reference-number-50.json",
+      "exampleCount": 3,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch08-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Big ×11",
+      "methodName": "LARGER NUMBERS × 11 (+ CHECK)",
+      "subtitle": "Put a 0 in front and add every digit to its right-hand neighbor!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🚂",
+        "name": "Neighbor Train"
+      },
+      "visualEngine": "multiply-11",
+      "jsonPath": "data/multiply/g4-larger-numbers-times-11.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch08-m3",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Multiples of 11",
+      "methodName": "MULTIPLYING BY MULTIPLES OF 11 (22, 33, 44)",
+      "subtitle": "Multiply by the small digit first (2, 3, 4...), then do the ×11 magic!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "👯",
+        "name": "Twin-Digit Pro"
+      },
+      "visualEngine": "multiply-11",
+      "jsonPath": "data/multiply/g4-multiples-of-11.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch18-m1",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Butterfly Fractions",
+      "methodName": "ADDING FRACTIONS (BUTTERFLY CROSS-MULTIPLY)",
+      "subtitle": "Cross-multiply the butterfly wings for the top, multiply bottoms for the bottom!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🦋",
+        "name": "Butterfly Builder"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/add/g4-adding-fractions-butterfly.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch18-m2",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Unit Fractions",
+      "methodName": "UNIT FRACTION SHORTCUT (1/a + 1/b)",
+      "subtitle": "When BOTH tops are 1: ADD the bottoms for the top, MULTIPLY the bottoms for the bottom!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "✨",
+        "name": "Unit-Fraction Flash"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/add/g4-unit-fraction-addition.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch18-m5",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Uneven Fractions",
+      "methodName": "ADDING UNEVEN FRACTIONS (DIFFERENT TOPS)",
+      "subtitle": "Add fractions with any different top numbers like 2/5 + 3/7 and 3/4 + 5/6!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🦋",
+        "name": "Uneven Adder"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/add/g4-adding-uneven-top-fractions.json",
+      "exampleCount": 3,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch12-m4",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "All from 9, Last 10",
+      "methodName": "ALL FROM 9, LAST FROM 10",
+      "subtitle": "Subtract from 1,000 or 10,000 or 60,000 in ONE glance — left to right!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🌈",
+        "name": "Nine-Ten Rainbow"
+      },
+      "visualEngine": "power-of-10",
+      "jsonPath": "data/subtract/g4-all-from-9-last-from-10.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch18-m3",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Butterfly Fractions",
+      "methodName": "SUBTRACTING FRACTIONS (BUTTERFLY & UNIT SHORTCUT)",
+      "subtitle": "Subtract the butterfly wings — and for 1/a - 1/b, just subtract bottoms backward (b - a)!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🦋",
+        "name": "Subtraction Butterfly"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/subtract/g4-subtracting-fractions.json",
+      "exampleCount": 1,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch12-m3",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Subtract from 10",
+      "methodName": "EASY WRITTEN SUBTRACTION (SUBTRACT FROM 10)",
+      "subtitle": "When the bottom digit is bigger, subtract it from 10 and ADD the top digit!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "✍️",
+        "name": "Column Master"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/subtract/g4-easy-written-subtraction.json",
+      "exampleCount": 1,
+      "exerciseCount": 2
+    },
+    {
+      "id": "ch18-m6",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Uneven Fractions",
+      "methodName": "SUBTRACTING UNEVEN FRACTIONS (DIFFERENT TOPS)",
+      "subtitle": "Subtract fractions with any different top numbers like 4/5 − 2/3 and 5/6 − 3/8!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🦋",
+        "name": "Uneven Subtractor"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/subtract/g4-subtracting-uneven-top-fractions.json",
+      "exampleCount": 3,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch14-m1",
+      "gradeId": "g4",
+      "gradeLabel": "Grade 4",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Factor Ladders",
+      "methodName": "DIVIDING BY FACTORS (& NUMBERS ENDING IN 5)",
+      "subtitle": "Instead of ÷36, just do ÷6 and then ÷6 again! And double both for ÷35!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🪜",
+        "name": "Factor Climber"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g4-dividing-by-factors.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch09-m1",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Decimals",
+      "methodName": "IGNORING & PLACING THE DECIMAL POINT",
+      "subtitle": "Ignore the dots, multiply normally, then hop the dot back in!",
+      "difficulty": 1,
+      "badge": {
+        "icon": "🐸",
+        "name": "Decimal Hopper"
+      },
+      "visualEngine": "decimal-shift",
+      "jsonPath": "data/multiply/g5-multiplying-decimals.json",
+      "exampleCount": 2,
+      "exerciseCount": 10
+    },
+    {
+      "id": "ch02-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Double Circles",
+      "methodName": "DOUBLE MULTIPLICATION",
+      "subtitle": "Stack a second pair of circles when the first circles are tricky to multiply!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🫧",
+        "name": "Double Bubble Pro"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g5-double-multiplication.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch03-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Eighties Double Circles",
+      "methodName": "DOUBLE MULTIPLICATION IN THE EIGHTIES",
+      "subtitle": "Combine below-100 circles with teen multiplication!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🏆",
+        "name": "Eighties Champion"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g5-double-multiplication-eighties.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch05-m2",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Casting Out 9s",
+      "methodName": "CASTING OUT NINES SHORTCUT",
+      "subtitle": "Zap every 9 and every pair that adds to 9 — they act like zero!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "💥",
+        "name": "Nine Zapper"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/multiply/g5-casting-out-nines.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch07-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Any Reference Lab",
+      "methodName": "EXPERIMENTING WITH ANY REFERENCE NUMBER",
+      "subtitle": "Discover that ANY reference number (even 7, 9, or 11!) gives the exact same answer!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🧪",
+        "name": "Math Scientist"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g5-experimenting-reference-numbers.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch09-m2",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Decimal Alignment",
+      "methodName": "BEATING THE SYSTEM (THE .0 TRICK)",
+      "subtitle": "Turn 8 × 79 into 8.0 × 79 so both numbers are close to 100!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🧠",
+        "name": "System Hacker"
+      },
+      "visualEngine": "decimal-shift",
+      "jsonPath": "data/multiply/g5-beating-the-system-decimals.json",
+      "exampleCount": 2,
+      "exerciseCount": 5
+    },
+    {
+      "id": "ch10-m2",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Fast ×9",
+      "methodName": "EASY MULTIPLICATION BY 9",
+      "subtitle": "Multiply ANY number by 9 effortlessly using (10 × nearest ten)!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "9️⃣",
+        "name": "Nine-Time Wizard"
+      },
+      "visualEngine": "two-references",
+      "jsonPath": "data/multiply/g5-easy-multiplication-by-9.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch06-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Giant References",
+      "methodName": "HIGHER REFERENCE NUMBERS (200, 500, 1000)",
+      "subtitle": "Multiply GIANT three-digit numbers like 989 × 994 in seconds!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🏔️",
+        "name": "Giant Number Climber"
+      },
+      "visualEngine": "reference-circles",
+      "jsonPath": "data/multiply/g5-higher-reference-numbers.json",
+      "exampleCount": 3,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch10-m1",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Two References",
+      "methodName": "TWO REFERENCE NUMBERS (R × k)",
+      "subtitle": "Multiply numbers far apart like 8 × 37 or 96 × 289!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🔗",
+        "name": "Twin-Ref Master"
+      },
+      "visualEngine": "two-references",
+      "jsonPath": "data/multiply/g5-two-references-whole-multiples.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch19-m2",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Criss-Cross",
+      "methodName": "CRISS-CROSS ONE-LINE MULTIPLICATION",
+      "subtitle": "Vertical, Criss-Cross, Vertical — write the answer to ANY 2×2 multiplication on ONE line!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "⚔️",
+        "name": "Criss-Cross Samurai"
+      },
+      "visualEngine": "criss-cross",
+      "jsonPath": "data/multiply/g5-criss-cross-one-line.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch11-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "add",
+      "operationLabel": "Add",
+      "topic": "Addition Checks",
+      "methodName": "CHECKING ADDITION BY CASTING OUT NINES",
+      "subtitle": "Zap 9s across ALL the numbers in your addition column to verify instantly!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "✅",
+        "name": "Sum Detective"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/add/g5-checking-addition-casting-nines.json",
+      "exampleCount": 1,
+      "exerciseCount": 3
+    },
+    {
+      "id": "ch12-m5",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "subtract",
+      "operationLabel": "Subtract",
+      "topic": "Subtraction Checks",
+      "methodName": "CHECKING SUBTRACTION BY CASTING OUT NINES",
+      "subtitle": "Add the bottom two substitutes upward to check any subtraction!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🕵️‍♂️",
+        "name": "Error Buster"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/subtract/g5-checking-subtraction-casting-nines.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch18-m4",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Fraction Flip & Divide",
+      "methodName": "MULTIPLYING, DIVIDING & DECIMAL FRACTIONS",
+      "subtitle": "Multiply straight across; to divide, FLIP the second fraction upside down and multiply!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🤸",
+        "name": "Fraction Flipper"
+      },
+      "visualEngine": "fraction-butterfly",
+      "jsonPath": "data/divide/g5-multiplying-dividing-converting-fractions.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "bonus-m1",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Divisibility X-Ray",
+      "methodName": "TESTS FOR DIVISIBILITY (2 THROUGH 13)",
+      "subtitle": "Tell instantly if ANY huge number divides evenly by 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, or 13!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🔍",
+        "name": "Divisibility X-Ray"
+      },
+      "visualEngine": "bonus-trick",
+      "jsonPath": "data/divide/g5-divisibility-rules.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch14-m2",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "True Remainders",
+      "methodName": "FINDING THE TRUE REMAINDER WITH FACTORS",
+      "subtitle": "Combine both step remainders with the magic formula: (first divisor × second remainder) + first remainder!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🧩",
+        "name": "Remainder Sleuth"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g5-true-remainder-with-factors.json",
+      "exampleCount": 1,
+      "exerciseCount": 2
+    },
+    {
+      "id": "ch14-m3",
+      "gradeId": "g5",
+      "gradeLabel": "Grade 5",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Decimal Division",
+      "methodName": "FACTOR DIVISION WITH DECIMALS & ROUNDING",
+      "subtitle": "Keep dividing past the decimal point for super accurate decimal answers!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🎯",
+        "name": "Decimal Precisionist"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g5-factor-division-decimals.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch17-m2",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Speed Checks",
+      "methodName": "CASTING OUT 2s, 5s, 10s & MINUS SUBSTITUTES",
+      "subtitle": "Spot the right multiple-choice answer in 2 seconds using last-digit checks and minus substitutes!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "⚡",
+        "name": "Speed Inspector"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/multiply/g6-casting-out-2s-5s-10s-minus-subs.json",
+      "exampleCount": 1,
+      "exerciseCount": 3
+    },
+    {
+      "id": "ch20-m1",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Strategy Arena",
+      "methodName": "STRATEGY PICKER & MATH GENIUS CHALLENGE",
+      "subtitle": "Pause for 1 second, pick the fastest trick in your toolbox, and dazzle everyone!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🏆",
+        "name": "Speed Math Genius"
+      },
+      "visualEngine": "bonus-trick",
+      "jsonPath": "data/multiply/g6-math-genius-mixed-practice.json",
+      "exampleCount": 1,
+      "exerciseCount": 6
+    },
+    {
+      "id": "bonus-m2",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Percentages",
+      "methodName": "EASY PERCENTAGES",
+      "subtitle": "Find 10% (hop 1 dot left) and 1% (hop 2 dots left) to compute ANY percentage fast!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "💯",
+        "name": "Percent Pro"
+      },
+      "visualEngine": "round-adjust",
+      "jsonPath": "data/multiply/g6-easy-percentages.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "bonus-m5",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Speed Sprint",
+      "methodName": "SPEED SPRINT DRILL CHALLENGE",
+      "subtitle": "Race the clock through our classic Speed Math Sprint Drills!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🏁",
+        "name": "Speed Sprint Champion"
+      },
+      "visualEngine": "bonus-trick",
+      "jsonPath": "data/multiply/g6-speed-practice-sheets.json",
+      "exampleCount": 1,
+      "exerciseCount": 8
+    },
+    {
+      "id": "ch10-m3",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Fraction & Decimal Refs",
+      "methodName": "FRACTIONS, DIVISION & DECIMALS AS FACTORS",
+      "subtitle": "Use (100 ÷ 2), (100 × 3½), or (100 × 0.6) to unlock ANY pair of numbers!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "👑",
+        "name": "Reference Grandmaster"
+      },
+      "visualEngine": "two-references",
+      "jsonPath": "data/multiply/g6-two-references-fractions-decimals.json",
+      "exampleCount": 2,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch19-m3",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "multiply",
+      "operationLabel": "Multiply",
+      "topic": "Negative Digits",
+      "methodName": "DIRECT MULTIPLICATION USING NEGATIVE DIGITS",
+      "subtitle": "Turn ugly 79 into (80 - 1) so you only multiply by tiny digits!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🧊",
+        "name": "Negative-Digit Ninja"
+      },
+      "visualEngine": "criss-cross",
+      "jsonPath": "data/multiply/g6-direct-multiplication-negative-numbers.json",
+      "exampleCount": 1,
+      "exerciseCount": 2
+    },
+    {
+      "id": "ch17-m1",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Division Checks",
+      "methodName": "CHECKING DIVISION (REVERSE MULTIPLY + REMAINDER)",
+      "subtitle": "Turn division backward into multiplication, add the remainder, and zap 9s!",
+      "difficulty": 2,
+      "badge": {
+        "icon": "🔄",
+        "name": "Reverse Checker"
+      },
+      "visualEngine": "casting-nines",
+      "jsonPath": "data/divide/g6-checking-division-reverse-multiply.json",
+      "exampleCount": 1,
+      "exerciseCount": 3
+    },
+    {
+      "id": "ch15-m1",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Helper Long Division",
+      "methodName": "ROUNDING THE DIVISOR TO FACTORS (+ DOUBLING)",
+      "subtitle": "Estimate every quotient digit accurately by rounding 29 → 30 or doubling 252 → 504!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🧭",
+        "name": "Long-Div Navigator"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g6-rounding-divisor-to-factors.json",
+      "exampleCount": 1,
+      "exerciseCount": 4
+    },
+    {
+      "id": "ch16-m1",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Direct Division (Down)",
+      "methodName": "DIRECT LONG DIVISION (ROUNDING DOWN)",
+      "subtitle": "Split 32 into 30 and 2 — divide by 30 and subtract (2 × quotient) at each step!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "🎯",
+        "name": "Direct Divider"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g6-direct-long-division-round-down.json",
+      "exampleCount": 2,
+      "exerciseCount": 3
+    },
+    {
+      "id": "ch16-m2",
+      "gradeId": "g6",
+      "gradeLabel": "Grade 6+",
+      "operation": "divide",
+      "operationLabel": "Divide",
+      "topic": "Direct Division (Up)",
+      "methodName": "REVERSE DIRECT DIVISION (ROUNDING UPWARD)",
+      "subtitle": "For 39 or 29, round UP to 40 or 30 and ADD (+1 × quotient) at each step!",
+      "difficulty": 3,
+      "badge": {
+        "icon": "⬆️",
+        "name": "Reverse Division Ace"
+      },
+      "visualEngine": "division-stage",
+      "jsonPath": "data/divide/g6-direct-long-division-round-up.json",
+      "exampleCount": 1,
+      "exerciseCount": 3
+    }
+  ]
+}

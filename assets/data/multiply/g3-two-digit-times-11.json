@@ -1,0 +1,306 @@
+{
+  "id": "ch08-m1",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "×11 Trick",
+  "methodName": "TWO-DIGIT NUMBER × 11",
+  "subtitle": "Split the two digits apart and pop their sum right in the middle!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🪄",
+    "name": "Eleven Magician"
+  },
+  "visualEngine": "multiply-11",
+  "jsonPath": "data/multiply/g3-two-digit-times-11.json",
+  "kidIntro": "This is everyone’s favorite party trick! To multiply any 2-digit number by 11, pull its two digits apart and drop their sum in the middle!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Pull the Digits Apart",
+      "description": "Keep the first digit on the left and the second digit on the right, leaving a space in the middle.",
+      "tip": "For 23 × 11, write 2 _ 3."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add the Two Digits",
+      "description": "Add the two digits together and drop the answer into the middle space!",
+      "tip": "2 + 3 = 5 → 253!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "What If the Sum Is 10 or More?",
+      "description": "Put the ones digit in the middle and CARRY 1 to the left digit!",
+      "tip": "84 × 11: 8 + 4 = 12 → put 2 in middle, carry 1 to 8 → 924!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "23 × 11",
+      "answer": "253",
+      "visual": {
+        "number": "23",
+        "digits": [
+          2,
+          3
+        ],
+        "middleSum": 5,
+        "carry": 0,
+        "resultDigits": [
+          2,
+          5,
+          3
+        ],
+        "finalAnswer": "253",
+        "mode": "two-digit"
+      },
+      "walkthrough": [
+        "Multiply 23 × 11!",
+        "Split 2 and 3 apart: 2 _ 3.",
+        "Add them: 2 + 3 = 5.",
+        "Pop 5 in the middle → 253!"
+      ],
+      "dragChallenge": {
+        "instruction": "Split 23 apart and drop the middle sum to solve 23 × 11!",
+        "slots": [
+          {
+            "id": "left",
+            "label": "Left digit",
+            "expected": "2",
+            "zoneHint": "First digit of 23"
+          },
+          {
+            "id": "mid",
+            "label": "Middle digit (2+3)",
+            "expected": "5",
+            "zoneHint": "2 + 3"
+          },
+          {
+            "id": "right",
+            "label": "Right digit",
+            "expected": "3",
+            "zoneHint": "Last digit of 23"
+          }
+        ],
+        "tiles": [
+          "2",
+          "5",
+          "3",
+          "6",
+          "1"
+        ],
+        "celebration": "Instant magic! 23 × 11 = 253!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "84 × 11",
+      "answer": "924",
+      "visual": {
+        "number": "84",
+        "digits": [
+          8,
+          4
+        ],
+        "middleSum": 12,
+        "carry": 1,
+        "resultDigits": [
+          9,
+          2,
+          4
+        ],
+        "finalAnswer": "924",
+        "mode": "two-digit"
+      },
+      "walkthrough": [
+        "Carry trick! Multiply 84 × 11.",
+        "Add the digits: 8 + 4 = 12 (two digits!).",
+        "Put 2 in the middle and carry 1 onto the 8 (8 + 1 = 9).",
+        "Answer: 924!"
+      ],
+      "dragChallenge": {
+        "instruction": "Watch the carry! Drag the three answer digits for 84 × 11.",
+        "slots": [
+          {
+            "id": "left",
+            "label": "Left (8 + carry 1)",
+            "expected": "9",
+            "zoneHint": "8 + 1"
+          },
+          {
+            "id": "mid",
+            "label": "Middle (ones of 12)",
+            "expected": "2",
+            "zoneHint": "8 + 4 = 12 → 2"
+          },
+          {
+            "id": "right",
+            "label": "Right digit",
+            "expected": "4",
+            "zoneHint": "Last digit of 84"
+          }
+        ],
+        "tiles": [
+          "9",
+          "2",
+          "4",
+          "8",
+          "1"
+        ],
+        "celebration": "Carry conquered! 84 × 11 = 924!"
+      }
+    },
+    {
+      "id": "ex-3",
+      "problem": "95 × 11",
+      "answer": "1045",
+      "visual": {
+        "number": "95",
+        "digits": [
+          9,
+          5
+        ],
+        "middleSum": 14,
+        "carry": 1,
+        "resultDigits": [
+          10,
+          4,
+          5
+        ],
+        "finalAnswer": "1045",
+        "mode": "two-digit"
+      },
+      "walkthrough": [
+        "Multiply 95 × 11!",
+        "Add the digits: 9 + 5 = 14.",
+        "Put 4 in the middle, carry 1 to 9 → 10!",
+        "Answer: 1,045!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 95 × 11 with a double-digit carry!",
+        "slots": [
+          {
+            "id": "left",
+            "label": "Left (9 + carry 1)",
+            "expected": "10",
+            "zoneHint": "9 + 1"
+          },
+          {
+            "id": "mid",
+            "label": "Middle (ones of 14)",
+            "expected": "4",
+            "zoneHint": "9 + 5 = 14 → 4"
+          },
+          {
+            "id": "right",
+            "label": "Right digit",
+            "expected": "5",
+            "zoneHint": "Last digit of 95"
+          }
+        ],
+        "tiles": [
+          "10",
+          "4",
+          "5",
+          "9",
+          "14"
+        ],
+        "celebration": "Over a thousand in one second! 95 × 11 = 1,045!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "42 × 11",
+      "answer": "462",
+      "hint": "4 + 2 = 6 in the middle → 462.",
+      "solutionSteps": [
+        "Split 4 _ 2.",
+        "4 + 2 = 6.",
+        "Answer: 462."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "462"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "53 × 11",
+      "answer": "583",
+      "hint": "5 + 3 = 8 in the middle → 583.",
+      "solutionSteps": [
+        "Split 5 _ 3.",
+        "5 + 3 = 8.",
+        "Answer: 583."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "583"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "21 × 11",
+      "answer": "231",
+      "hint": "2 + 1 = 3 in the middle → 231.",
+      "solutionSteps": [
+        "Split 2 _ 1.",
+        "2 + 1 = 3.",
+        "Answer: 231."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "231"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "25 × 11",
+      "answer": "275",
+      "hint": "2 + 5 = 7 in the middle → 275.",
+      "solutionSteps": [
+        "Split 2 _ 5.",
+        "2 + 5 = 7.",
+        "Answer: 275."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "275"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "36 × 11",
+      "answer": "396",
+      "hint": "3 + 6 = 9 in the middle → 396.",
+      "solutionSteps": [
+        "Split 3 _ 6.",
+        "3 + 6 = 9.",
+        "Answer: 396."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "396"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "62 × 11",
+      "answer": "682",
+      "hint": "6 + 2 = 8 in the middle → 682.",
+      "solutionSteps": [
+        "Split 6 _ 2.",
+        "6 + 2 = 8.",
+        "Answer: 682."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "682"
+      ]
+    }
+  ]
+}

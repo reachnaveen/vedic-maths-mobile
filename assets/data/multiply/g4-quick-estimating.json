@@ -1,0 +1,144 @@
+{
+  "id": "bonus-m3",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Quick Estimating",
+  "methodName": "QUICK ESTIMATING",
+  "subtitle": "Round numbers to friendly zeros to know the ballpark answer in 1 second!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🔭",
+    "name": "Ballpark Spotter"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/multiply/g4-quick-estimating.json",
+  "kidIntro": "Before calculating (or typing on a calculator!), round each number to the nearest big ten or hundred so you ALWAYS catch wild mistakes!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Round Each Number to 1 Nonzero Digit",
+      "description": "58 → 60, 399 → 400! 489 → 500, 706 → 700!",
+      "tip": "If one rounds up and one rounds down, the estimate is EXTRA accurate!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply the Front Digits",
+      "description": "6 × 4 = 24; 5 × 7 = 35!",
+      "tip": "Easy single-digit multiplication!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Count All the Zeros!",
+      "description": "60 (1 zero) × 400 (2 zeros) → 3 zeros → 24,000!",
+      "tip": "Exact 58 × 399 = 23,142 — right next to 24,000!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Estimate: 58 × 399",
+      "answer": "24,000",
+      "visual": {
+        "mode": "estimate",
+        "original": 58,
+        "addend": 399,
+        "rounded": 60,
+        "adjust": 400,
+        "stepA": "58 ≈ 60 and 399 ≈ 400",
+        "stepB": "6 × 4 = 24 + three 0s = 24,000",
+        "expression": "60 × 400 ≈ 24,000",
+        "finalAnswer": 24000
+      },
+      "walkthrough": [
+        "Estimate 58 × 399 in a blink!",
+        "Round 58 up to 60; round 399 up to 400.",
+        "Multiply 6 × 4 = 24.",
+        "Attach 1 + 2 = 3 zeros → 24,000!"
+      ],
+      "dragChallenge": {
+        "instruction": "Round and estimate 58 × 399!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "58 rounds to",
+            "expected": "60",
+            "zoneHint": "Nearest ten"
+          },
+          {
+            "id": "partA",
+            "label": "399 rounds to",
+            "expected": "400",
+            "zoneHint": "Nearest hundred"
+          },
+          {
+            "id": "partB",
+            "label": "6 × 4",
+            "expected": "24",
+            "zoneHint": "Front digits"
+          },
+          {
+            "id": "final",
+            "label": "Estimate (3 zeros)",
+            "expected": "24000",
+            "zoneHint": "60 × 400"
+          }
+        ],
+        "tiles": [
+          "60",
+          "400",
+          "24",
+          "24000",
+          "2400",
+          "300"
+        ],
+        "celebration": "Spot-on estimate! About 24,000!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Estimate 58 × 399 (using 60 × 400)",
+      "answer": "24000",
+      "hint": "60 × 400 = 24,000.",
+      "solutionSteps": [
+        "58 ≈ 60; 399 ≈ 400.",
+        "60 × 400 = 24,000."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "24000"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "Estimate 489 × 706 (using 500 × 700)",
+      "answer": "350000",
+      "hint": "5 × 7 = 35, plus 4 zeros = 350,000.",
+      "solutionSteps": [
+        "489 ≈ 500; 706 ≈ 700.",
+        "500 × 700 = 350,000."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "350000"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "Estimate 81 × 295 (using 80 × 300)",
+      "answer": "24000",
+      "hint": "8 × 3 = 24, plus 3 zeros = 24,000.",
+      "solutionSteps": [
+        "81 ≈ 80; 295 ≈ 300.",
+        "80 × 300 = 24,000."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "24000"
+      ]
+    }
+  ]
+}

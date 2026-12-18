@@ -1,0 +1,167 @@
+{
+  "id": "bonus-m1",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Divisibility X-Ray",
+  "methodName": "TESTS FOR DIVISIBILITY (2 THROUGH 13)",
+  "subtitle": "Tell instantly if ANY huge number divides evenly by 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, or 13!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🔍",
+    "name": "Divisibility X-Ray"
+  },
+  "visualEngine": "bonus-trick",
+  "jsonPath": "data/divide/g5-divisibility-rules.json",
+  "kidIntro": "Want X-ray math vision? Spot whether a giant number divides cleanly by 3, 4, 7, 9, 11, or 13 WITHOUT even dividing!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Rules for 2, 5, 10, 4, 8",
+      "description": "2: last digit even. 5: ends in 0 or 5. 10: ends in 0. 4: last 2 digits ÷4. 8: last 3 digits ÷8.",
+      "tip": "Check 1,324 for ÷4: 24 ÷ 4 = 6, YES!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Rules for 3, 6, 9, 12",
+      "description": "3: digit sum ÷3. 9: digit sum ÷9. 6: passes BOTH 2 & 3! 12: passes BOTH 3 & 4!",
+      "tip": "In 747: 7+4+7 = 18 → divisible by BOTH 3 and 9!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Secret Rules for 7, 11, 13!",
+      "description": "11: alternating digit sums match (or differ by 11). 7: chop last digit, ×5, add to rest (or ×2, subtract)! 13: chop last digit, ×4, add to rest!",
+      "tip": "Test 161 for ÷7: 16 + (1×5) = 21 → 21 ÷ 7 = 3, YES!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Is 161 divisible by 7?",
+      "answer": "Yes! (16 + 1×5 = 21)",
+      "visual": {
+        "mode": "divisibility",
+        "number": "161",
+        "divisor": 7,
+        "rule": "Chop last digit (1), multiply by 5, add to rest (16)",
+        "steps": [
+          "Split 161 → 16 and last digit 1",
+          "Multiply last digit by 5: 1 × 5 = 5",
+          "Add: 16 + 5 = 21 → 21 ÷ 7 = 3 → YES!"
+        ],
+        "finalAnswer": "YES (÷7)"
+      },
+      "walkthrough": [
+        "Test if 161 is divisible by 7 using the secret ×5 trick!",
+        "Chop off the last digit (1), leaving 16.",
+        "Multiply that chopped digit by 5: 1 × 5 = 5.",
+        "Add to the rest: 16 + 5 = 21! Since 7 divides 21, YES — 161 is divisible by 7!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use the ×5 divisibility test for 7 on 161!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Rest of number",
+            "expected": "16",
+            "zoneHint": "Drop last digit"
+          },
+          {
+            "id": "s1",
+            "label": "Last digit × 5",
+            "expected": "5",
+            "zoneHint": "1 × 5"
+          },
+          {
+            "id": "s2",
+            "label": "16 + 5",
+            "expected": "21",
+            "zoneHint": "Check ÷7"
+          },
+          {
+            "id": "s3",
+            "label": "Divisible by 7?",
+            "expected": "Yes",
+            "zoneHint": "Does 7 divide 21?"
+          }
+        ],
+        "tiles": [
+          "16",
+          "5",
+          "21",
+          "Yes",
+          "No",
+          "17"
+        ],
+        "celebration": "X-Ray vision activated! 161 = 7 × 23!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Is 4,716 divisible by 9? (yes or no)",
+      "answer": "yes",
+      "acceptedAnswers": [
+        "yes",
+        "y",
+        "true"
+      ],
+      "hint": "Sum digits: 4 + 7 + 1 + 6 = 18 (divisible by 9!).",
+      "solutionSteps": [
+        "4 + 7 + 1 + 6 = 18.",
+        "18 ÷ 9 = 2 → Yes!"
+      ],
+      "targetSeconds": 7
+    },
+    {
+      "id": "ty-2",
+      "question": "Is 2,574 divisible by 11? (yes or no)",
+      "answer": "yes",
+      "acceptedAnswers": [
+        "yes",
+        "y",
+        "true"
+      ],
+      "hint": "Alternating sums: (2 + 7 = 9) and (5 + 4 = 9) — equal!",
+      "solutionSteps": [
+        "2 + 7 = 9; 5 + 4 = 9.",
+        "Difference is 0 → Yes!"
+      ],
+      "targetSeconds": 8
+    },
+    {
+      "id": "ty-3",
+      "question": "Is 169 divisible by 13 using the ×4 rule? (yes or no)",
+      "answer": "yes",
+      "acceptedAnswers": [
+        "yes",
+        "y",
+        "true"
+      ],
+      "hint": "16 + (9 × 4) = 16 + 36 = 52 → 52 = 13 × 4 → Yes!",
+      "solutionSteps": [
+        "16 + (9 × 4) = 16 + 36 = 52.",
+        "52 ÷ 13 = 4 → Yes!"
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-4",
+      "question": "Is 3,124 divisible by 4? (yes or no)",
+      "answer": "yes",
+      "acceptedAnswers": [
+        "yes",
+        "y",
+        "true"
+      ],
+      "hint": "Look at the last two digits: 24 ÷ 4 = 6 → Yes!",
+      "solutionSteps": [
+        "Last two digits = 24.",
+        "24 ÷ 4 = 6 → Yes!"
+      ],
+      "targetSeconds": 5
+    }
+  ]
+}

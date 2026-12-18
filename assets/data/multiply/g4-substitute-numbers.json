@@ -1,0 +1,245 @@
+{
+  "id": "ch05-m1",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Answer Checks",
+  "methodName": "SUBSTITUTE NUMBERS (DIGIT SUM CHECK)",
+  "subtitle": "Shrink big numbers into single-digit clues to verify any multiplication!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🔎",
+    "name": "Clue Finder"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/multiply/g4-substitute-numbers.json",
+  "kidIntro": "Never hand in a wrong answer again! Shrink every number down to a tiny 1-digit \"substitute\" by adding its digits together.",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Add the Digits of Each Factor",
+      "description": "Sum the digits of the first number until you get a single digit. Do the same for the second number.",
+      "tip": "12 → 1 + 2 = 3. 14 → 1 + 4 = 5."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply the Substitutes",
+      "description": "Multiply your two tiny substitute digits together (and sum digits again if over 9!).",
+      "tip": "3 × 5 = 15 → 1 + 5 = 6."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Find the Answer’s Substitute",
+      "description": "Sum the digits of your big answer down to one digit.",
+      "tip": "168 → 1 + 6 + 8 = 15 → 1 + 5 = 6."
+    },
+    {
+      "stepNumber": 4,
+      "title": "Compare Clues!",
+      "description": "If both single digits match, your answer passes the check! If they disagree, there is definitely a mistake.",
+      "tip": "6 matches 6 — Case Closed! ✓"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Check: 12 × 14 = 168",
+      "answer": "6 = 6 (Correct)",
+      "visual": {
+        "operation": "×",
+        "leftNum": "12",
+        "rightNum": "14",
+        "claimedAnswer": "168",
+        "leftSub": 3,
+        "rightSub": 5,
+        "combinedSub": 6,
+        "answerSub": 6,
+        "isCorrect": true,
+        "castPairs": []
+      },
+      "walkthrough": [
+        "Let’s check if 12 × 14 = 168 is right!",
+        "Substitute for 12: 1 + 2 = 3. Substitute for 14: 1 + 4 = 5.",
+        "Multiply substitutes: 3 × 5 = 15 → 1 + 5 = 6.",
+        "Answer 168: 1 + 6 + 8 = 15 → 1 + 5 = 6. 6 = 6, it checks out!"
+      ],
+      "dragChallenge": {
+        "instruction": "Detective work! Drag the right substitute digits to check 12 × 14 = 168.",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 12",
+            "expected": "3",
+            "zoneHint": "1 + 2"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 14",
+            "expected": "5",
+            "zoneHint": "1 + 4"
+          },
+          {
+            "id": "combinedSub",
+            "label": "3 × 5 reduced",
+            "expected": "6",
+            "zoneHint": "15 → 1 + 5"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 168",
+            "expected": "6",
+            "zoneHint": "1 + 6 + 8 → ?"
+          }
+        ],
+        "tiles": [
+          "3",
+          "5",
+          "6",
+          "6",
+          "4",
+          "8"
+        ],
+        "celebration": "Case solved! 6 matches 6!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "Check: 14 × 14 = 196",
+      "answer": "7 = 7 (Correct)",
+      "visual": {
+        "operation": "×",
+        "leftNum": "14",
+        "rightNum": "14",
+        "claimedAnswer": "196",
+        "leftSub": 5,
+        "rightSub": 5,
+        "combinedSub": 7,
+        "answerSub": 7,
+        "isCorrect": true,
+        "castPairs": [
+          "9"
+        ]
+      },
+      "walkthrough": [
+        "Check 14 × 14 = 196 using substitute numbers.",
+        "14 → 1 + 4 = 5 (both factors have substitute 5).",
+        "Multiply substitutes: 5 × 5 = 25 → 2 + 5 = 7.",
+        "196 → 1 + 9 + 6 = 16 → 1 + 6 = 7. Match!"
+      ],
+      "dragChallenge": {
+        "instruction": "Verify 14 × 14 = 196 with substitute digits!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 14",
+            "expected": "5",
+            "zoneHint": "1 + 4"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 14",
+            "expected": "5",
+            "zoneHint": "1 + 4"
+          },
+          {
+            "id": "combinedSub",
+            "label": "5 × 5 reduced",
+            "expected": "7",
+            "zoneHint": "25 → 2 + 5"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 196",
+            "expected": "7",
+            "zoneHint": "1 + 9 + 6 → ?"
+          }
+        ],
+        "tiles": [
+          "5",
+          "5",
+          "7",
+          "7",
+          "6",
+          "9"
+        ],
+        "celebration": "Detective badge earned! 7 matches 7!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Find the substitute digit of 13 × 15 (and verify 195)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6",
+        "6=6",
+        "correct"
+      ],
+      "hint": "13→4, 15→6. 4×6=24→6. 195→1+9+5=15→6.",
+      "solutionSteps": [
+        "13 → 4; 15 → 6.",
+        "4 × 6 = 24 → 2 + 4 = 6.",
+        "195 → 1 + 9 + 5 = 15 → 6.",
+        "Substitute check = 6!"
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-2",
+      "question": "Find the substitute digit of 23 × 21 (= 483)",
+      "answer": "6",
+      "acceptedAnswers": [
+        "6",
+        "6=6",
+        "correct"
+      ],
+      "hint": "23→5, 21→3. 5×3=15→6. 4+8+3=15→6.",
+      "solutionSteps": [
+        "23 → 5; 21 → 3.",
+        "5 × 3 = 15 → 6.",
+        "483 → 4 + 8 + 3 = 15 → 6."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-3",
+      "question": "Is 16 × 14 = 234 right or wrong? (Check with substitutes)",
+      "answer": "wrong",
+      "acceptedAnswers": [
+        "wrong",
+        "no",
+        "false",
+        "incorrect"
+      ],
+      "hint": "16→7, 14→5. 7×5=35→8. But 2+3+4=9! (True answer is 224.)",
+      "solutionSteps": [
+        "16 → 7; 14 → 5.",
+        "7 × 5 = 35 → 8.",
+        "234 → 2 + 3 + 4 = 9 (≠ 8!).",
+        "Wrong! The real answer is 224."
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-4",
+      "question": "Is 96 × 97 = 9,312 right or wrong?",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "true",
+        "correct"
+      ],
+      "hint": "96→6, 97→7. 6×7=42→6. 9+3+1+2=15→6.",
+      "solutionSteps": [
+        "96 → 6; 97 → 7.",
+        "6 × 7 = 42 → 6.",
+        "9,312 → 3 + 1 + 2 = 6.",
+        "Right!"
+      ],
+      "targetSeconds": 12
+    }
+  ]
+}

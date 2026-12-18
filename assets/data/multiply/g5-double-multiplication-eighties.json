@@ -1,0 +1,182 @@
+{
+  "id": "ch03-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Eighties Double Circles",
+  "methodName": "DOUBLE MULTIPLICATION IN THE EIGHTIES",
+  "subtitle": "Combine below-100 circles with teen multiplication!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🏆",
+    "name": "Eighties Champion"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g5-double-multiplication-eighties.json",
+  "kidIntro": "Now combine your superpowers! For 88 × 84, the circles below 100 are teens (12 and 16) — which you already know how to multiply fast!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Circles Below 100",
+      "description": "Find how far below 100 each eighty-something number is.",
+      "tip": "88 is -12; 84 is -16."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Crossways × 100",
+      "description": "Subtract diagonally and multiply by 100.",
+      "tip": "84 - 12 = 72 → 7,200!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Teen Trick on the Circles",
+      "description": "Multiply 12 × 16 using Reference (10) above circles (+2, +6)!",
+      "tip": "16 + 2 = 18 → 180 + 12 = 192!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add Subtotal + Teen Product",
+      "description": "Add 192 onto 7,200!",
+      "tip": "7,200 + 192 = 7,392!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "88 × 84",
+      "answer": "7392",
+      "visual": {
+        "a": 88,
+        "b": 84,
+        "ref": 100,
+        "diffA": -12,
+        "diffB": -16,
+        "crossResult": 72,
+        "subtotal": 7200,
+        "circleProduct": 192,
+        "finalAnswer": 7392,
+        "showRef": true,
+        "nested": {
+          "a": 12,
+          "b": 16,
+          "ref": 10,
+          "diffA": 2,
+          "diffB": 6,
+          "result": 192
+        }
+      },
+      "walkthrough": [
+        "Start 88 × 84 with Reference (100). Circles below: -12 and -16.",
+        "Subtract crossways: 84 - 12 = 72 → ×100 = 7,200.",
+        "Combine crossways: 88 − 16 = 72.",
+        "Multiply by Reference Number (100): 72 × 100 = 7,200!",
+        "Combine: 7,200 + 192 = 7,392!"
+      ],
+      "dragChallenge": {
+        "instruction": "Combine Ref (100) and Teen Balloons to conquer 88 × 84!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 88",
+            "expected": "-12",
+            "zoneHint": "88 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 84",
+            "expected": "-16",
+            "zoneHint": "84 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "7200",
+            "zoneHint": "(84 - 12) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Nested 12 × 16",
+            "expected": "192",
+            "zoneHint": "180 + 12"
+          }
+        ],
+        "tiles": [
+          "-12",
+          "-16",
+          "7200",
+          "192",
+          "7400",
+          "182"
+        ],
+        "celebration": "Double-level genius! 88 × 84 = 7,392!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "87 × 86",
+      "answer": "7482",
+      "hint": "Ref 100: -13, -14 → 7,300. Teen 13×14 = 182. 7,300 + 182.",
+      "solutionSteps": [
+        "Circles: -13 and -14.",
+        "87 - 14 = 73 → 7,300.",
+        "13 × 14 = 182.",
+        "7,300 + 182 = 7,482."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "7482"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "88 × 88",
+      "answer": "7744",
+      "hint": "Ref 100: -12, -12 → 7,600. Teen 12×12 = 144.",
+      "solutionSteps": [
+        "Circles: -12 and -12.",
+        "88 - 12 = 76 → 7,600.",
+        "12 × 12 = 144.",
+        "7,600 + 144 = 7,744."
+      ],
+      "targetSeconds": 14,
+      "acceptedAnswers": [
+        "7744"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "88 × 87",
+      "answer": "7656",
+      "hint": "Ref 100: -12, -13 → 7,500. Teen 12×13 = 156.",
+      "solutionSteps": [
+        "Circles: -12 and -13.",
+        "88 - 13 = 75 → 7,500.",
+        "12 × 13 = 156.",
+        "7,500 + 156 = 7,656."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "7656"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "88 × 85",
+      "answer": "7480",
+      "hint": "Ref 100: -12, -15 → 7,300. Teen 12×15 = 180.",
+      "solutionSteps": [
+        "Circles: -12 and -15.",
+        "88 - 15 = 73 → 7,300.",
+        "12 × 15 = 180.",
+        "7,300 + 180 = 7,480."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "7480"
+      ]
+    }
+  ]
+}

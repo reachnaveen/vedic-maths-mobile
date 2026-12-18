@@ -1,0 +1,362 @@
+{
+  "id": "ch01-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Below 100",
+  "methodName": "MULTIPLYING NUMBERS JUST BELOW 100",
+  "subtitle": "Beat a calculator on big numbers like 96 × 97!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "⚡",
+    "name": "Calculator Beater"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g4-multiplying-below-100.json",
+  "kidIntro": "Ready to amaze your friends? The exact same circle trick works on numbers near 100 — and you can beat a calculator!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Set Reference (100) & Circles Below",
+      "description": "Put reference number (100) on the left and write how far below 100 each number is.",
+      "tip": "96 is -4 below 100. 97 is -3 below 100."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Subtract Crossways",
+      "description": "Subtract diagonally to get your starting number.",
+      "tip": "96 - 3 = 93 (or 97 - 4 = 93)."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by Reference Number (× 100)",
+      "description": "Multiply your crossways answer by 100 (attach two zeros) to get your subtotal!",
+      "tip": "93 × 100 = 9,300!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Multiply the Circles & Add!",
+      "description": "Multiply the two small circle numbers and add them to your subtotal!",
+      "tip": "4 × 3 = 12 → 9,300 + 12 = 9,312! Beat the calculator!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "96 × 97",
+      "answer": "9312",
+      "visual": {
+        "a": 96,
+        "b": 97,
+        "ref": 100,
+        "diffA": -4,
+        "diffB": -3,
+        "crossResult": 93,
+        "subtotal": 9300,
+        "circleProduct": 12,
+        "finalAnswer": 9312,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Start with 96 × 97 using Reference Number (100)!",
+        "96 is -4 below 100. 97 is -3 below 100.",
+        "Subtract crossways: 96 - 3 = 93.",
+        "Multiply by Reference Number (100): 93 × 100 = 9,300!",
+        "Multiply circles (4 × 3 = 12) and add: 9,300 + 12 = 9,312!"
+      ],
+      "dragChallenge": {
+        "instruction": "Beat the calculator! Drag the circles, ×100 subtotal, and circle product for 96 × 97.",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 96",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 97",
+            "expected": "-3",
+            "zoneHint": "97 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "9300",
+            "zoneHint": "(96 - 3) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "12",
+            "zoneHint": "4 × 3"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-3",
+          "9300",
+          "12",
+          "9400",
+          "7"
+        ],
+        "celebration": "Lightning fast! 9,300 + 12 = 9,312!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "98 × 95",
+      "answer": "9310",
+      "visual": {
+        "a": 98,
+        "b": 95,
+        "ref": 100,
+        "diffA": -2,
+        "diffB": -5,
+        "crossResult": 93,
+        "subtotal": 9300,
+        "circleProduct": 10,
+        "finalAnswer": 9310,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Start with 98 × 95 using Reference Number (100)!",
+        "98 is -2 below 100. 95 is -5 below 100.",
+        "Subtract diagonally: 95 - 2 = 93 (or 98 - 5 = 93).",
+        "Multiply by Reference Number (100): 93 × 100 = 9,300!",
+        "Multiply circles (2 × 5 = 10) and add: 9,300 + 10 = 9,310!"
+      ],
+      "dragChallenge": {
+        "instruction": "Drag tiles to solve 98 × 95 with Reference (100)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 98",
+            "expected": "-2",
+            "zoneHint": "98 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 95",
+            "expected": "-5",
+            "zoneHint": "95 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "9300",
+            "zoneHint": "(95 - 2) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "10",
+            "zoneHint": "2 × 5"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-5",
+          "9300",
+          "10",
+          "9200",
+          "7"
+        ],
+        "celebration": "You beat the calculator! 9,300 + 10 = 9,310!"
+      }
+    },
+    {
+      "id": "ex-3",
+      "problem": "96 × 96",
+      "answer": "9216",
+      "visual": {
+        "a": 96,
+        "b": 96,
+        "ref": 100,
+        "diffA": -4,
+        "diffB": -4,
+        "crossResult": 92,
+        "subtotal": 9200,
+        "circleProduct": 16,
+        "finalAnswer": 9216,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Squaring 96 × 96 with Reference Number (100)!",
+        "Both 96s are -4 below 100.",
+        "Subtract crossways: 96 - 4 = 92.",
+        "Multiply by Reference Number (100): 92 × 100 = 9,200!",
+        "Multiply circles (4 × 4 = 16) and add: 9,200 + 16 = 9,216!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 96 × 96 by dragging the circles and ×100 subtotal!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 96",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 96",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "9200",
+            "zoneHint": "(96 - 4) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "16",
+            "zoneHint": "4 × 4"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-4",
+          "9200",
+          "16",
+          "9000",
+          "8"
+        ],
+        "celebration": "Awesome squaring! 9,200 + 16 = 9,216!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "96 × 96",
+      "answer": "9216",
+      "hint": "Circles: 4 and 4. 96 - 4 = 92; 4 × 4 = 16.",
+      "solutionSteps": [
+        "100 - 96 = 4 (both circles).",
+        "96 - 4 = 92.",
+        "4 × 4 = 16.",
+        "Answer: 9,216."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9216"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "97 × 95",
+      "answer": "9215",
+      "hint": "Circles: 3 and 5. 95 - 3 = 92; 3 × 5 = 15.",
+      "solutionSteps": [
+        "Circles: 3 and 5.",
+        "95 - 3 = 92.",
+        "3 × 5 = 15.",
+        "Answer: 9,215."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9215"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "95 × 95",
+      "answer": "9025",
+      "hint": "Circles: 5 and 5. 95 - 5 = 90; 5 × 5 = 25.",
+      "solutionSteps": [
+        "Circles: 5 and 5.",
+        "95 - 5 = 90.",
+        "5 × 5 = 25.",
+        "Answer: 9,025."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9025"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "98 × 95",
+      "answer": "9310",
+      "hint": "Circles: 2 and 5. 95 - 2 = 93; 2 × 5 = 10.",
+      "solutionSteps": [
+        "Circles: 2 and 5.",
+        "95 - 2 = 93.",
+        "2 × 5 = 10.",
+        "Answer: 9,310."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9310"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "98 × 94",
+      "answer": "9212",
+      "hint": "Circles: 2 and 6. 94 - 2 = 92; 2 × 6 = 12.",
+      "solutionSteps": [
+        "Circles: 2 and 6.",
+        "94 - 2 = 92.",
+        "2 × 6 = 12.",
+        "Answer: 9,212."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "9212"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "97 × 94",
+      "answer": "9118",
+      "hint": "Circles: 3 and 6. 94 - 3 = 91; 3 × 6 = 18.",
+      "solutionSteps": [
+        "Circles: 3 and 6.",
+        "94 - 3 = 91.",
+        "3 × 6 = 18.",
+        "Answer: 9,118."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "9118"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "98 × 92",
+      "answer": "9016",
+      "hint": "Circles: 2 and 8. 92 - 2 = 90; 2 × 8 = 16.",
+      "solutionSteps": [
+        "Circles: 2 and 8.",
+        "92 - 2 = 90.",
+        "2 × 8 = 16.",
+        "Answer: 9,016."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "9016"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "97 × 93",
+      "answer": "9021",
+      "hint": "Circles: 3 and 7. 93 - 3 = 90; 3 × 7 = 21.",
+      "solutionSteps": [
+        "Circles: 3 and 7.",
+        "93 - 3 = 90.",
+        "3 × 7 = 21.",
+        "Answer: 9,021."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "9021"
+      ]
+    }
+  ]
+}

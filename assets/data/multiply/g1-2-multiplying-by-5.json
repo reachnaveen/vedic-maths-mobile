@@ -1,0 +1,272 @@
+{
+  "id": "ch07-m2",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Fast ×5",
+  "methodName": "MULTIPLICATION BY 5",
+  "subtitle": "Times 10, then cut in half — works for ANY even or odd number!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "⭐",
+    "name": "Five-Star Flyer"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/multiply/g1-2-multiplying-by-5.json",
+  "kidIntro": "Since 5 is half of 10, multiplying ANY number by 5 is super easy: just multiply by 10 and chop it in half!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Multiply by 10 First",
+      "description": "Put a zero at the end of your number.",
+      "tip": "14 becomes 140; 7 becomes 70."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Cut It in Half!",
+      "description": "Divide that tens number by 2.",
+      "tip": "Half of 140 is 70!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Odd Number Secret",
+      "description": "For an odd number like 7, split 70 into 60 + 10, then halve both: 30 + 5 = 35!",
+      "tip": "Odd numbers × 5 ALWAYS end in 5; even numbers × 5 ALWAYS end in 0!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "14 × 5",
+      "answer": "70",
+      "visual": {
+        "mode": "times5",
+        "original": 14,
+        "rounded": 140,
+        "adjust": 0,
+        "stepA": "14 × 10 = 140",
+        "stepB": "140 ÷ 2 = 70",
+        "expression": "140 ÷ 2",
+        "finalAnswer": 70
+      },
+      "walkthrough": [
+        "Multiply 14 × 5 using the ×10 ÷ 2 trick!",
+        "Step 1: 14 × 10 = 140.",
+        "Step 2: Half of 140 is 70!",
+        "Answer: 70!"
+      ],
+      "dragChallenge": {
+        "instruction": "Multiply 14 × 5 the fast way!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "14 × 10",
+            "expected": "140",
+            "zoneHint": "Add a zero"
+          },
+          {
+            "id": "partA",
+            "label": "Divide by",
+            "expected": "2",
+            "zoneHint": "Cut in half"
+          },
+          {
+            "id": "partB",
+            "label": "Ends in",
+            "expected": "0",
+            "zoneHint": "14 is even!"
+          },
+          {
+            "id": "final",
+            "label": "Final answer",
+            "expected": "70",
+            "zoneHint": "140 ÷ 2"
+          }
+        ],
+        "tiles": [
+          "140",
+          "2",
+          "0",
+          "70",
+          "65",
+          "5"
+        ],
+        "celebration": "High five! 14 × 5 = 70!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "23 × 5",
+      "answer": "115",
+      "visual": {
+        "mode": "times5",
+        "original": 23,
+        "rounded": 230,
+        "adjust": 5,
+        "stepA": "23 × 10 = 230 (220 + 10)",
+        "stepB": "110 + 5 = 115",
+        "expression": "230 ÷ 2",
+        "finalAnswer": 115
+      },
+      "walkthrough": [
+        "Odd number trick for 23 × 5!",
+        "Step 1: 23 × 10 = 230.",
+        "Step 2: Split 230 into 220 + 10. Half of 220 is 110; half of 10 is 5.",
+        "110 + 5 = 115!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use the ×10 ÷ 2 trick on odd number 23 × 5!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "23 × 10",
+            "expected": "230",
+            "zoneHint": "Add a zero"
+          },
+          {
+            "id": "partA",
+            "label": "Half of 220",
+            "expected": "110",
+            "zoneHint": "220 ÷ 2"
+          },
+          {
+            "id": "partB",
+            "label": "Half of 10",
+            "expected": "5",
+            "zoneHint": "10 ÷ 2"
+          },
+          {
+            "id": "final",
+            "label": "110 + 5",
+            "expected": "115",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "230",
+          "110",
+          "5",
+          "115",
+          "120",
+          "105"
+        ],
+        "celebration": "Oddly awesome! 23 × 5 = 115!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "8 × 5",
+      "answer": "40",
+      "hint": "80 ÷ 2 = 40.",
+      "solutionSteps": [
+        "8 × 10 = 80.",
+        "80 ÷ 2 = 40."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "40"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "4 × 5",
+      "answer": "20",
+      "hint": "40 ÷ 2 = 20.",
+      "solutionSteps": [
+        "4 × 10 = 40.",
+        "40 ÷ 2 = 20."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "20"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "2 × 5",
+      "answer": "10",
+      "hint": "20 ÷ 2 = 10.",
+      "solutionSteps": [
+        "2 × 10 = 20.",
+        "20 ÷ 2 = 10."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "10"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "6 × 5",
+      "answer": "30",
+      "hint": "60 ÷ 2 = 30.",
+      "solutionSteps": [
+        "6 × 10 = 60.",
+        "60 ÷ 2 = 30."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "30"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "3 × 5",
+      "answer": "15",
+      "hint": "30 ÷ 2 = 15 (20+10 halved).",
+      "solutionSteps": [
+        "3 × 10 = 30.",
+        "30 ÷ 2 = 15."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "15"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "5 × 5",
+      "answer": "25",
+      "hint": "50 ÷ 2 = 25.",
+      "solutionSteps": [
+        "5 × 10 = 50.",
+        "50 ÷ 2 = 25."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "25"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "9 × 5",
+      "answer": "45",
+      "hint": "90 ÷ 2 = 45.",
+      "solutionSteps": [
+        "9 × 10 = 90.",
+        "90 ÷ 2 = 45."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "45"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "7 × 5",
+      "answer": "35",
+      "hint": "70 ÷ 2 = 35.",
+      "solutionSteps": [
+        "7 × 10 = 70.",
+        "70 ÷ 2 = 35."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "35"
+      ]
+    }
+  ]
+}

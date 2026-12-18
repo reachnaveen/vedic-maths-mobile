@@ -1,0 +1,217 @@
+{
+  "id": "ch18-m3",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "subtract",
+  "operationLabel": "Subtract",
+  "topic": "Butterfly Fractions",
+  "methodName": "SUBTRACTING FRACTIONS (BUTTERFLY & UNIT SHORTCUT)",
+  "subtitle": "Subtract the butterfly wings — and for 1/a - 1/b, just subtract bottoms backward (b - a)!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🦋",
+    "name": "Subtraction Butterfly"
+  },
+  "visualEngine": "fraction-butterfly",
+  "jsonPath": "data/subtract/g4-subtracting-fractions.json",
+  "kidIntro": "Subtracting fractions uses the exact same butterfly — just SUBTRACT the right antenna from the left antenna! And for 1/2 - 1/5, just do (5 - 2) over (2 × 5) = 3/10!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Cross-Multiply Both Wings",
+      "description": "Left wing (top1 × bottom2), Right wing (top2 × bottom1).",
+      "tip": "In 2/3 - 1/4: Left = 2×4 = 8; Right = 1×3 = 3!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "SUBTRACT Left Wing Minus Right Wing",
+      "description": "Always subtract left antenna minus right antenna!",
+      "tip": "8 - 3 = 5 (new top)!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply Bottoms (and Simplify!)",
+      "description": "3 × 4 = 12 → 5/12! Unit shortcut: 1/a - 1/b = (b - a) / (a × b)!",
+      "tip": "If both top & bottom divide by 2 or 3 (like 4/12 → 1/3), simplify!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "2/3 - 1/4",
+      "answer": "5/12",
+      "visual": {
+        "op": "-",
+        "n1": 2,
+        "d1": 3,
+        "n2": 1,
+        "d2": 4,
+        "wingLeft": 8,
+        "wingRight": 3,
+        "newNum": 5,
+        "newDen": 12,
+        "finalAnswer": "5/12"
+      },
+      "walkthrough": [
+        "Butterfly subtraction for 2/3 - 1/4!",
+        "Left wing: 2 × 4 = 8. Right wing: 1 × 3 = 3.",
+        "Subtract antennae: 8 - 3 = 5.",
+        "Multiply bottoms: 3 × 4 = 12 → 5/12!"
+      ],
+      "dragChallenge": {
+        "instruction": "Subtract 2/3 - 1/4 with the Butterfly Method!",
+        "slots": [
+          {
+            "id": "wingLeft",
+            "label": "Left Wing (2 × 4)",
+            "expected": "8",
+            "zoneHint": "2 × 4"
+          },
+          {
+            "id": "wingRight",
+            "label": "Right Wing (1 × 3)",
+            "expected": "3",
+            "zoneHint": "1 × 3"
+          },
+          {
+            "id": "newNum",
+            "label": "Top (8 - 3)",
+            "expected": "5",
+            "zoneHint": "Subtract!"
+          },
+          {
+            "id": "newDen",
+            "label": "Bottom (3 × 4)",
+            "expected": "12",
+            "zoneHint": "Multiply bottoms"
+          }
+        ],
+        "tiles": [
+          "8",
+          "3",
+          "5",
+          "12",
+          "11",
+          "7"
+        ],
+        "celebration": "Spot on! 2/3 - 1/4 = 5/12!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "1/2 - 1/7",
+      "answer": "5/14",
+      "hint": "(7 - 2) / (2 × 7) = 5/14.",
+      "solutionSteps": [
+        "7 - 2 = 5.",
+        "2 × 7 = 14 → 5/14."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "5/14"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "1/3 - 1/5",
+      "answer": "2/15",
+      "hint": "(5 - 3) / (3 × 5) = 2/15.",
+      "solutionSteps": [
+        "5 - 3 = 2.",
+        "3 × 5 = 15 → 2/15."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "2/15"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "1/5 - 1/7",
+      "answer": "2/35",
+      "hint": "(7 - 5) / (5 × 7) = 2/35.",
+      "solutionSteps": [
+        "7 - 5 = 2.",
+        "5 × 7 = 35 → 2/35."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "2/35"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "1/2 - 1/3",
+      "answer": "1/6",
+      "hint": "(3 - 2) / (2 × 3) = 1/6.",
+      "solutionSteps": [
+        "3 - 2 = 1.",
+        "2 × 3 = 6 → 1/6."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "1/6"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "1/4 - 1/5",
+      "answer": "1/20",
+      "hint": "(5 - 4) / (4 × 5) = 1/20.",
+      "solutionSteps": [
+        "5 - 4 = 1.",
+        "4 × 5 = 20 → 1/20."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "1/20"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "1/2 - 1/6 (simplify!)",
+      "answer": "1/3",
+      "acceptedAnswers": [
+        "1/3",
+        "4/12",
+        "2/6"
+      ],
+      "hint": "(6 - 2) / (2 × 6) = 4/12 → simplifies to 1/3!",
+      "solutionSteps": [
+        "6 - 2 = 4; 2 × 6 = 12 → 4/12.",
+        "Divide top & bottom by 4 → 1/3!"
+      ],
+      "targetSeconds": 7
+    },
+    {
+      "id": "ty-7",
+      "question": "1/4 - 1/7",
+      "answer": "3/28",
+      "hint": "(7 - 4) / (4 × 7) = 3/28.",
+      "solutionSteps": [
+        "7 - 4 = 3.",
+        "4 × 7 = 28 → 3/28."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "3/28"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "1/3 - 1/7",
+      "answer": "4/21",
+      "hint": "(7 - 3) / (3 × 7) = 4/21.",
+      "solutionSteps": [
+        "7 - 3 = 4.",
+        "3 × 7 = 21 → 4/21."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "4/21"
+      ]
+    }
+  ]
+}

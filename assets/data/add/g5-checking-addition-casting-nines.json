@@ -1,0 +1,157 @@
+{
+  "id": "ch11-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "add",
+  "operationLabel": "Add",
+  "topic": "Addition Checks",
+  "methodName": "CHECKING ADDITION BY CASTING OUT NINES",
+  "subtitle": "Zap 9s across ALL the numbers in your addition column to verify instantly!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "✅",
+    "name": "Sum Detective"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/add/g5-checking-addition-casting-nines.json",
+  "kidIntro": "Guess what? Casting out nines works for ADDITION too — and you can even zap pairs of digits from DIFFERENT rows that add up to 9!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Zap 9s Across Every Addend",
+      "description": "Cross out 9s and any digits summing to 9 — even across different numbers being added!",
+      "tip": "In 234 + 671 + 855: 2+3+4=9 (all zapped!)."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Sum the Surviving Digits",
+      "description": "Add whatever digits are left and reduce to a single digit.",
+      "tip": "6+7+1=14→5; 8+5+5=18→0. Total = 5 + 0 = 5!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Check the Answer’s Substitute",
+      "description": "Cast out 9s from your total sum and check if it matches!",
+      "tip": "1,760 → 1 + 7 + 6 + 0 = 14 → 5! 5 = 5, verified!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Check: 234 + 671 + 855 = 1,760",
+      "answer": "5 = 5 (Correct)",
+      "visual": {
+        "operation": "+",
+        "leftNum": "234 + 671",
+        "rightNum": "855",
+        "claimedAnswer": "1760",
+        "leftSub": 5,
+        "rightSub": 0,
+        "combinedSub": 5,
+        "answerSub": 5,
+        "isCorrect": true,
+        "castPairs": [
+          "2+3+4",
+          "8+5+5"
+        ]
+      },
+      "walkthrough": [
+        "Check 234 + 671 + 855 = 1,760 by zapping 9s!",
+        "234 → 2+3+4=9 (zapped = 0!). 671 → 6+7+1=14 → 5.",
+        "855 → 8+5+5=18 (zapped = 0!). Left side total: 0 + 5 + 0 = 5.",
+        "Answer 1,760 → 1+7+6+0=14 → 5. Match!"
+      ],
+      "dragChallenge": {
+        "instruction": "Cast out 9s to verify 234 + 671 + 855 = 1,760!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 234 + 671",
+            "expected": "5",
+            "zoneHint": "0 + 5"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 855",
+            "expected": "0",
+            "zoneHint": "8 + 5 + 5 = 18 → ?"
+          },
+          {
+            "id": "combinedSub",
+            "label": "Left sum",
+            "expected": "5",
+            "zoneHint": "5 + 0"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 1,760",
+            "expected": "5",
+            "zoneHint": "1 + 7 + 6 + 0 → ?"
+          }
+        ],
+        "tiles": [
+          "5",
+          "0",
+          "5",
+          "5",
+          "9",
+          "3"
+        ],
+        "celebration": "Verified! 5 matches 5!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Find the substitute digit of 12,345 + 67,890 + 41,735 + 21,865 (= 143,835)",
+      "answer": "6",
+      "hint": "Check the answer 143,835: zap 1+8=9, zap 3+3+4? Wait: 1+4+3+8+3+5 = 24 → 6!",
+      "solutionSteps": [
+        "12,345 → 6; 67,890 → 3; 41,735 → 2; 21,865 → 4.",
+        "6 + 3 + 2 + 4 = 15 → 6.",
+        "143,835 → 1+4+3+8+3+5 = 24 → 6!"
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "6"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "Is 531 + 297 = 838 right or wrong?",
+      "answer": "wrong",
+      "acceptedAnswers": [
+        "wrong",
+        "no",
+        "false",
+        "incorrect"
+      ],
+      "hint": "531→0, 297→0, so answer must give 0! 8+3+8=19→1 ≠ 0! (True: 828.)",
+      "solutionSteps": [
+        "531 → 0; 297 → 0 → sum sub = 0.",
+        "838 → 8+3+8 = 19 → 1 (≠ 0!).",
+        "Wrong! Real answer is 828."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-3",
+      "question": "Is 4,537 + 388 = 4,925 right or wrong?",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "true",
+        "correct"
+      ],
+      "hint": "4537→1, 388→1 → 2. Answer 4925: zap 4+5 & 9 → leaves 2!",
+      "solutionSteps": [
+        "4,537 → 1; 388 → 1; 1+1 = 2.",
+        "4,925 → zap 4+5 and 9 → 2.",
+        "2 = 2 — Right!"
+      ],
+      "targetSeconds": 10
+    }
+  ]
+}

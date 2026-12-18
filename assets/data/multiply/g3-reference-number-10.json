@@ -1,0 +1,268 @@
+{
+  "id": "ch02-m1",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Reference 10",
+  "methodName": "USING 10 AS A REFERENCE NUMBER",
+  "subtitle": "Handle tricky two-digit circle products like 6 × 7 effortlessly!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🔟",
+    "name": "Ref-10 Explorer"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g3-reference-number-10.json",
+  "kidIntro": "What happens when the two circles multiply to a two-digit number, like 4 × 3 = 12? Reference number (10) makes it crystal clear!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Write (10) on the Left",
+      "description": "Put the reference number (10) in a circle to the left of your problem.",
+      "tip": "10 is super easy to multiply by — just put a zero on the end!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Draw Minus Circles Below",
+      "description": "Because the numbers are below 10, draw circles underneath with minus signs.",
+      "tip": "6 is -4 below 10; 7 is -3 below 10."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Crossways × Reference 10",
+      "description": "Subtract crossways, then multiply that result by 10 to get your subtotal.",
+      "tip": "6 - 3 = 3, and 3 × 10 = 30!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add the Circle Product",
+      "description": "Multiply the circle numbers and ADD them to your subtotal!",
+      "tip": "4 × 3 = 12, then 30 + 12 = 42!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "6 × 7",
+      "answer": "42",
+      "visual": {
+        "a": 6,
+        "b": 7,
+        "ref": 10,
+        "diffA": -4,
+        "diffB": -3,
+        "crossResult": 3,
+        "subtotal": 30,
+        "circleProduct": 12,
+        "finalAnswer": 42,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Write reference number (10) to the left of 6 × 7.",
+        "6 is 4 below 10 (-4). 7 is 3 below 10 (-3).",
+        "Combine crossways: 6 − 3 = 3.",
+        "Multiply by Reference Number (10): 3 × 10 = 30!",
+        "Multiply circles: 4 × 3 = 12. Add to subtotal: 30 + 12 = 42!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Reference Number (10) to solve 6 × 7!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 6",
+            "expected": "-4",
+            "zoneHint": "6 - 10"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 7",
+            "expected": "-3",
+            "zoneHint": "7 - 10"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "30",
+            "zoneHint": "(6 - 3) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "12",
+            "zoneHint": "4 × 3"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-3",
+          "30",
+          "12",
+          "40",
+          "7"
+        ],
+        "celebration": "Boom! 30 + 12 = 42 — two-digit circle products are easy!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "7 × 8",
+      "answer": "56",
+      "visual": {
+        "a": 7,
+        "b": 8,
+        "ref": 10,
+        "diffA": -3,
+        "diffB": -2,
+        "crossResult": 5,
+        "subtotal": 50,
+        "circleProduct": 6,
+        "finalAnswer": 56,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Write reference number (10) beside 7 × 8.",
+        "7 is -3 below 10, and 8 is -2 below 10.",
+        "Combine crossways: 7 − 2 = 5.",
+        "Multiply by Reference Number (10): 5 × 10 = 50!",
+        "Multiply circles: 3 × 2 = 6. Add: 50 + 6 = 56!"
+      ],
+      "dragChallenge": {
+        "instruction": "Drag each piece to solve 7 × 8 with Reference (10)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 7",
+            "expected": "-3",
+            "zoneHint": "7 - 10"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 8",
+            "expected": "-2",
+            "zoneHint": "8 - 10"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "50",
+            "zoneHint": "(7 - 2) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "6",
+            "zoneHint": "3 × 2"
+          }
+        ],
+        "tiles": [
+          "-3",
+          "-2",
+          "50",
+          "6",
+          "60",
+          "5"
+        ],
+        "celebration": "Brilliant! 50 + 6 = 56!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "6 × 7",
+      "answer": "42",
+      "hint": "Ref 10: -4, -3. (6-3)×10 = 30; 4×3 = 12; 30+12.",
+      "solutionSteps": [
+        "Circles: -4 and -3.",
+        "Crossways: 6 - 3 = 3 → ×10 = 30.",
+        "Circles: 4 × 3 = 12.",
+        "30 + 12 = 42."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "42"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "7 × 5",
+      "answer": "35",
+      "hint": "Ref 10: -3, -5. (5-3)×10 = 20; 3×5 = 15; 20+15.",
+      "solutionSteps": [
+        "Circles: -3 and -5.",
+        "5 - 3 = 2 → ×10 = 20.",
+        "3 × 5 = 15.",
+        "20 + 15 = 35."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "35"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "8 × 5",
+      "answer": "40",
+      "hint": "Ref 10: -2, -5. (5-2)×10 = 30; 2×5 = 10; 30+10.",
+      "solutionSteps": [
+        "Circles: -2 and -5.",
+        "5 - 2 = 3 → ×10 = 30.",
+        "2 × 5 = 10.",
+        "30 + 10 = 40."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "40"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "8 × 4",
+      "answer": "32",
+      "hint": "Ref 10: -2, -6. (4-2)×10 = 20; 2×6 = 12; 20+12.",
+      "solutionSteps": [
+        "Circles: -2 and -6.",
+        "4 - 2 = 2 → ×10 = 20.",
+        "2 × 6 = 12.",
+        "20 + 12 = 32."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "32"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "3 × 8",
+      "answer": "24",
+      "hint": "Ref 10: -7, -2. (3-2)×10 = 10; 7×2 = 14; 10+14.",
+      "solutionSteps": [
+        "Circles: -7 and -2.",
+        "3 - 2 = 1 → ×10 = 10.",
+        "7 × 2 = 14.",
+        "10 + 14 = 24."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "24"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "6 × 5",
+      "answer": "30",
+      "hint": "Ref 10: -4, -5. (5-4)×10 = 10; 4×5 = 20; 10+20.",
+      "solutionSteps": [
+        "Circles: -4 and -5.",
+        "5 - 4 = 1 → ×10 = 10.",
+        "4 × 5 = 20.",
+        "10 + 20 = 30."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "30"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "ch17-m1",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Division Checks",
+  "methodName": "CHECKING DIVISION (REVERSE MULTIPLY + REMAINDER)",
+  "subtitle": "Turn division backward into multiplication, add the remainder, and zap 9s!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🔄",
+    "name": "Reverse Checker"
+  },
+  "visualEngine": "casting-nines",
+  "jsonPath": "data/divide/g6-checking-division-reverse-multiply.json",
+  "kidIntro": "To check 581 ÷ 17 = 34 r3, flip it into multiplication: (17 × 34) + 3 = 581 — then check with tiny 1-digit substitutes!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Flip to Multiplication",
+      "description": "Divisor × Quotient + Remainder must equal the Dividend!",
+      "tip": "For 581 ÷ 17 = 34 r3 → (17 × 34) + 3 = 581."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Find Tiny Substitutes",
+      "description": "Cast out 9s from the divisor (17→8), quotient (34→7), and remainder (3)!",
+      "tip": "Multiply 8 × 7 = 56 → 11 → 2, then add remainder 3 → 5!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Compare with the Dividend!",
+      "description": "Cast out 9s from the dividend 581: zap 8+1=9 → leaves 5! 5 = 5, verified!",
+      "tip": "Bonus Calculator Tip: for 326 ÷ 7 = 46.571428, multiply .571428 × 7 = 4 → Remainder is 4!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Check: 581 ÷ 17 = 34 r3",
+      "answer": "(8 × 7) + 3 → 5 = 5 (Correct)",
+      "visual": {
+        "operation": "÷",
+        "leftNum": "17 × 34 (+3)",
+        "rightNum": "r3",
+        "claimedAnswer": "581",
+        "leftSub": 8,
+        "rightSub": 7,
+        "combinedSub": 5,
+        "answerSub": 5,
+        "isCorrect": true,
+        "castPairs": [
+          "8+1"
+        ]
+      },
+      "walkthrough": [
+        "Check 581 ÷ 17 = 34 r3 by reversing it: (17 × 34) + 3 = 581!",
+        "Substitutes: 17 → 8, 34 → 7.",
+        "8 × 7 = 56 → 5+6=11 → 2. Add remainder 3: 2 + 3 = 5!",
+        "Dividend 581: zap 8+1 = 9 → leaves 5! 5 = 5, verified!"
+      ],
+      "dragChallenge": {
+        "instruction": "Check 581 ÷ 17 = 34 r3 with substitutes!",
+        "slots": [
+          {
+            "id": "leftSub",
+            "label": "Sub for 17",
+            "expected": "8",
+            "zoneHint": "1 + 7"
+          },
+          {
+            "id": "rightSub",
+            "label": "Sub for 34",
+            "expected": "7",
+            "zoneHint": "3 + 4"
+          },
+          {
+            "id": "combinedSub",
+            "label": "(8×7)+3 reduced",
+            "expected": "5",
+            "zoneHint": "2 + 3"
+          },
+          {
+            "id": "answerSub",
+            "label": "Sub for 581",
+            "expected": "5",
+            "zoneHint": "Zap 8+1"
+          }
+        ],
+        "tiles": [
+          "8",
+          "7",
+          "5",
+          "5",
+          "3",
+          "2"
+        ],
+        "celebration": "Division verified! 5 = 5!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "Check: 578 ÷ 17 = 34 (right or wrong?)",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "correct",
+        "true"
+      ],
+      "hint": "17→8, 34→7, 8×7=56→2. Dividend 578: 5+7+8=20→2. Match!",
+      "solutionSteps": [
+        "17 → 8; 34 → 7; 8×7=56 → 2.",
+        "578 → 5+7+8=20 → 2.",
+        "2 = 2 — Right!"
+      ],
+      "targetSeconds": 11
+    },
+    {
+      "id": "ty-2",
+      "question": "Check: 581 ÷ 17 = 34 r3 (right or wrong?)",
+      "answer": "right",
+      "acceptedAnswers": [
+        "right",
+        "yes",
+        "correct",
+        "true"
+      ],
+      "hint": "8×7=56→2, + r3 = 5. Dividend 581 → 5. Match!",
+      "solutionSteps": [
+        "8×7=56→2; 2+3=5.",
+        "581 → zap 8+1 → 5. Right!"
+      ],
+      "targetSeconds": 11
+    },
+    {
+      "id": "ty-3",
+      "question": "Calculator shows 326 ÷ 7 = 46.571428... What is the whole-number remainder?",
+      "answer": "4",
+      "hint": "46 × 7 = 322, and 326 - 322 = 4 (or 0.571428 × 7 = 4)!",
+      "solutionSteps": [
+        "0.571428 × 7 ≈ 4 (or 326 - 46×7 = 4).",
+        "Remainder = 4!"
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "4"
+      ]
+    }
+  ]
+}

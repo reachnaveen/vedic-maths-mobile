@@ -1,0 +1,124 @@
+{
+  "id": "ch19-m3",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Negative Digits",
+  "methodName": "DIRECT MULTIPLICATION USING NEGATIVE DIGITS",
+  "subtitle": "Turn ugly 79 into (80 - 1) so you only multiply by tiny digits!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🧊",
+    "name": "Negative-Digit Ninja"
+  },
+  "visualEngine": "criss-cross",
+  "jsonPath": "data/multiply/g6-direct-multiplication-negative-numbers.json",
+  "kidIntro": "Multiplying by 8s and 9s is hard — so rewrite 79 as (80 - 1)! Now 68 × 79 is just (68 × 80) minus (68 × 1)!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Rewrite the Near-Ten Number",
+      "description": "Turn 79 into (80 - 1), or 69 into (70 - 1), or 78 into (80 - 2)!",
+      "tip": "Only ever multiply by easy numbers!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Multiply by the Round Ten",
+      "description": "68 × 80 = (60×80 + 8×80) = 4,800 + 640 = 5,440!",
+      "tip": "Or think (70 - 2) × 80 = 5,600 - 160 = 5,440!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Subtract the Minus Part!",
+      "description": "Subtract 68 × 1: 5,440 - 68 = 5,372!",
+      "tip": "5,440 - 70 + 2 = 5,372!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "68 × 79",
+      "answer": "5372",
+      "visual": {
+        "mode": "negative-split",
+        "a": 68,
+        "b": 79,
+        "roundB": 80,
+        "negB": -1,
+        "tensPart": 5440,
+        "onesPart": -68,
+        "finalAnswer": 5372
+      },
+      "walkthrough": [
+        "Rewrite 79 as (80 - 1)!",
+        "Multiply 68 × 80 = 5,440.",
+        "Multiply 68 × (-1) = -68.",
+        "Subtract: 5,440 - 68 = 5,372!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use 79 = (80 - 1) to solve 68 × 79!",
+        "slots": [
+          {
+            "id": "p1",
+            "label": "68 × 80",
+            "expected": "5440",
+            "zoneHint": "(70-2) × 80"
+          },
+          {
+            "id": "p2",
+            "label": "68 × (-1)",
+            "expected": "-68",
+            "zoneHint": "Subtract 68"
+          },
+          {
+            "id": "final",
+            "label": "5,440 - 68",
+            "expected": "5372",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "5440",
+          "-68",
+          "5372",
+          "5508",
+          "5362"
+        ],
+        "celebration": "Cool as ice! 68 × 79 = 5,372!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "64 × 69",
+      "answer": "4416",
+      "hint": "64 × (70 - 1) = 4,480 - 64 = 4,416.",
+      "solutionSteps": [
+        "Rewrite 69 = 70 - 1.",
+        "64 × 70 = 4,480.",
+        "4,480 - 64 = 4,416."
+      ],
+      "targetSeconds": 13,
+      "acceptedAnswers": [
+        "4416"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "34 × 78",
+      "answer": "2652",
+      "hint": "34 × (80 - 2) = 2,720 - 68 = 2,652.",
+      "solutionSteps": [
+        "Rewrite 78 = 80 - 2.",
+        "34 × 80 = 2,720.",
+        "2,720 - 68 = 2,652."
+      ],
+      "targetSeconds": 13,
+      "acceptedAnswers": [
+        "2652"
+      ]
+    }
+  ]
+}

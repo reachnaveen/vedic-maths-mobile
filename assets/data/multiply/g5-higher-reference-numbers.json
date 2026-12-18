@@ -1,0 +1,298 @@
+{
+  "id": "ch06-m3",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Giant References",
+  "methodName": "HIGHER REFERENCE NUMBERS (200, 500, 1000)",
+  "subtitle": "Multiply GIANT three-digit numbers like 989 × 994 in seconds!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🏔️",
+    "name": "Giant Number Climber"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g5-higher-reference-numbers.json",
+  "kidIntro": "Ready for monster numbers? Use (200), (500), or (1000) as your reference number — the exact same circle steps work on GIANT numbers!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Pick the Nearest Giant Reference",
+      "description": "Choose 200, 500, or 1,000 — whichever is closest to your numbers!",
+      "tip": "For 212 × 212 use (200); for 511 × 503 use (500); for 989 × 994 use (1000)."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Find the Circle Differences",
+      "description": "Write how far above or below the giant reference each number is.",
+      "tip": "989 is -11 below 1,000; 994 is -6 below 1,000."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply Crossways by Giant Ref",
+      "description": "×200 means double & add 00; ×500 means halve & add 000; ×1000 means add 000!",
+      "tip": "983 × 1,000 = 983,000!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add the Circle Product",
+      "description": "Multiply the small circles and add to your giant subtotal!",
+      "tip": "11 × 6 = 66 → 983,066!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "212 × 212",
+      "answer": "44944",
+      "visual": {
+        "a": 212,
+        "b": 212,
+        "ref": 200,
+        "diffA": 12,
+        "diffB": 12,
+        "crossResult": 224,
+        "subtotal": 44800,
+        "circleProduct": 144,
+        "finalAnswer": 44944,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Use Reference (200) for 212 × 212.",
+        "Balloons above: +12 and +12.",
+        "Combine crossways: 212 + 12 = 224.",
+        "Multiply by Reference Number (200): 224 × 200 = 44,800!",
+        "Circles: 12 × 12 = 144. Add: 44,800 + 144 = 44,944!"
+      ],
+      "dragChallenge": {
+        "instruction": "Conquer 212 × 212 with Reference (200)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 212",
+            "expected": "+12",
+            "zoneHint": "212 - 200"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 212",
+            "expected": "+12",
+            "zoneHint": "212 - 200"
+          },
+          {
+            "id": "subtotal",
+            "label": "224 × 200",
+            "expected": "44800",
+            "zoneHint": "Double 224, add 00"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "144",
+            "zoneHint": "12 × 12"
+          }
+        ],
+        "tiles": [
+          "+12",
+          "+12",
+          "44800",
+          "144",
+          "22400",
+          "124"
+        ],
+        "celebration": "Mega brain! 212 × 212 = 44,944!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "511 × 503",
+      "answer": "257033",
+      "visual": {
+        "a": 511,
+        "b": 503,
+        "ref": 500,
+        "diffA": 11,
+        "diffB": 3,
+        "crossResult": 514,
+        "subtotal": 257000,
+        "circleProduct": 33,
+        "finalAnswer": 257033,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Use Reference (500) for 511 × 503.",
+        "Balloons above: +11 and +3.",
+        "Combine crossways: 511 + 3 = 514.",
+        "Multiply by Reference Number (500): 514 × 500 = 257,000!",
+        "Circles: 11 × 3 = 33 → 257,033!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Reference (500) to multiply 511 × 503!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 511",
+            "expected": "+11",
+            "zoneHint": "511 - 500"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 503",
+            "expected": "+3",
+            "zoneHint": "503 - 500"
+          },
+          {
+            "id": "subtotal",
+            "label": "514 × 500",
+            "expected": "257000",
+            "zoneHint": "Half of 514, add 000"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "33",
+            "zoneHint": "11 × 3"
+          }
+        ],
+        "tiles": [
+          "+11",
+          "+3",
+          "257000",
+          "33",
+          "514000",
+          "14"
+        ],
+        "celebration": "Quarter-million mastered! 257,033!"
+      }
+    },
+    {
+      "id": "ex-3",
+      "problem": "989 × 994",
+      "answer": "983066",
+      "visual": {
+        "a": 989,
+        "b": 994,
+        "ref": 1000,
+        "diffA": -11,
+        "diffB": -6,
+        "crossResult": 983,
+        "subtotal": 983000,
+        "circleProduct": 66,
+        "finalAnswer": 983066,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Almost a million! Use Reference (1000) for 989 × 994.",
+        "Circles below: -11 and -6.",
+        "Combine crossways: 989 − 6 = 983.",
+        "Multiply by Reference Number (1000): 983 × 1000 = 983,000!",
+        "Circles: 11 × 6 = 66 → 983,066!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 989 × 994 with Reference (1000)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 989",
+            "expected": "-11",
+            "zoneHint": "989 - 1000"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 994",
+            "expected": "-6",
+            "zoneHint": "994 - 1000"
+          },
+          {
+            "id": "subtotal",
+            "label": "983 × 1000",
+            "expected": "983000",
+            "zoneHint": "983 with 000"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "66",
+            "zoneHint": "11 × 6"
+          }
+        ],
+        "tiles": [
+          "-11",
+          "-6",
+          "983000",
+          "66",
+          "984000",
+          "17"
+        ],
+        "celebration": "Unbelievable speed! 989 × 994 = 983,066!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "204 × 206",
+      "answer": "42024",
+      "hint": "Ref 200: +4, +6 → 210×200 = 42,000 + 24.",
+      "solutionSteps": [
+        "+4, +6.",
+        "210 × 200 = 42,000.",
+        "4 × 6 = 24.",
+        "42,024."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "42024"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "504 × 508",
+      "answer": "256032",
+      "hint": "Ref 500: +4, +8 → 512×500 = 256,000 + 32.",
+      "solutionSteps": [
+        "+4, +8.",
+        "512 ÷ 2 = 256 → 256,000.",
+        "4 × 8 = 32.",
+        "256,032."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "256032"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "996 × 995",
+      "answer": "991020",
+      "hint": "Ref 1000: -4, -5 → 991,000 + 20.",
+      "solutionSteps": [
+        "-4, -5.",
+        "995 - 4 = 991 → 991,000.",
+        "4 × 5 = 20.",
+        "991,020."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "991020"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "992 × 997",
+      "answer": "989024",
+      "hint": "Ref 1000: -8, -3 → 989,000 + 24.",
+      "solutionSteps": [
+        "-8, -3.",
+        "992 - 3 = 989 → 989,000.",
+        "8 × 3 = 24.",
+        "989,024."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "989024"
+      ]
+    }
+  ]
+}

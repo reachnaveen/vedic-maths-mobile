@@ -1,0 +1,308 @@
+{
+  "id": "ch12-m2",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "subtract",
+  "operationLabel": "Subtract",
+  "topic": "Bridge 10 & 100",
+  "methodName": "SUBTRACTING NUMBERS AROUND 100 (AND 10)",
+  "subtitle": "Cross the 100 bridge! Turn 123 - 75 into easy addition: 23 + 25 = 48!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🌉",
+    "name": "Bridge Builder"
+  },
+  "visualEngine": "round-adjust",
+  "jsonPath": "data/subtract/g1-2-numbers-around-100.json",
+  "kidIntro": "Want to turn subtraction into ADDITION? When one number is above 100 (like 123) and the other is below 100 (like 75), just add how far each is from 100!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Spot the Bridge (10 or 100)",
+      "description": "Find the neat 10 or 100 sitting between your two numbers.",
+      "tip": "100 sits right between 75 and 123!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Distance Below the Bridge",
+      "description": "How far is the smaller number below the bridge?",
+      "tip": "75 is 25 below 100."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Distance Above the Bridge",
+      "description": "How far is the bigger number above the bridge?",
+      "tip": "123 is 23 above 100."
+    },
+    {
+      "stepNumber": 4,
+      "title": "ADD the Two Distances!",
+      "description": "Add them together — subtraction just became super easy addition!",
+      "tip": "25 + 23 = 48!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "123 - 75",
+      "answer": "48",
+      "visual": {
+        "mode": "bridge-100",
+        "original": 123,
+        "subtrahend": 75,
+        "rounded": 100,
+        "adjust": 25,
+        "stepA": "75 → 100 is +25",
+        "stepB": "100 → 123 is +23",
+        "expression": "25 + 23 = 48",
+        "finalAnswer": 48
+      },
+      "walkthrough": [
+        "Use the 100-Bridge to solve 123 - 75!",
+        "From 75 up to 100 is 25.",
+        "From 100 up to 123 is 23.",
+        "Add both hops: 25 + 23 = 48!"
+      ],
+      "dragChallenge": {
+        "instruction": "Cross the 100-Bridge to solve 123 - 75!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Bridge number",
+            "expected": "100",
+            "zoneHint": "Sits between 75 and 123"
+          },
+          {
+            "id": "partA",
+            "label": "75 up to 100",
+            "expected": "25",
+            "zoneHint": "100 - 75"
+          },
+          {
+            "id": "partB",
+            "label": "100 up to 123",
+            "expected": "23",
+            "zoneHint": "123 - 100"
+          },
+          {
+            "id": "final",
+            "label": "25 + 23",
+            "expected": "48",
+            "zoneHint": "Total distance!"
+          }
+        ],
+        "tiles": [
+          "100",
+          "25",
+          "23",
+          "48",
+          "52",
+          "15"
+        ],
+        "celebration": "Bridge crossed! 123 - 75 = 48!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "13 - 6",
+      "answer": "7",
+      "visual": {
+        "mode": "bridge-100",
+        "original": 13,
+        "subtrahend": 6,
+        "rounded": 10,
+        "adjust": 4,
+        "stepA": "6 → 10 is +4",
+        "stepB": "10 → 13 is +3",
+        "expression": "4 + 3 = 7",
+        "finalAnswer": 7
+      },
+      "walkthrough": [
+        "The same bridge works around 10 for 13 - 6!",
+        "From 6 up to 10 is 4.",
+        "From 10 up to 13 is 3.",
+        "Add them: 4 + 3 = 7!"
+      ],
+      "dragChallenge": {
+        "instruction": "Cross the 10-Bridge to solve 13 - 6!",
+        "slots": [
+          {
+            "id": "rounded",
+            "label": "Bridge number",
+            "expected": "10",
+            "zoneHint": "Between 6 and 13"
+          },
+          {
+            "id": "partA",
+            "label": "6 up to 10",
+            "expected": "4",
+            "zoneHint": "10 - 6"
+          },
+          {
+            "id": "partB",
+            "label": "10 up to 13",
+            "expected": "3",
+            "zoneHint": "13 - 10"
+          },
+          {
+            "id": "final",
+            "label": "4 + 3",
+            "expected": "7",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "10",
+          "4",
+          "3",
+          "7",
+          "6",
+          "8"
+        ],
+        "celebration": "Fast as lightning! 4 + 3 = 7!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "13 - 8",
+      "answer": "5",
+      "hint": "Bridge 10: 2 + 3 = 5.",
+      "solutionSteps": [
+        "10 - 8 = 2; 13 - 10 = 3.",
+        "2 + 3 = 5."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "5"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "17 - 8",
+      "answer": "9",
+      "hint": "Bridge 10: 2 + 7 = 9.",
+      "solutionSteps": [
+        "10 - 8 = 2; 17 - 10 = 7.",
+        "2 + 7 = 9."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "9"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "12 - 9",
+      "answer": "3",
+      "hint": "Bridge 10: 1 + 2 = 3.",
+      "solutionSteps": [
+        "10 - 9 = 1; 12 - 10 = 2.",
+        "1 + 2 = 3."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "3"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "12 - 8",
+      "answer": "4",
+      "hint": "Bridge 10: 2 + 2 = 4.",
+      "solutionSteps": [
+        "10 - 8 = 2; 12 - 10 = 2.",
+        "2 + 2 = 4."
+      ],
+      "targetSeconds": 4,
+      "acceptedAnswers": [
+        "4"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "124 - 88",
+      "answer": "36",
+      "hint": "Bridge 100: 12 + 24 = 36.",
+      "solutionSteps": [
+        "100 - 88 = 12; 124 - 100 = 24.",
+        "12 + 24 = 36."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "36"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "161 - 75",
+      "answer": "86",
+      "hint": "Bridge 100: 25 + 61 = 86.",
+      "solutionSteps": [
+        "100 - 75 = 25; 161 - 100 = 61.",
+        "25 + 61 = 86."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "86"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "222 - 170",
+      "answer": "52",
+      "hint": "Bridge 200: 30 + 22 = 52.",
+      "solutionSteps": [
+        "200 - 170 = 30; 222 - 200 = 22.",
+        "30 + 22 = 52."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "52"
+      ]
+    },
+    {
+      "id": "ty-8",
+      "question": "111 - 80",
+      "answer": "31",
+      "hint": "Bridge 100: 20 + 11 = 31.",
+      "solutionSteps": [
+        "100 - 80 = 20; 111 - 100 = 11.",
+        "20 + 11 = 31."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "31"
+      ]
+    },
+    {
+      "id": "ty-9",
+      "question": "132 - 85",
+      "answer": "47",
+      "hint": "Bridge 100: 15 + 32 = 47.",
+      "solutionSteps": [
+        "100 - 85 = 15; 132 - 100 = 32.",
+        "15 + 32 = 47."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "47"
+      ]
+    },
+    {
+      "id": "ty-10",
+      "question": "145 - 58",
+      "answer": "87",
+      "hint": "Bridge 100: 42 + 45 = 87.",
+      "solutionSteps": [
+        "100 - 58 = 42; 145 - 100 = 45.",
+        "42 + 45 = 87."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "87"
+      ]
+    }
+  ]
+}

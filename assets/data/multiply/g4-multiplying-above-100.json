@@ -1,0 +1,252 @@
+{
+  "id": "ch03-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Above 100",
+  "methodName": "MULTIPLYING NUMBERS ABOVE 100",
+  "subtitle": "Multiply huge three-digit numbers like 113 × 102 in your head!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🚀",
+    "name": "Rocket Multiplier"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g4-multiplying-above-100.json",
+  "kidIntro": "113 × 102 looks scary, right? With Reference (100), it is just 115 hundred plus 26 — 11,526 in two seconds!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Use Reference (100)",
+      "description": "Write + circles ABOVE both numbers showing how much over 100 they are.",
+      "tip": "113 is +13; 102 is +2."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Add Crossways",
+      "description": "Add diagonally to get the hundreds.",
+      "tip": "113 + 2 = 115."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by 100",
+      "description": "Add two zeros: 115 becomes 11,500.",
+      "tip": "Say \"eleven thousand five hundred\" in your mind!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add Circle Product",
+      "description": "Multiply 13 × 2 = 26 and add it on!",
+      "tip": "11,500 + 26 = 11,526!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "113 × 102",
+      "answer": "11526",
+      "visual": {
+        "a": 113,
+        "b": 102,
+        "ref": 100,
+        "diffA": 13,
+        "diffB": 2,
+        "crossResult": 115,
+        "subtotal": 11500,
+        "circleProduct": 26,
+        "finalAnswer": 11526,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Set Reference (100) for 113 × 102.",
+        "Balloons above: +13 and +2.",
+        "Combine crossways: 113 + 2 = 115.",
+        "Multiply by Reference Number (100): 115 × 100 = 11,500!",
+        "Multiply circles: 13 × 2 = 26 → 11,500 + 26 = 11,526!"
+      ],
+      "dragChallenge": {
+        "instruction": "Launch 113 × 102 into orbit with Reference (100)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 113",
+            "expected": "+13",
+            "zoneHint": "113 - 100"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 102",
+            "expected": "+2",
+            "zoneHint": "102 - 100"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 100",
+            "expected": "11500",
+            "zoneHint": "(113 + 2) × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "26",
+            "zoneHint": "13 × 2"
+          }
+        ],
+        "tiles": [
+          "+13",
+          "+2",
+          "11500",
+          "26",
+          "11400",
+          "15"
+        ],
+        "celebration": "Blast off! 113 × 102 = 11,526!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "16 × 16",
+      "answer": "256",
+      "visual": {
+        "a": 16,
+        "b": 16,
+        "ref": 10,
+        "diffA": 6,
+        "diffB": 6,
+        "crossResult": 22,
+        "subtotal": 220,
+        "circleProduct": 36,
+        "finalAnswer": 256,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Solving 16 × 16 in your head with Ref (10)!",
+        "Balloons above: +6 and +6.",
+        "Combine crossways: 16 + 6 = 22.",
+        "Multiply by Reference Number (10): 22 × 10 = 220!",
+        "Multiply circles: 6 × 6 = 36 → 220 + 36 = 256!"
+      ],
+      "dragChallenge": {
+        "instruction": "Try this mental-math challenge: 16 × 16!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 16",
+            "expected": "+6",
+            "zoneHint": "16 - 10"
+          },
+          {
+            "id": "diffB",
+            "label": "Balloon above 16",
+            "expected": "+6",
+            "zoneHint": "16 - 10"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 10",
+            "expected": "220",
+            "zoneHint": "(16 + 6) × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "36",
+            "zoneHint": "6 × 6"
+          }
+        ],
+        "tiles": [
+          "+6",
+          "+6",
+          "220",
+          "36",
+          "210",
+          "12"
+        ],
+        "celebration": "Brain power! 16 × 16 = 256!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "104 × 106",
+      "answer": "11024",
+      "hint": "Ref 100: +4, +6 → 11,000 + 24.",
+      "solutionSteps": [
+        "+4 and +6.",
+        "104 + 6 = 110 → 11,000.",
+        "4 × 6 = 24.",
+        "Answer: 11,024."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "11024"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "107 × 103",
+      "answer": "11021",
+      "hint": "Ref 100: +7, +3 → 11,000 + 21.",
+      "solutionSteps": [
+        "+7 and +3.",
+        "107 + 3 = 110 → 11,000.",
+        "7 × 3 = 21.",
+        "Answer: 11,021."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "11021"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "112 × 104",
+      "answer": "11648",
+      "hint": "Ref 100: +12, +4 → 11,600 + 48.",
+      "solutionSteps": [
+        "+12 and +4.",
+        "112 + 4 = 116 → 11,600.",
+        "12 × 4 = 48.",
+        "Answer: 11,648."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "11648"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "108 × 108",
+      "answer": "11664",
+      "hint": "Ref 100: +8, +8 → 11,600 + 64.",
+      "solutionSteps": [
+        "+8 and +8.",
+        "108 + 8 = 116 → 11,600.",
+        "8 × 8 = 64.",
+        "Answer: 11,664."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "11664"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "109 × 105",
+      "answer": "11445",
+      "hint": "Ref 100: +9, +5 → 11,400 + 45.",
+      "solutionSteps": [
+        "+9 and +5.",
+        "109 + 5 = 114 → 11,400.",
+        "9 × 5 = 45.",
+        "Answer: 11,445."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "11445"
+      ]
+    }
+  ]
+}

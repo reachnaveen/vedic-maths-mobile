@@ -1,0 +1,234 @@
+{
+  "id": "ch10-m1",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Two References",
+  "methodName": "TWO REFERENCE NUMBERS (R × k)",
+  "subtitle": "Multiply numbers far apart like 8 × 37 or 96 × 289!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "🔗",
+    "name": "Twin-Ref Master"
+  },
+  "visualEngine": "two-references",
+  "jsonPath": "data/multiply/g5-two-references-whole-multiples.json",
+  "kidIntro": "What if one number is near 10 (like 8) and the other is near 40 (like 37)? Link them together as (10 × 4)!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Link Two References (R × k)",
+      "description": "Pick main reference R for the first number and a multiple (R × k) near the second number.",
+      "tip": "For 8 × 37, use (10 × 4) because 10 is near 8 and 40 is near 37!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Draw Circles for Each Number",
+      "description": "Compare 8 to 10 (-2) and compare 37 to 40 (-3).",
+      "tip": "Each number compares to ITS OWN reference!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply First Circle by k",
+      "description": "Multiply the first circle (-2) by the factor 4 to get a second circle (-8), then combine with 37!",
+      "tip": "-2 × 4 = -8, then 37 - 8 = 29 → ×10 = 290!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add Original Circles’ Product",
+      "description": "Multiply the ORIGINAL two circles (-2 × -3 = +6) and add to 290!",
+      "tip": "290 + 6 = 296!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "8 × 37",
+      "answer": "296",
+      "visual": {
+        "a": 8,
+        "b": 37,
+        "baseRef": 10,
+        "factorLabel": "× 4",
+        "secondRef": 40,
+        "diffA": -2,
+        "diffB": -3,
+        "scaledDiffA": -8,
+        "crossResult": 29,
+        "subtotal": 290,
+        "circleProduct": 6,
+        "finalAnswer": 296
+      },
+      "walkthrough": [
+        "Use linked references (10 × 4) for 8 × 37 (refs 10 and 40).",
+        "8 is -2 from 10; 37 is -3 from 40.",
+        "Multiply first circle by 4: -2 × 4 = -8. Now 37 - 8 = 29 → ×10 = 290!",
+        "Multiply ORIGINAL circles: 2 × 3 = 6 → 290 + 6 = 296!"
+      ],
+      "dragChallenge": {
+        "instruction": "Connect (10 × 4) to solve 8 × 37!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle for 8 (ref 10)",
+            "expected": "-2",
+            "zoneHint": "8 - 10"
+          },
+          {
+            "id": "scaledDiffA",
+            "label": "Scaled (-2 × 4)",
+            "expected": "-8",
+            "zoneHint": "-2 × 4"
+          },
+          {
+            "id": "subtotal",
+            "label": "(37 - 8) × 10",
+            "expected": "290",
+            "zoneHint": "29 × 10"
+          },
+          {
+            "id": "prod",
+            "label": "Original circles (-2×-3)",
+            "expected": "6",
+            "zoneHint": "2 × 3"
+          }
+        ],
+        "tiles": [
+          "-2",
+          "-8",
+          "290",
+          "6",
+          "300",
+          "24"
+        ],
+        "celebration": "Twin-reference triumph! 8 × 37 = 296!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "96 × 289",
+      "answer": "27744",
+      "visual": {
+        "a": 96,
+        "b": 289,
+        "baseRef": 100,
+        "factorLabel": "× 3",
+        "secondRef": 300,
+        "diffA": -4,
+        "diffB": -11,
+        "scaledDiffA": -12,
+        "crossResult": 277,
+        "subtotal": 27700,
+        "circleProduct": 44,
+        "finalAnswer": 27744
+      },
+      "walkthrough": [
+        "Use (100 × 3) for 96 × 289 (refs 100 and 300).",
+        "96 is -4 below 100; 289 is -11 below 300.",
+        "Scale first circle: -4 × 3 = -12. Crossways: 289 - 12 = 277 → ×100 = 27,700!",
+        "Original circles: 4 × 11 = 44 → 27,700 + 44 = 27,744!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve giant 96 × 289 with (100 × 3)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle for 96 (ref 100)",
+            "expected": "-4",
+            "zoneHint": "96 - 100"
+          },
+          {
+            "id": "scaledDiffA",
+            "label": "Scaled (-4 × 3)",
+            "expected": "-12",
+            "zoneHint": "-4 × 3"
+          },
+          {
+            "id": "subtotal",
+            "label": "(289 - 12) × 100",
+            "expected": "27700",
+            "zoneHint": "277 × 100"
+          },
+          {
+            "id": "prod",
+            "label": "Original circles (-4×-11)",
+            "expected": "44",
+            "zoneHint": "4 × 11"
+          }
+        ],
+        "tiles": [
+          "-4",
+          "-12",
+          "27700",
+          "44",
+          "28500",
+          "33"
+        ],
+        "celebration": "Mind-blowing! 96 × 289 = 27,744!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "9 × 68",
+      "answer": "612",
+      "hint": "(10 × 7): 9(-1), 68(-2). Scale -1×7=-7 → (68-7)×10 = 610 + 2.",
+      "solutionSteps": [
+        "Ref (10 × 7): 9(-1), 68(-2).",
+        "-1 × 7 = -7; 68 - 7 = 61 → 610.",
+        "1 × 2 = 2 → 612."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "612"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "8 × 79",
+      "answer": "632",
+      "hint": "(10 × 8): 8(-2), 79(-1). Scale -2×8=-16 → (79-16)×10 = 630 + 2.",
+      "solutionSteps": [
+        "Ref (10 × 8): 8(-2), 79(-1).",
+        "-2 × 8 = -16; 79 - 16 = 63 → 630.",
+        "2 × 1 = 2 → 632."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "632"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "94 × 192",
+      "answer": "18048",
+      "hint": "(100 × 2): 94(-6), 192(-8). Scale -6×2=-12 → (192-12)×100 = 18,000 + 48.",
+      "solutionSteps": [
+        "Ref (100 × 2): 94(-6), 192(-8).",
+        "-6 × 2 = -12; 192 - 12 = 180 → 18,000.",
+        "6 × 8 = 48 → 18,048."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "18048"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "98 × 168",
+      "answer": "16464",
+      "hint": "(100 × 2): 98(-2), 168(-32). Scale -2×2=-4 → (168-4)×100 = 16,400 + 64.",
+      "solutionSteps": [
+        "Ref (100 × 2): 98(-2), 168(-32).",
+        "-2 × 2 = -4; 168 - 4 = 164 → 16,400.",
+        "2 × 32 = 64 → 16,464."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "16464"
+      ]
+    }
+  ]
+}

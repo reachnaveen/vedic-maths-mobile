@@ -1,0 +1,179 @@
+{
+  "id": "ch13-m1",
+  "gradeId": "g3",
+  "gradeLabel": "Grade 3",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "One-Line Division",
+  "methodName": "ONE-LINE SHORT DIVISION",
+  "subtitle": "Divide huge numbers on ONE tidy line by carrying tiny remainders forward!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🍕",
+    "name": "Pizza Slicer"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g3-one-line-short-division.json",
+  "kidIntro": "No messy tall towers needed! Divide one digit at a time from left to right and tuck any tiny remainder right in front of the next digit!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Divide Digit by Digit (Left to Right)",
+      "description": "See how many times the divisor fits into the first digit (or first two digits).",
+      "tip": "In 3,721 ÷ 4: 4 fits into 37 nine times (36) with remainder 1!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Carry the Remainder Forward",
+      "description": "Tuck that remainder 1 in front of the next digit (2) so it becomes 12!",
+      "tip": "4 goes into 12 exactly 3 times (remainder 0)!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Don’t Forget Zeroes & Remainders!",
+      "description": "4 goes into 1 zero times with remainder 1 → 930 r1 (or add .00 for 930.25)!",
+      "tip": "Always write a 0 when the divisor doesn’t fit!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "3,721 ÷ 4",
+      "answer": "930 r1",
+      "visual": {
+        "mode": "short-div",
+        "dividend": "3721",
+        "divisor": 4,
+        "steps": [
+          {
+            "chunk": "37",
+            "q": "9",
+            "r": "1",
+            "note": "4 × 9 = 36, carry 1"
+          },
+          {
+            "chunk": "12",
+            "q": "3",
+            "r": "0",
+            "note": "4 × 3 = 12, carry 0"
+          },
+          {
+            "chunk": "1",
+            "q": "0",
+            "r": "1",
+            "note": "4 × 0 = 0, remainder 1"
+          }
+        ],
+        "quotient": "930",
+        "remainder": "1",
+        "decimalAnswer": "930.25"
+      },
+      "walkthrough": [
+        "Divide 3,721 by 4 on ONE line!",
+        "4 into 37 = 9 times (36), carry 1 to the 2 → makes 12.",
+        "4 into 12 = 3 times exactly, carry 0 to the 1.",
+        "4 into 1 = 0 times with remainder 1 → 930 r1 (or 930.25)!"
+      ],
+      "dragChallenge": {
+        "instruction": "Slide the quotient digits and remainder into place for 3,721 ÷ 4!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "37 ÷ 4",
+            "expected": "9",
+            "zoneHint": "4 × 9 = 36 (r1)"
+          },
+          {
+            "id": "s1",
+            "label": "12 ÷ 4",
+            "expected": "3",
+            "zoneHint": "4 × 3 = 12"
+          },
+          {
+            "id": "s2",
+            "label": "1 ÷ 4",
+            "expected": "0",
+            "zoneHint": "Doesn’t fit!"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "1",
+            "zoneHint": "Left over"
+          }
+        ],
+        "tiles": [
+          "9",
+          "3",
+          "0",
+          "1",
+          "2",
+          "4"
+        ],
+        "celebration": "One-line champion! 3,721 ÷ 4 = 930 r1!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "33 ÷ 4 (give quotient and remainder like \"8 r1\")",
+      "answer": "8 r1",
+      "acceptedAnswers": [
+        "8 r1",
+        "8r1",
+        "8.25"
+      ],
+      "hint": "4 × 8 = 32, 1 left over → 8 r1.",
+      "solutionSteps": [
+        "4 × 8 = 32.",
+        "33 - 32 = 1 → 8 r1."
+      ],
+      "targetSeconds": 6
+    },
+    {
+      "id": "ty-2",
+      "question": "3,721 ÷ 4 (as a decimal)",
+      "answer": "930.25",
+      "acceptedAnswers": [
+        "930.25",
+        "930 r1"
+      ],
+      "hint": "930 r1 → 1/4 = .25 → 930.25.",
+      "solutionSteps": [
+        "37÷4=9 r1; 12÷4=3; 1÷4=0 r1.",
+        "1/4 = 0.25 → 930.25."
+      ],
+      "targetSeconds": 12
+    },
+    {
+      "id": "ty-3",
+      "question": "567.8 ÷ 3 (round to 2 decimal places)",
+      "answer": "189.27",
+      "hint": "5÷3=1 r2; 26÷3=8 r2; 27÷3=9; .8÷3=.266... → 189.27.",
+      "solutionSteps": [
+        "5÷3 = 1 r2; 26÷3 = 8 r2; 27÷3 = 9.",
+        "0.8 ÷ 3 = 0.2666... → rounds to 189.27."
+      ],
+      "targetSeconds": 15,
+      "acceptedAnswers": [
+        "189.27"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "456 ÷ 3",
+      "answer": "152",
+      "hint": "4÷3=1 r1; 15÷3=5; 6÷3=2.",
+      "solutionSteps": [
+        "4÷3 = 1 r1.",
+        "15÷3 = 5.",
+        "6÷3 = 2 → 152."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "152"
+      ]
+    }
+  ]
+}

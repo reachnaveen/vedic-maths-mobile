@@ -1,0 +1,157 @@
+{
+  "id": "ch16-m2",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Direct Division (Up)",
+  "methodName": "REVERSE DIRECT DIVISION (ROUNDING UPWARD)",
+  "subtitle": "For 39 or 29, round UP to 40 or 30 and ADD (+1 × quotient) at each step!",
+  "difficulty": 3,
+  "badge": {
+    "icon": "⬆️",
+    "name": "Reverse Division Ace"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g6-direct-long-division-round-up.json",
+  "kidIntro": "For divisors ending in 8 or 9 (like 29 or 39), round UP to 30 or 40 — and instead of subtracting, you ADD the tiny adjustment!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Round UP (39 → 40 - 1)",
+      "description": "Think of 39 as 40 with a \"+1\" bonus pocket!",
+      "tip": "Because 40 is 1 too big, you ADD back (1 × quotient)!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Divide by 4 (Tens Digit of 40)",
+      "description": "For 319 ÷ 39: 31 ÷ 4 = 7 r3? Wait — try 8? Let’s check 7: 31 - 28 = 3 → 39 + 7 = 46 (has another 39!) → 8 r7!",
+      "tip": "Adding is WAY easier than subtracting!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Check Remainder < Divisor",
+      "description": "If your remainder is ≥ 39, bump the quotient up by 1 and subtract 39!",
+      "tip": "319 ÷ 39 = 8 r7!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "231 ÷ 39",
+      "answer": "5 r36",
+      "visual": {
+        "mode": "direct-div",
+        "dividend": "231",
+        "divisor": 39,
+        "helper": "40 (+1 add-back)",
+        "quotient": "5",
+        "remainder": "36",
+        "steps": [
+          {
+            "chunk": "23 ÷ 4",
+            "q": "5",
+            "r": "3",
+            "note": "4×5=20, carry 3 before 1 → 31"
+          },
+          {
+            "chunk": "Add +1×5",
+            "q": "5",
+            "r": "36",
+            "note": "31 + (1 × 5) = 36 (< 39)! Done: 5 r36!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divide 231 ÷ 39 by rounding 39 UP to 40 (+1 add-back)!",
+        "Divide 23 by 4 = 5, remainder 3! Tuck 3 before 1 → 31.",
+        "ADD back (1 × 5 = 5): 31 + 5 = 36!",
+        "Since 36 < 39, we are done: 5 r36!"
+      ],
+      "dragChallenge": {
+        "instruction": "Round 39 up to 40 and ADD back to solve 231 ÷ 39!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "23 ÷ 4 (Quotient)",
+            "expected": "5",
+            "zoneHint": "4 × 5 = 20"
+          },
+          {
+            "id": "s1",
+            "label": "Carried chunk",
+            "expected": "31",
+            "zoneHint": "Remainder 3 + 1"
+          },
+          {
+            "id": "s2",
+            "label": "Add back (1 × 5)",
+            "expected": "5",
+            "zoneHint": "Bonus add!"
+          },
+          {
+            "id": "rem",
+            "label": "Final Remainder",
+            "expected": "36",
+            "zoneHint": "31 + 5"
+          }
+        ],
+        "tiles": [
+          "5",
+          "31",
+          "5",
+          "36",
+          "26",
+          "6"
+        ],
+        "celebration": "Reverse division nailed! 231 ÷ 39 = 5 r36!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "224 ÷ 29 (round to 1 d.p.)",
+      "answer": "7.7",
+      "hint": "Round 29 → 30 (+1): 22÷3=7 r1 → 14+7=21 → 7 r21. 210÷29 ≈ 7.2 → 7.7!",
+      "solutionSteps": [
+        "Round 29 up to 30 (+1).",
+        "22 ÷ 3 = 7 r1 → 14 + 7 = 21 → 7 r21.",
+        "210 ÷ 29 ≈ 7.2 → 7.7."
+      ],
+      "targetSeconds": 16,
+      "acceptedAnswers": [
+        "7.7"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "319 ÷ 39 (with remainder)",
+      "answer": "8 r7",
+      "acceptedAnswers": [
+        "8 r7",
+        "8r7"
+      ],
+      "hint": "Round 39 → 40 (+1): 31÷4=7 r3 → 39+7=46 (one more 39!) → 8 r7.",
+      "solutionSteps": [
+        "31 ÷ 4 = 7 r3 → 39 + 7 = 46.",
+        "46 = 39 + 7 → bump 7 to 8 → 8 r7."
+      ],
+      "targetSeconds": 14
+    },
+    {
+      "id": "ty-3",
+      "question": "224 ÷ 41 (round to 1 d.p.)",
+      "answer": "5.5",
+      "hint": "Round 41 down to 40 (-1): 22÷4=5 r2 → 24-5=19 → 5 r19 → 5.5.",
+      "solutionSteps": [
+        "22 ÷ 4 = 5 r2 → 24 - 5 = 19.",
+        "190 ÷ 41 ≈ 4.6 → 5.5."
+      ],
+      "targetSeconds": 16,
+      "acceptedAnswers": [
+        "5.5"
+      ]
+    }
+  ]
+}

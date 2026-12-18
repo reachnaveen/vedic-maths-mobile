@@ -1,0 +1,182 @@
+{
+  "id": "ch20-m1",
+  "gradeId": "g6",
+  "gradeLabel": "Grade 6+",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Strategy Arena",
+  "methodName": "STRATEGY PICKER & MATH GENIUS CHALLENGE",
+  "subtitle": "Pause for 1 second, pick the fastest trick in your toolbox, and dazzle everyone!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🏆",
+    "name": "Speed Math Genius"
+  },
+  "visualEngine": "bonus-trick",
+  "jsonPath": "data/multiply/g6-math-genius-mixed-practice.json",
+  "kidIntro": "The real secret of a Speed Math Champion is looking at a problem for 1 second and picking the EASIEST shortcut from your toolbox!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Spot Special Numbers First",
+      "description": "See ×11? Split & Add! See ×5? ×10 ÷ 2! Ending in 5 squared? n×(n+1) then 25!",
+      "tip": "Special tricks take less than 2 seconds!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Check for a Shared Reference",
+      "description": "Both near 10, 20, 50, 100, or 1,000? Use magic circles!",
+      "tip": "One near 10 and one near 80? Use Two References or the .0 trick!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Always Double-Check with 9s!",
+      "description": "Take 2 seconds to Cast Out Nines on any big test calculation!",
+      "tip": "Practice a few problems every day while shopping or riding in the car!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "Choose Best Trick: 98 × 97",
+      "answer": "9506 (Ref 100 Circles)",
+      "visual": {
+        "mode": "strategy",
+        "problem": "98 × 97",
+        "chosenTrick": "Reference (100) Circles",
+        "steps": [
+          "Circles: -2 and -3",
+          "Crossways: 97 - 2 = 95 → 9,500",
+          "Circles: 2 × 3 = 6 → 9,506!"
+        ],
+        "finalAnswer": "9,506"
+      },
+      "walkthrough": [
+        "Look at 98 × 97: both numbers are super close to 100!",
+        "Best trick: Reference (100) circles (-2 and -3).",
+        "97 - 2 = 95 → 9,500; 2 × 3 = 6.",
+        "Answer: 9,506 — faster than pulling out a phone!"
+      ],
+      "dragChallenge": {
+        "instruction": "Match each problem to its FASTEST Speed Math trick!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Best for 45 × 11",
+            "expected": "Split & Add",
+            "zoneHint": "×11 shortcut"
+          },
+          {
+            "id": "s1",
+            "label": "Best for 97 × 96",
+            "expected": "Ref 100 Circles",
+            "zoneHint": "Near 100"
+          },
+          {
+            "id": "s2",
+            "label": "Best for 1,000 - 368",
+            "expected": "All from 9, Last 10",
+            "zoneHint": "Power of 10"
+          },
+          {
+            "id": "s3",
+            "label": "Best for 1/4 + 1/5",
+            "expected": "Unit Fraction Trick",
+            "zoneHint": "Tops are 1"
+          }
+        ],
+        "tiles": [
+          "Split & Add",
+          "Ref 100 Circles",
+          "All from 9, Last 10",
+          "Unit Fraction Trick",
+          "Long Division"
+        ],
+        "celebration": "Toolbox mastered! You think like a Speed Math Genius!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "98 × 96",
+      "answer": "9408",
+      "hint": "Ref 100: -2, -4 → 9,400 + 8.",
+      "solutionSteps": [
+        "Ref 100 circles: -2, -4.",
+        "96 - 2 = 94 → 9,400 + 8 = 9,408."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "9408"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "63 × 11",
+      "answer": "693",
+      "hint": "Split & Add: 6 (6+3) 3 = 693.",
+      "solutionSteps": [
+        "6 + 3 = 9 → 693."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "693"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "10,000 - 4,627",
+      "answer": "5373",
+      "hint": "All from 9, Last from 10: 9-4=5, 9-6=3, 9-2=7, 10-7=3.",
+      "solutionSteps": [
+        "9-4=5, 9-6=3, 9-2=7, 10-7=3 → 5,373."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "5373"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "1/3 + 1/8",
+      "answer": "11/24",
+      "hint": "Unit fraction: (3+8)/(3×8) = 11/24.",
+      "solutionSteps": [
+        "3 + 8 = 11; 3 × 8 = 24 → 11/24."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "11/24"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "52 × 54",
+      "answer": "2808",
+      "hint": "Ref 50: +2, +4 → 56×50 = 2,800 + 8 = 2,808.",
+      "solutionSteps": [
+        "Ref 50: +2, +4.",
+        "56 ÷ 2 = 28 → 2,800 + 8 = 2,808."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "2808"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "53 ÷ 9 (with remainder)",
+      "answer": "5 r8",
+      "acceptedAnswers": [
+        "5 r8",
+        "5r8"
+      ],
+      "hint": "÷9 shortcut: first digit 5, sum 5+3=8 → 5 r8.",
+      "solutionSteps": [
+        "Quotient = 5, Remainder = 5 + 3 = 8 → 5 r8."
+      ],
+      "targetSeconds": 5
+    }
+  ]
+}

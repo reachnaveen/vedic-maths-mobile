@@ -1,0 +1,245 @@
+{
+  "id": "ch14-m1",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "divide",
+  "operationLabel": "Divide",
+  "topic": "Factor Ladders",
+  "methodName": "DIVIDING BY FACTORS (& NUMBERS ENDING IN 5)",
+  "subtitle": "Instead of ÷36, just do ÷6 and then ÷6 again! And double both for ÷35!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🪜",
+    "name": "Factor Climber"
+  },
+  "visualEngine": "division-stage",
+  "jsonPath": "data/divide/g4-dividing-by-factors.json",
+  "kidIntro": "Who wants to divide by 36 all at once?! Split 36 into 6 × 6, and do two super-easy short divisions instead!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Split the Divisor into Easy Factors",
+      "description": "Break big divisors into single-digit factors: 36 = 6×6, 16 = 2×8, 21 = 3×7.",
+      "tip": "Ending in 5 (like ÷35)? Double BOTH numbers! 1,120 ÷ 35 becomes 2,240 ÷ 70!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Divide by the First Factor",
+      "description": "Do quick one-line short division by the first factor.",
+      "tip": "2,340 ÷ 6 = 390!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Divide Again by the Second Factor",
+      "description": "Now divide that answer by the second factor!",
+      "tip": "390 ÷ 6 = 65! Done!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "2,340 ÷ 36",
+      "answer": "65",
+      "visual": {
+        "mode": "factor-div",
+        "dividend": "2340",
+        "divisor": 36,
+        "factor1": 6,
+        "factor2": 6,
+        "midQuotient": "390",
+        "r1": 0,
+        "quotient": "65",
+        "remainder": "0",
+        "steps": [
+          {
+            "chunk": "Split 36",
+            "q": "6 × 6",
+            "r": "",
+            "note": "36 = 6 × 6"
+          },
+          {
+            "chunk": "÷ 6",
+            "q": "390",
+            "r": "0",
+            "note": "2,340 ÷ 6 = 390"
+          },
+          {
+            "chunk": "÷ 6",
+            "q": "65",
+            "r": "0",
+            "note": "390 ÷ 6 = 65!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Split 36 into easy factors: 6 × 6!",
+        "Step 1: 2,340 ÷ 6 = 390.",
+        "Step 2: 390 ÷ 6 = 65.",
+        "Long division done without a single sweat: 65!"
+      ],
+      "dragChallenge": {
+        "instruction": "Climb the factor ladder for 2,340 ÷ 36 (36 = 6 × 6)!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Factor 1",
+            "expected": "6",
+            "zoneHint": "36 = 6 × ?"
+          },
+          {
+            "id": "s1",
+            "label": "2,340 ÷ 6",
+            "expected": "390",
+            "zoneHint": "First step answer"
+          },
+          {
+            "id": "s2",
+            "label": "390 ÷ 6 (Final)",
+            "expected": "65",
+            "zoneHint": "Final quotient"
+          }
+        ],
+        "tiles": [
+          "6",
+          "390",
+          "65",
+          "380",
+          "75"
+        ],
+        "celebration": "Factor ladder conquered! 2,340 ÷ 36 = 65!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "1,120 ÷ 35",
+      "answer": "32",
+      "visual": {
+        "mode": "factor-div",
+        "dividend": "1120",
+        "divisor": 35,
+        "factor1": 10,
+        "factor2": 7,
+        "midQuotient": "224",
+        "r1": 0,
+        "quotient": "32",
+        "remainder": "0",
+        "steps": [
+          {
+            "chunk": "Double both",
+            "q": "2240 ÷ 70",
+            "r": "",
+            "note": "35 × 2 = 70!"
+          },
+          {
+            "chunk": "÷ 10",
+            "q": "224",
+            "r": "0",
+            "note": "Cancel zeros!"
+          },
+          {
+            "chunk": "÷ 7",
+            "q": "32",
+            "r": "0",
+            "note": "224 ÷ 7 = 32!"
+          }
+        ]
+      },
+      "walkthrough": [
+        "Divisor ends in 5 (35)? Double BOTH numbers!",
+        "1,120 × 2 = 2,240 and 35 × 2 = 70.",
+        "Drop the trailing zeros (÷10): 224 ÷ 7.",
+        "224 ÷ 7 = 32!"
+      ],
+      "dragChallenge": {
+        "instruction": "Double both numbers to turn 1,120 ÷ 35 into an easy ÷7!",
+        "slots": [
+          {
+            "id": "s0",
+            "label": "Double 35",
+            "expected": "70",
+            "zoneHint": "35 × 2"
+          },
+          {
+            "id": "s1",
+            "label": "2,240 ÷ 10",
+            "expected": "224",
+            "zoneHint": "Drop zeros"
+          },
+          {
+            "id": "s2",
+            "label": "224 ÷ 7",
+            "expected": "32",
+            "zoneHint": "Final answer"
+          }
+        ],
+        "tiles": [
+          "70",
+          "224",
+          "32",
+          "35",
+          "28"
+        ],
+        "celebration": "Double-and-crush! 1,120 ÷ 35 = 32!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "368 ÷ 16",
+      "answer": "23",
+      "hint": "16 = 2 × 8: 368÷2 = 184; 184÷8 = 23.",
+      "solutionSteps": [
+        "368 ÷ 2 = 184.",
+        "184 ÷ 8 = 23."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "23"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "2,247 ÷ 21",
+      "answer": "107",
+      "hint": "21 = 3 × 7: 2,247÷3 = 749; 749÷7 = 107.",
+      "solutionSteps": [
+        "2,247 ÷ 3 = 749.",
+        "749 ÷ 7 = 107."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "107"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "1,120 ÷ 35",
+      "answer": "32",
+      "hint": "Double both: 2,240 ÷ 70 = 224 ÷ 7 = 32.",
+      "solutionSteps": [
+        "Double both → 2,240 ÷ 70.",
+        "224 ÷ 7 = 32."
+      ],
+      "targetSeconds": 9,
+      "acceptedAnswers": [
+        "32"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "512 ÷ 35 (as a mixed number or decimal to 2 d.p.)",
+      "answer": "14.63",
+      "acceptedAnswers": [
+        "14.63",
+        "14 22/35"
+      ],
+      "hint": "Double both: 1,024 ÷ 70 = 102.4 ÷ 7 = 14.628... → 14.63.",
+      "solutionSteps": [
+        "Double both → 1,024 ÷ 70.",
+        "102.4 ÷ 7 = 14.628... → 14.63."
+      ],
+      "targetSeconds": 15
+    }
+  ]
+}

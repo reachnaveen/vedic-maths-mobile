@@ -1,0 +1,353 @@
+{
+  "id": "ch18-m5",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "add",
+  "operationLabel": "Add",
+  "topic": "Uneven Fractions",
+  "methodName": "ADDING UNEVEN FRACTIONS (DIFFERENT TOPS)",
+  "subtitle": "Add fractions with any different top numbers like 2/5 + 3/7 and 3/4 + 5/6!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🦋",
+    "name": "Uneven Adder"
+  },
+  "visualEngine": "fraction-butterfly",
+  "jsonPath": "data/add/g4-adding-uneven-top-fractions.json",
+  "kidIntro": "When BOTH top numbers are bigger than 1 and different (like 2/5 + 3/7 or 3/4 + 5/6), cross-multiply the two butterfly wings, add them for the top, multiply the bottoms, and simplify!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Left Wing (Top-Left × Bottom-Right)",
+      "description": "Multiply the first top number by the second bottom number!",
+      "tip": "In 2/5 + 3/7: 2 × 7 = 14!"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Right Wing (Top-Right × Bottom-Left)",
+      "description": "Multiply the second top number by the first bottom number!",
+      "tip": "3 × 5 = 15!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Add Both Wings for the New Top",
+      "description": "Add the left wing + right wing together!",
+      "tip": "14 + 15 = 29!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Multiply Bottoms & Simplify",
+      "description": "Multiply the two bottom numbers (5 × 7 = 35 → 29/35). If top & bottom share a factor, divide both to simplify!",
+      "tip": "For 38/24, divide top & bottom by 2 → 19/12 (or 1 7/12)!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "2/5 + 3/7",
+      "answer": "29/35",
+      "visual": {
+        "op": "+",
+        "n1": 2,
+        "d1": 5,
+        "n2": 3,
+        "d2": 7,
+        "wingLeft": 14,
+        "wingRight": 15,
+        "newNum": 29,
+        "newDen": 35,
+        "finalAnswer": "29/35"
+      },
+      "walkthrough": [
+        "Uneven tops! Let’s add 2/5 + 3/7 with the Butterfly Method.",
+        "Left wing: 2 × 7 = 14. Right wing: 3 × 5 = 15.",
+        "Add the wings for the top: 14 + 15 = 29. Multiply bottoms: 5 × 7 = 35.",
+        "Put top over bottom — answer: 29/35!"
+      ],
+      "dragChallenge": {
+        "instruction": "Build the butterfly for uneven-top addition: 2/5 + 3/7!",
+        "slots": [
+          {
+            "id": "wingLeft",
+            "label": "Left Wing (2 × 7)",
+            "expected": "14",
+            "zoneHint": "2 × 7"
+          },
+          {
+            "id": "wingRight",
+            "label": "Right Wing (3 × 5)",
+            "expected": "15",
+            "zoneHint": "3 × 5"
+          },
+          {
+            "id": "newNum",
+            "label": "New Top (14 + 15)",
+            "expected": "29",
+            "zoneHint": "Add both wings"
+          },
+          {
+            "id": "newDen",
+            "label": "New Bottom (5 × 7)",
+            "expected": "35",
+            "zoneHint": "Multiply bottoms"
+          }
+        ],
+        "tiles": [
+          "14",
+          "15",
+          "29",
+          "35",
+          "21",
+          "10"
+        ],
+        "celebration": "Uneven tops mastered! 2/5 + 3/7 = 29/35!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "2/3 + 3/4",
+      "answer": "17/12",
+      "visual": {
+        "op": "+",
+        "n1": 2,
+        "d1": 3,
+        "n2": 3,
+        "d2": 4,
+        "wingLeft": 8,
+        "wingRight": 9,
+        "newNum": 17,
+        "newDen": 12,
+        "finalAnswer": "17/12",
+        "mixedNote": "1 5/12"
+      },
+      "walkthrough": [
+        "Add 2/3 + 3/4 — notice the answer will be bigger than 1!",
+        "Left wing: 2 × 4 = 8. Right wing: 3 × 3 = 9.",
+        "Add wings: 8 + 9 = 17. Multiply bottoms: 3 × 4 = 12.",
+        "Answer: 17/12 (which is also 1 and 5/12)!"
+      ],
+      "dragChallenge": {
+        "instruction": "Cross-multiply uneven tops for 2/3 + 3/4!",
+        "slots": [
+          {
+            "id": "wingLeft",
+            "label": "Left Wing (2 × 4)",
+            "expected": "8",
+            "zoneHint": "2 × 4"
+          },
+          {
+            "id": "wingRight",
+            "label": "Right Wing (3 × 3)",
+            "expected": "9",
+            "zoneHint": "3 × 3"
+          },
+          {
+            "id": "newNum",
+            "label": "New Top (8 + 9)",
+            "expected": "17",
+            "zoneHint": "Add wings"
+          },
+          {
+            "id": "newDen",
+            "label": "New Bottom (3 × 4)",
+            "expected": "12",
+            "zoneHint": "Multiply bottoms"
+          }
+        ],
+        "tiles": [
+          "8",
+          "9",
+          "17",
+          "12",
+          "7",
+          "15"
+        ],
+        "celebration": "Over 1 whole! 2/3 + 3/4 = 17/12 (1 5/12)!"
+      }
+    },
+    {
+      "id": "ex-3",
+      "problem": "3/4 + 5/6",
+      "answer": "19/12",
+      "visual": {
+        "op": "+",
+        "n1": 3,
+        "d1": 4,
+        "n2": 5,
+        "d2": 6,
+        "wingLeft": 18,
+        "wingRight": 20,
+        "newNum": 38,
+        "newDen": 24,
+        "finalAnswer": "19/12",
+        "simplifiedAnswer": "19/12",
+        "mixedNote": "1 7/12"
+      },
+      "walkthrough": [
+        "Add 3/4 + 5/6 and watch the simplify step at the end!",
+        "Left wing: 3 × 6 = 18. Right wing: 5 × 4 = 20.",
+        "Add wings: 18 + 20 = 38. Multiply bottoms: 4 × 6 = 24 → 38/24.",
+        "Both 38 and 24 are even — divide both by 2 → 19/12 (or 1 7/12)!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 3/4 + 5/6 with the Butterfly Method!",
+        "slots": [
+          {
+            "id": "wingLeft",
+            "label": "Left Wing (3 × 6)",
+            "expected": "18",
+            "zoneHint": "3 × 6"
+          },
+          {
+            "id": "wingRight",
+            "label": "Right Wing (5 × 4)",
+            "expected": "20",
+            "zoneHint": "5 × 4"
+          },
+          {
+            "id": "newNum",
+            "label": "Top (18 + 20)",
+            "expected": "38",
+            "zoneHint": "Add wings"
+          },
+          {
+            "id": "newDen",
+            "label": "Bottom (4 × 6)",
+            "expected": "24",
+            "zoneHint": "38/24 simplifies to 19/12!"
+          }
+        ],
+        "tiles": [
+          "18",
+          "20",
+          "38",
+          "24",
+          "15",
+          "30"
+        ],
+        "celebration": "Awesome! 38/24 simplifies to 19/12 (1 7/12)!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "2/3 + 3/5",
+      "answer": "19/15",
+      "acceptedAnswers": [
+        "19/15",
+        "1 4/15"
+      ],
+      "hint": "Wings: 2×5=10 and 3×3=9 → 10+9=19; bottom: 3×5=15.",
+      "solutionSteps": [
+        "Left wing: 2 × 5 = 10; Right wing: 3 × 3 = 9.",
+        "Top: 10 + 9 = 19; Bottom: 3 × 5 = 15 → 19/15 (1 4/15)."
+      ],
+      "targetSeconds": 9
+    },
+    {
+      "id": "ty-2",
+      "question": "3/4 + 2/5",
+      "answer": "23/20",
+      "acceptedAnswers": [
+        "23/20",
+        "1 3/20"
+      ],
+      "hint": "Wings: 3×5=15 and 2×4=8 → 15+8=23; bottom: 4×5=20.",
+      "solutionSteps": [
+        "Left: 15; Right: 8 → Top = 23.",
+        "Bottom: 4 × 5 = 20 → 23/20 (1 3/20)."
+      ],
+      "targetSeconds": 9
+    },
+    {
+      "id": "ty-3",
+      "question": "2/5 + 3/7",
+      "answer": "29/35",
+      "hint": "Wings: 14 + 15 = 29; bottom: 5 × 7 = 35.",
+      "solutionSteps": [
+        "2×7 = 14; 3×5 = 15 → 14+15 = 29.",
+        "5 × 7 = 35 → 29/35."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "29/35"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "3/7 + 2/3",
+      "answer": "23/21",
+      "acceptedAnswers": [
+        "23/21",
+        "1 2/21"
+      ],
+      "hint": "Wings: 9 + 14 = 23; bottom: 7 × 3 = 21.",
+      "solutionSteps": [
+        "3×3 = 9; 2×7 = 14 → 9+14 = 23.",
+        "7 × 3 = 21 → 23/21 (1 2/21)."
+      ],
+      "targetSeconds": 10
+    },
+    {
+      "id": "ty-5",
+      "question": "4/5 + 2/3",
+      "answer": "22/15",
+      "acceptedAnswers": [
+        "22/15",
+        "1 7/15"
+      ],
+      "hint": "Wings: 12 + 10 = 22; bottom: 5 × 3 = 15.",
+      "solutionSteps": [
+        "4×3 = 12; 2×5 = 10 → 12+10 = 22.",
+        "5 × 3 = 15 → 22/15 (1 7/15)."
+      ],
+      "targetSeconds": 9
+    },
+    {
+      "id": "ty-6",
+      "question": "3/8 + 2/5",
+      "answer": "31/40",
+      "hint": "Wings: 15 + 16 = 31; bottom: 8 × 5 = 40.",
+      "solutionSteps": [
+        "3×5 = 15; 2×8 = 16 → 15+16 = 31.",
+        "8 × 5 = 40 → 31/40."
+      ],
+      "targetSeconds": 10,
+      "acceptedAnswers": [
+        "31/40"
+      ]
+    },
+    {
+      "id": "ty-7",
+      "question": "2/3 + 3/4",
+      "answer": "17/12",
+      "acceptedAnswers": [
+        "17/12",
+        "1 5/12"
+      ],
+      "hint": "Wings: 8 + 9 = 17; bottom: 3 × 4 = 12.",
+      "solutionSteps": [
+        "2×4 = 8; 3×3 = 9 → 8+9 = 17.",
+        "3 × 4 = 12 → 17/12 (1 5/12)."
+      ],
+      "targetSeconds": 9
+    },
+    {
+      "id": "ty-8",
+      "question": "3/4 + 5/6 (simplify!)",
+      "answer": "19/12",
+      "acceptedAnswers": [
+        "19/12",
+        "38/24",
+        "1 7/12"
+      ],
+      "hint": "Wings: 18 + 20 = 38; bottom: 24 → 38/24 simplifies (÷2) to 19/12!",
+      "solutionSteps": [
+        "3×6 = 18; 5×4 = 20 → 38/24.",
+        "Divide top & bottom by 2 → 19/12 (1 7/12)."
+      ],
+      "targetSeconds": 12
+    }
+  ]
+}

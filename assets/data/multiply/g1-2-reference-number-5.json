@@ -1,0 +1,268 @@
+{
+  "id": "ch07-m1",
+  "gradeId": "g1-2",
+  "gradeLabel": "Grade 1–2",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Reference Circles",
+  "methodName": "USING 5 AS A REFERENCE NUMBER",
+  "subtitle": "Multiply small numbers like 4 × 4 and 6 × 4 with Reference (5)!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "🖐️",
+    "name": "High-Five Wiz"
+  },
+  "visualEngine": "reference-circles",
+  "jsonPath": "data/multiply/g1-2-reference-number-5.json",
+  "kidIntro": "To multiply small numbers like 3, 4, 6, and 7, put (5) as your reference number — multiplying by 5 is just ×10 then cut in half!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Set Reference (5)",
+      "description": "Write (5) to the left and draw circles above (+) or below (-).",
+      "tip": "6 is +1 above 5; 4 is -1 below 5."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Combine Crossways",
+      "description": "Follow the circle sign diagonally.",
+      "tip": "6 - 1 = 5 (or 4 + 1 = 5)."
+    },
+    {
+      "stepNumber": 3,
+      "title": "Multiply by 5 (×10 ÷ 2)",
+      "description": "Multiply your crossways number by 5.",
+      "tip": "5 × 5 = 25!"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Add or Subtract Circle Product",
+      "description": "Same signs ADD; different signs SUBTRACT!",
+      "tip": "(+1) × (-1) = -1 → 25 - 1 = 24!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "6 × 4",
+      "answer": "24",
+      "visual": {
+        "a": 6,
+        "b": 4,
+        "ref": 5,
+        "diffA": 1,
+        "diffB": -1,
+        "crossResult": 5,
+        "subtotal": 25,
+        "circleProduct": -1,
+        "finalAnswer": 24,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Use Reference (5) for 6 × 4.",
+        "6 is +1 above 5; 4 is -1 below 5.",
+        "Combine crossways: 6 − 1 = 5.",
+        "Multiply by Reference Number (5): 5 × 5 = 25!",
+        "Circles: (+1) × (-1) = -1 → 25 - 1 = 24!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use Reference (5) to solve 6 × 4!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Balloon above 6",
+            "expected": "+1",
+            "zoneHint": "6 - 5"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 4",
+            "expected": "-1",
+            "zoneHint": "4 - 5"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 5",
+            "expected": "25",
+            "zoneHint": "5 × 5"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "-1",
+            "zoneHint": "+1 × -1"
+          }
+        ],
+        "tiles": [
+          "+1",
+          "-1",
+          "25",
+          "-1",
+          "+1",
+          "20"
+        ],
+        "celebration": "High five! 25 - 1 = 24!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "4 × 4",
+      "answer": "16",
+      "visual": {
+        "a": 4,
+        "b": 4,
+        "ref": 5,
+        "diffA": -1,
+        "diffB": -1,
+        "crossResult": 3,
+        "subtotal": 15,
+        "circleProduct": 1,
+        "finalAnswer": 16,
+        "showRef": true
+      },
+      "walkthrough": [
+        "Reference (5) for 4 × 4.",
+        "Both 4s are -1 below 5.",
+        "Combine crossways: 4 − 1 = 3.",
+        "Multiply by Reference Number (5): 3 × 5 = 15!",
+        "Circles: (-1) × (-1) = +1 → 15 + 1 = 16!"
+      ],
+      "dragChallenge": {
+        "instruction": "Solve 4 × 4 using Reference (5)!",
+        "slots": [
+          {
+            "id": "diffA",
+            "label": "Circle under 4",
+            "expected": "-1",
+            "zoneHint": "4 - 5"
+          },
+          {
+            "id": "diffB",
+            "label": "Circle under 4",
+            "expected": "-1",
+            "zoneHint": "4 - 5"
+          },
+          {
+            "id": "subtotal",
+            "label": "Crossways × 5",
+            "expected": "15",
+            "zoneHint": "3 × 5"
+          },
+          {
+            "id": "prod",
+            "label": "Circle product",
+            "expected": "1",
+            "zoneHint": "1 × 1"
+          }
+        ],
+        "tiles": [
+          "-1",
+          "-1",
+          "15",
+          "1",
+          "20",
+          "2"
+        ],
+        "celebration": "Awesome! 15 + 1 = 16!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "3 × 4",
+      "answer": "12",
+      "hint": "Ref 5: -2, -1 → 2×5 = 10 + 2.",
+      "solutionSteps": [
+        "-2 and -1.",
+        "3 - 1 = 2 → ×5 = 10.",
+        "2 × 1 = 2.",
+        "10 + 2 = 12."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "12"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "3 × 3",
+      "answer": "9",
+      "hint": "Ref 5: -2, -2 → 1×5 = 5 + 4.",
+      "solutionSteps": [
+        "-2 and -2.",
+        "3 - 2 = 1 → ×5 = 5.",
+        "2 × 2 = 4.",
+        "5 + 4 = 9."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "9"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "6 × 6",
+      "answer": "36",
+      "hint": "Ref 5: +1, +1 → 7×5 = 35 + 1.",
+      "solutionSteps": [
+        "+1 and +1.",
+        "6 + 1 = 7 → ×5 = 35.",
+        "1 × 1 = 1.",
+        "35 + 1 = 36."
+      ],
+      "targetSeconds": 7,
+      "acceptedAnswers": [
+        "36"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "3 × 6",
+      "answer": "18",
+      "hint": "Ref 5: -2, +1 → 4×5 = 20 - 2.",
+      "solutionSteps": [
+        "-2 and +1.",
+        "6 - 2 = 4 → ×5 = 20.",
+        "(-2) × (+1) = -2.",
+        "20 - 2 = 18."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "18"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "3 × 7",
+      "answer": "21",
+      "hint": "Ref 5: -2, +2 → 5×5 = 25 - 4.",
+      "solutionSteps": [
+        "-2 and +2.",
+        "7 - 2 = 5 → ×5 = 25.",
+        "(-2) × (+2) = -4.",
+        "25 - 4 = 21."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "21"
+      ]
+    },
+    {
+      "id": "ty-6",
+      "question": "4 × 7",
+      "answer": "28",
+      "hint": "Ref 5: -1, +2 → 6×5 = 30 - 2.",
+      "solutionSteps": [
+        "-1 and +2.",
+        "7 - 1 = 6 → ×5 = 30.",
+        "(-1) × (+2) = -2.",
+        "30 - 2 = 28."
+      ],
+      "targetSeconds": 8,
+      "acceptedAnswers": [
+        "28"
+      ]
+    }
+  ]
+}

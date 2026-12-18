@@ -1,0 +1,222 @@
+{
+  "id": "ch18-m2",
+  "gradeId": "g4",
+  "gradeLabel": "Grade 4",
+  "operation": "add",
+  "operationLabel": "Add",
+  "topic": "Unit Fractions",
+  "methodName": "UNIT FRACTION SHORTCUT (1/a + 1/b)",
+  "subtitle": "When BOTH tops are 1: ADD the bottoms for the top, MULTIPLY the bottoms for the bottom!",
+  "difficulty": 1,
+  "badge": {
+    "icon": "✨",
+    "name": "Unit-Fraction Flash"
+  },
+  "visualEngine": "fraction-butterfly",
+  "jsonPath": "data/add/g4-unit-fraction-addition.json",
+  "kidIntro": "When BOTH fractions have a 1 on top (like 1/4 + 1/5), it’s a one-second miracle: ADD 4 + 5 for the top, MULTIPLY 4 × 5 for the bottom → 9/20!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Check Both Numerators Are 1",
+      "description": "Make sure both fractions look like 1/a + 1/b!",
+      "tip": "Like 1/4 + 1/5 or 1/3 + 1/7."
+    },
+    {
+      "stepNumber": 2,
+      "title": "ADD the Bottoms → New Top",
+      "description": "Add the two denominators together to get the numerator!",
+      "tip": "4 + 5 = 9!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "MULTIPLY the Bottoms → New Bottom",
+      "description": "Multiply the two denominators for the denominator!",
+      "tip": "4 × 5 = 20 → 9/20!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "1/4 + 1/5",
+      "answer": "9/20",
+      "visual": {
+        "op": "+",
+        "n1": 1,
+        "d1": 4,
+        "n2": 1,
+        "d2": 5,
+        "wingLeft": 5,
+        "wingRight": 4,
+        "newNum": 9,
+        "newDen": 20,
+        "finalAnswer": "9/20",
+        "shortcut": "Top: 4+5=9 | Bottom: 4×5=20"
+      },
+      "walkthrough": [
+        "Spot the shortcut! Both fractions in 1/4 + 1/5 have a 1 on top, so we only need the two bottoms: 4 and 5!",
+        "Step 1 (Top): Lift 4 and 5 up to the top and ADD them: 4 + 5 = 9!",
+        "Step 2 (Bottom): Take the exact same 4 and 5 and MULTIPLY them for the bottom: 4 × 5 = 20!",
+        "Put top over bottom — instant answer: 9/20!"
+      ],
+      "dragChallenge": {
+        "instruction": "Use the instant Unit-Fraction Shortcut on 1/4 + 1/5!",
+        "slots": [
+          {
+            "id": "bottom1",
+            "label": "First bottom",
+            "expected": "4",
+            "zoneHint": "Bottom of 1/4"
+          },
+          {
+            "id": "bottom2",
+            "label": "Second bottom",
+            "expected": "5",
+            "zoneHint": "Bottom of 1/5"
+          },
+          {
+            "id": "newNum",
+            "label": "Top (ADD: 4 + 5)",
+            "expected": "9",
+            "zoneHint": "Add bottoms"
+          },
+          {
+            "id": "newDen",
+            "label": "Bottom (MULTIPLY: 4 × 5)",
+            "expected": "20",
+            "zoneHint": "Multiply bottoms"
+          }
+        ],
+        "tiles": [
+          "4",
+          "5",
+          "9",
+          "20",
+          "2",
+          "10"
+        ],
+        "celebration": "Blink-fast! (4 + 5) / (4 × 5) = 9/20!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "1/3 + 1/7",
+      "answer": "10/21",
+      "visual": {
+        "op": "+",
+        "n1": 1,
+        "d1": 3,
+        "n2": 1,
+        "d2": 7,
+        "wingLeft": 7,
+        "wingRight": 3,
+        "newNum": 10,
+        "newDen": 21,
+        "finalAnswer": "10/21",
+        "shortcut": "Top: 3+7=10 | Bottom: 3×7=21"
+      },
+      "walkthrough": [
+        "Both tops are 1 in 1/3 + 1/7! Focus on the two bottoms: 3 and 7.",
+        "Step 1 (Top): ADD the bottoms: 3 + 7 = 10!",
+        "Step 2 (Bottom): MULTIPLY the bottoms: 3 × 7 = 21!",
+        "Put 10 over 21 — instant answer: 10/21!"
+      ],
+      "dragChallenge": {
+        "instruction": "Add bottoms for the top, multiply bottoms for the bottom: 1/3 + 1/7!",
+        "slots": [
+          {
+            "id": "bottom1",
+            "label": "First bottom",
+            "expected": "3",
+            "zoneHint": "Bottom of 1/3"
+          },
+          {
+            "id": "bottom2",
+            "label": "Second bottom",
+            "expected": "7",
+            "zoneHint": "Bottom of 1/7"
+          },
+          {
+            "id": "newNum",
+            "label": "Top (ADD: 3 + 7)",
+            "expected": "10",
+            "zoneHint": "Add bottoms"
+          },
+          {
+            "id": "newDen",
+            "label": "Bottom (MULTIPLY: 3 × 7)",
+            "expected": "21",
+            "zoneHint": "Multiply bottoms"
+          }
+        ],
+        "tiles": [
+          "3",
+          "7",
+          "10",
+          "21",
+          "4",
+          "14"
+        ],
+        "celebration": "Super fast! (3 + 7) / (3 × 7) = 10/21!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "1/4 + 1/3",
+      "answer": "7/12",
+      "hint": "Top: 4+3=7; Bottom: 4×3=12.",
+      "solutionSteps": [
+        "4 + 3 = 7.",
+        "4 × 3 = 12 → 7/12."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "7/12"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "1/5 + 1/4",
+      "answer": "9/20",
+      "hint": "Top: 5+4=9; Bottom: 5×4=20.",
+      "solutionSteps": [
+        "5 + 4 = 9.",
+        "5 × 4 = 20 → 9/20."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "9/20"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "1/3 + 1/5",
+      "answer": "8/15",
+      "hint": "Top: 3+5=8; Bottom: 3×5=15.",
+      "solutionSteps": [
+        "3 + 5 = 8.",
+        "3 × 5 = 15 → 8/15."
+      ],
+      "targetSeconds": 5,
+      "acceptedAnswers": [
+        "8/15"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "1/4 + 1/7",
+      "answer": "11/28",
+      "hint": "Top: 4+7=11; Bottom: 4×7=28.",
+      "solutionSteps": [
+        "4 + 7 = 11.",
+        "4 × 7 = 28 → 11/28."
+      ],
+      "targetSeconds": 6,
+      "acceptedAnswers": [
+        "11/28"
+      ]
+    }
+  ]
+}

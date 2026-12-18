@@ -1,0 +1,220 @@
+{
+  "id": "ch09-m2",
+  "gradeId": "g5",
+  "gradeLabel": "Grade 5",
+  "operation": "multiply",
+  "operationLabel": "Multiply",
+  "topic": "Decimal Alignment",
+  "methodName": "BEATING THE SYSTEM (THE .0 TRICK)",
+  "subtitle": "Turn 8 × 79 into 8.0 × 79 so both numbers are close to 100!",
+  "difficulty": 2,
+  "badge": {
+    "icon": "🧠",
+    "name": "System Hacker"
+  },
+  "visualEngine": "decimal-shift",
+  "jsonPath": "data/multiply/g5-beating-the-system-decimals.json",
+  "kidIntro": "Sneaky genius trick! 8 and 79 are far apart — so turn 8 into 8.0 (think 80), multiply 80 × 79 with Ref (100), then hop the decimal 1 place left!",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Add \".0\" to the Smaller Number",
+      "description": "Writing 8 as 8.0 does not change its value — it just lets you treat it as 80!",
+      "tip": "8 × 79 → 8.0 × 79 (1 decimal place!)."
+    },
+    {
+      "stepNumber": 2,
+      "title": "Use Reference (100)",
+      "description": "Now 80 and 79 are BOTH near 100! Circles: -20 and -21.",
+      "tip": "79 - 20 = 59 → 5,900. Circles: 20 × 21 = 420 → 6,320!"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Hop Back 1 Decimal Place",
+      "description": "Because we added \".0\", drop the trailing zero (1 hop left)!",
+      "tip": "6,320 → 632.0 = 632!"
+    }
+  ],
+  "examples": [
+    {
+      "id": "ex-1",
+      "problem": "8 × 79",
+      "answer": "632",
+      "visual": {
+        "factorA": "8.0",
+        "factorB": "79",
+        "wholeA": 80,
+        "wholeB": 79,
+        "wholeResult": "6320",
+        "decimalsA": 1,
+        "decimalsB": 0,
+        "totalHops": 1,
+        "finalAnswer": "632",
+        "paddedDigits": "6320",
+        "dotIndex": 3,
+        "trickNote": "Ref 100: 80(-20) × 79(-21) = 5,900 + 420 = 6,320"
+      },
+      "walkthrough": [
+        "8 and 79 don’t share a reference — beat the system by writing 8.0 × 79!",
+        "Multiply 80 × 79 with Ref (100): circles -20 and -21.",
+        "79 - 20 = 59 → 5,900. Circles: 20 × 21 = 420 → 6,320.",
+        "Hop 1 place left for the .0 → 632!"
+      ],
+      "dragChallenge": {
+        "instruction": "Beat the system on 8 × 79 using 8.0 × 79 (80 × 79 = 6,320)!",
+        "slots": [
+          {
+            "id": "hops",
+            "label": "Hops for \".0\"",
+            "expected": "1",
+            "zoneHint": "8.0 has 1 decimal place"
+          },
+          {
+            "id": "placed",
+            "label": "Final answer",
+            "expected": "632",
+            "zoneHint": "6,320 hopped 1 left"
+          }
+        ],
+        "tiles": [
+          "1",
+          "632",
+          "63.2",
+          "6320",
+          "2",
+          "642"
+        ],
+        "celebration": "System officially beaten! 8 × 79 = 632!"
+      }
+    },
+    {
+      "id": "ex-2",
+      "problem": "98 × 968",
+      "answer": "94864",
+      "visual": {
+        "factorA": "98.0",
+        "factorB": "968",
+        "wholeA": 980,
+        "wholeB": 968,
+        "wholeResult": "948640",
+        "decimalsA": 1,
+        "decimalsB": 0,
+        "totalHops": 1,
+        "finalAnswer": "94864",
+        "paddedDigits": "948640",
+        "dotIndex": 5,
+        "trickNote": "Ref 1000: 980(-20) × 968(-32) = 948,000 + 640 = 948,640"
+      },
+      "walkthrough": [
+        "Write 98 as 98.0 so we can use Reference (1,000)!",
+        "980 is -20 below 1,000; 968 is -32 below 1,000.",
+        "968 - 20 = 948 → 948,000. Circles: 20 × 32 = 640 → 948,640.",
+        "Hop 1 left → 94,864!"
+      ],
+      "dragChallenge": {
+        "instruction": "Beat the system on 98 × 968 (980 × 968 = 948,640)!",
+        "slots": [
+          {
+            "id": "hops",
+            "label": "Hops for \".0\"",
+            "expected": "1",
+            "zoneHint": "98.0 has 1 decimal"
+          },
+          {
+            "id": "placed",
+            "label": "Final answer",
+            "expected": "94864",
+            "zoneHint": "Drop the last 0!"
+          }
+        ],
+        "tiles": [
+          "1",
+          "94864",
+          "9486.4",
+          "948640",
+          "2",
+          "95864"
+        ],
+        "celebration": "Super hacker! 98 × 968 = 94,864!"
+      }
+    }
+  ],
+  "testYourself": [
+    {
+      "id": "ty-1",
+      "question": "9 × 82",
+      "answer": "738",
+      "hint": "9.0 × 82 → Ref 100: 90(-10) × 82(-18) = 7,200 + 180 = 7,380 → 738.",
+      "solutionSteps": [
+        "Write 9.0 × 82 (think 90 × 82).",
+        "Ref 100: -10 and -18.",
+        "82 - 10 = 72 → 7,200; 10 × 18 = 180 → 7,380.",
+        "Hop 1 left → 738."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "738"
+      ]
+    },
+    {
+      "id": "ty-2",
+      "question": "9 × 79",
+      "answer": "711",
+      "hint": "90(-10) × 79(-21) = 6,900 + 210 = 7,110 → 711.",
+      "solutionSteps": [
+        "90 × 79: circles -10, -21.",
+        "79 - 10 = 69 → 6,900; 10 × 21 = 210 → 7,110.",
+        "Hop 1 left → 711."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "711"
+      ]
+    },
+    {
+      "id": "ty-3",
+      "question": "9 × 77",
+      "answer": "693",
+      "hint": "90(-10) × 77(-23) = 6,700 + 230 = 6,930 → 693.",
+      "solutionSteps": [
+        "90 × 77: circles -10, -23.",
+        "77 - 10 = 67 → 6,700; 10 × 23 = 230 → 6,930.",
+        "Hop 1 left → 693."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "693"
+      ]
+    },
+    {
+      "id": "ty-4",
+      "question": "8 × 75",
+      "answer": "600",
+      "hint": "80(-20) × 75(-25) = 5,500 + 500 = 6,000 → 600.",
+      "solutionSteps": [
+        "80 × 75: circles -20, -25.",
+        "75 - 20 = 55 → 5,500; 20 × 25 = 500 → 6,000.",
+        "Hop 1 left → 600."
+      ],
+      "targetSeconds": 11,
+      "acceptedAnswers": [
+        "600"
+      ]
+    },
+    {
+      "id": "ty-5",
+      "question": "7 × 89",
+      "answer": "623",
+      "hint": "70(-30) × 89(-11) = 5,900 + 330 = 6,230 → 623.",
+      "solutionSteps": [
+        "70 × 89: circles -30, -11.",
+        "89 - 30 = 59 → 5,900; 30 × 11 = 330 → 6,230.",
+        "Hop 1 left → 623."
+      ],
+      "targetSeconds": 12,
+      "acceptedAnswers": [
+        "623"
+      ]
+    }
+  ]
+}
