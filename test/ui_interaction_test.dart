@@ -291,4 +291,47 @@ void main() {
     expect(find.textContaining('TOP'), findsOneWidget);
     expect(find.textContaining('BOTTOM'), findsOneWidget);
   });
+
+  testWidgets('KidMathKeypad solves Step-by-Step problem by tapping on-screen number keys',
+      (WidgetTester tester) async {
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+
+    final (vm, _, _) = await tester.runAsync(() async {
+      final res = await buildReadyVm();
+      final meta = res.$1.curriculum!.methods.firstWhere((m) => m.id == 'ch01-m1');
+      await res.$1.curriculumRepository.loadMethod(meta);
+      return res;
+    }) as (HomeViewModel, _SilentSpeechService, _SilentAudioService);
+    final speedMathMeta = vm.curriculum!.methods.firstWhere((m) => m.id == 'ch01-m1');
+
+    await tester.pumpWidget(
+      MaterialApp(home: MethodStudioScreen(methodMeta: speedMathMeta, homeViewModel: vm)),
+    );
+    await tester.pump(const Duration(milliseconds: 300));
+
+    // Jump to Steps tab and solve 9 × 9 using the on-screen KidMathKeypad!
+    await tester.tap(find.text('🪜 Steps'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+
+    // Step 1: 1, Step 2: 8, Step 3: 80, Step 4: 81
+    for (final digits in [
+      ['1'],
+      ['8'],
+      ['8', '0'],
+      ['8', '1'],
+    ]) {
+      for (final d in digits) {
+        await tester.tap(find.text(d).last);
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+      await tester.tap(find.text('Go! 🚀'));
+      await tester.pump(const Duration(milliseconds: 120));
+    }
+
+    expect(find.textContaining('9 × 9 = 81'), findsOneWidget);
+    expect(vm.progress.stepCompleted['ch01-m1'], isTrue);
+  });
 }

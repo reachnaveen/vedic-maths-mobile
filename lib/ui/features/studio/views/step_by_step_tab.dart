@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../../../data/models/curriculum_models.dart';
 import '../../../../domain/step_builder.dart';
+import '../../../core/app_themes.dart';
+import '../../../core/kid_math_keypad.dart';
 import '../../../core/toy_button_3d.dart';
 import '../../home/view_models/home_view_model.dart';
 
@@ -11,11 +13,13 @@ class StepByStepTab extends StatefulWidget {
     required this.method,
     required this.homeViewModel,
     required this.onCelebrate,
+    this.onNextMode,
   });
 
   final MethodDetail method;
   final HomeViewModel homeViewModel;
   final VoidCallback onCelebrate;
+  final VoidCallback? onNextMode;
 
   @override
   State<StepByStepTab> createState() => _StepByStepTabState();
@@ -65,6 +69,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
     if (_steps.isEmpty) return;
     final current = _steps[_stepIdx];
     final input = _answerCtrl.text.trim();
+    final buddy = getBuddyById(widget.homeViewModel.progress.buddyAvatar);
     if (current.check(input)) {
       _completedLog.add('✓ ${current.prompt.replaceAll('?', current.expected)}');
       _answerCtrl.clear();
@@ -81,7 +86,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
       }
     } else {
       widget.homeViewModel.audioService.playWrong();
-      setState(() => _errorMsg = 'Not quite — try again or tap 💡 Hint!');
+      setState(() => _errorMsg = '${buddy.emoji} Almost! Try again or tap 💡 Hint!');
     }
   }
 
@@ -92,6 +97,10 @@ class _StepByStepTabState extends State<StepByStepTab> {
     }
 
     final current = _steps[_stepIdx];
+    final buddy = getBuddyById(widget.homeViewModel.progress.buddyAvatar);
+    final needsFraction = current.expected.contains('/') || _exercise.question.contains('/');
+    final needsDecimal = current.expected.contains('.') || _exercise.question.contains('.');
+    final needsMinus = current.expected.startsWith('-');
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 32),
@@ -110,11 +119,17 @@ class _StepByStepTabState extends State<StepByStepTab> {
                     setState(() => _loadExercise(i));
                   },
                   child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+                    padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 8),
                     decoration: BoxDecoration(
-                      color: active ? const Color(0xFF7C3AED) : Colors.white,
+                      gradient: active
+                          ? const LinearGradient(colors: [Color(0xFF7C3AED), Color(0xFFEC4899)])
+                          : null,
+                      color: active ? null : Colors.white,
                       borderRadius: BorderRadius.circular(18),
-                      border: Border.all(color: const Color(0xFFC4B5FD), width: 2),
+                      border: Border.all(
+                        color: active ? Colors.white : const Color(0xFFC4B5FD),
+                        width: 2,
+                      ),
                     ),
                     child: Text(
                       'Q${i + 1}',
@@ -136,23 +151,56 @@ class _StepByStepTabState extends State<StepByStepTab> {
           decoration: BoxDecoration(
             color: Colors.white,
             borderRadius: BorderRadius.circular(28),
-            border: Border.all(color: const Color(0xFFC4B5FD), width: 3),
+            border: Border.all(color: const Color(0xFFE879F9), width: 3.5),
+            boxShadow: [
+              BoxShadow(
+                color: const Color(0xFFA855F7).withValues(alpha: 0.35),
+                blurRadius: 18,
+                offset: const Offset(0, 6),
+              ),
+            ],
           ),
           child: Column(
             children: [
+              // Visual segmented step progress bar
+              Row(
+                children: List.generate(_steps.length, (i) {
+                  final done = _exerciseDone || i < _stepIdx;
+                  final active = !_exerciseDone && i == _stepIdx;
+                  return Expanded(
+                    child: AnimatedContainer(
+                      duration: const Duration(milliseconds: 220),
+                      margin: EdgeInsets.only(right: i + 1 < _steps.length ? 6 : 0),
+                      height: 8,
+                      decoration: BoxDecoration(
+                        gradient: active
+                            ? const LinearGradient(
+                                colors: [Color(0xFF7C3AED), Color(0xFFEC4899)],
+                              )
+                            : null,
+                        color: done
+                            ? const Color(0xFF10B981)
+                            : (active ? null : const Color(0xFFE2E8F0)),
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                    ),
+                  );
+                }),
+              ),
+              const SizedBox(height: 12),
               Text(
                 'Solve Step by Step',
                 style: GoogleFonts.nunito(
-                  fontSize: 12,
+                  fontSize: 12.5,
                   fontWeight: FontWeight.w900,
                   color: const Color(0xFF7C3AED),
                 ),
               ),
-              const SizedBox(height: 4),
+              const SizedBox(height: 2),
               Text(
                 _exercise.question,
                 style: GoogleFonts.fredoka(
-                  fontSize: 34,
+                  fontSize: 36,
                   fontWeight: FontWeight.w700,
                   color: const Color(0xFF0F172A),
                 ),
@@ -191,7 +239,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
                 ),
 
               if (_exerciseDone) ...[
-                const Text('🏆', style: TextStyle(fontSize: 52)),
+                Text('${buddy.emoji} 🏆', style: const TextStyle(fontSize: 50)),
                 const SizedBox(height: 6),
                 Text(
                   'Awesome! ${_exercise.question} = ${_exercise.answer}!',
@@ -211,15 +259,35 @@ class _StepByStepTabState extends State<StepByStepTab> {
                       _loadExercise((_exerciseIdx + 1) % widget.method.testYourself.length);
                     });
                   },
-                  child: Text(
-                    'Next Problem 🚀',
-                    style: GoogleFonts.fredoka(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                      color: Colors.white,
+                  child: Center(
+                    child: Text(
+                      'Next Problem 🚀',
+                      style: GoogleFonts.fredoka(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white,
+                      ),
                     ),
                   ),
                 ),
+                if (widget.onNextMode != null) ...[
+                  const SizedBox(height: 10),
+                  ToyButton3D(
+                    gradient: const [Color(0xFFF59E0B), Color(0xFFEC4899)],
+                    shadowColor: const Color(0xFFBE185D),
+                    onTap: widget.onNextMode,
+                    child: Center(
+                      child: Text(
+                        '🏆 Ready for the Quiz!',
+                        style: GoogleFonts.fredoka(
+                          fontSize: 15.5,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
               ] else ...[
                 // Active micro-step prompt
                 Container(
@@ -232,6 +300,8 @@ class _StepByStepTabState extends State<StepByStepTab> {
                   ),
                   child: Row(
                     children: [
+                      Text(buddy.emoji, style: const TextStyle(fontSize: 24)),
+                      const SizedBox(width: 8),
                       Expanded(
                         child: Text(
                           'Step ${_stepIdx + 1}/${_steps.length}: ${current.prompt}',
@@ -243,6 +313,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
                         ),
                       ),
                       IconButton(
+                        tooltip: 'Read step aloud',
                         icon: const Icon(Icons.volume_up_rounded, color: Color(0xFF7C3AED)),
                         onPressed: () => widget.homeViewModel.speechService.speak(current.voiceLine),
                       ),
@@ -261,10 +332,19 @@ class _StepByStepTabState extends State<StepByStepTab> {
                           signed: true,
                         ),
                         textAlign: TextAlign.center,
-                        style: GoogleFonts.fredoka(fontSize: 24, fontWeight: FontWeight.w700),
+                        style: GoogleFonts.fredoka(
+                          fontSize: 24,
+                          fontWeight: FontWeight.w700,
+                          color: const Color(0xFF0F172A),
+                        ),
                         onSubmitted: (_) => _checkStep(),
                         decoration: InputDecoration(
-                          hintText: 'Type answer...',
+                          hintText: 'Tap numbers below...',
+                          hintStyle: GoogleFonts.nunito(
+                            fontSize: 15,
+                            fontWeight: FontWeight.w700,
+                            color: const Color(0xFF94A3B8),
+                          ),
                           filled: true,
                           fillColor: const Color(0xFFF8FAFC),
                           border: OutlineInputBorder(
@@ -278,7 +358,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
                     ToyButton3D(
                       gradient: const [Color(0xFF10B981), Color(0xFF14B8A6)],
                       shadowColor: const Color(0xFF0F766E),
-                      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15),
+                      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 15),
                       onTap: _checkStep,
                       child: Text(
                         'Check ✓',
@@ -293,19 +373,41 @@ class _StepByStepTabState extends State<StepByStepTab> {
                 ),
 
                 if (_errorMsg != null)
-                  Padding(
-                    padding: const EdgeInsets.only(top: 10),
+                  Container(
+                    width: double.infinity,
+                    margin: const EdgeInsets.only(top: 10),
+                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                    decoration: BoxDecoration(
+                      color: const Color(0xFFFFF1F2),
+                      borderRadius: BorderRadius.circular(14),
+                      border: Border.all(color: const Color(0xFFFDA4AF)),
+                    ),
                     child: Text(
                       _errorMsg!,
+                      textAlign: TextAlign.center,
                       style: GoogleFonts.nunito(
                         fontSize: 13.5,
                         fontWeight: FontWeight.w800,
-                        color: const Color(0xFFE11D48),
+                        color: const Color(0xFFBE123C),
                       ),
                     ),
                   ),
 
-                const SizedBox(height: 10),
+                const SizedBox(height: 12),
+
+                // Kid-friendly on-screen number pad
+                KidMathKeypad(
+                  controller: _answerCtrl,
+                  onSubmit: _checkStep,
+                  onKeyTap: () {
+                    if (_errorMsg != null) setState(() => _errorMsg = null);
+                  },
+                  showFraction: needsFraction,
+                  showDecimal: needsDecimal,
+                  showMinus: needsMinus,
+                ),
+
+                const SizedBox(height: 8),
                 TextButton.icon(
                   onPressed: () {
                     widget.homeViewModel.audioService.playPop();
@@ -315,7 +417,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
                   label: Text(
                     _showHint ? 'Hide Hint' : 'Need a Hint?',
                     style: GoogleFonts.fredoka(
-                      fontSize: 14,
+                      fontSize: 14.5,
                       fontWeight: FontWeight.w600,
                       color: const Color(0xFFB45309),
                     ),
@@ -329,6 +431,7 @@ class _StepByStepTabState extends State<StepByStepTab> {
                     decoration: BoxDecoration(
                       color: const Color(0xFFFEF3C7),
                       borderRadius: BorderRadius.circular(14),
+                      border: Border.all(color: const Color(0xFFFCD34D)),
                     ),
                     child: Text(
                       '💡 ${current.hint}',

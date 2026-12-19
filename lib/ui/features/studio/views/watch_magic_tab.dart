@@ -2,6 +2,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../../../data/models/curriculum_models.dart';
+import '../../../core/app_themes.dart';
 import '../../../core/toy_button_3d.dart';
 import '../../home/view_models/home_view_model.dart';
 
@@ -10,10 +11,12 @@ class WatchMagicTab extends StatefulWidget {
     super.key,
     required this.method,
     required this.homeViewModel,
+    this.onNextMode,
   });
 
   final MethodDetail method;
   final HomeViewModel homeViewModel;
+  final VoidCallback? onNextMode;
 
   @override
   State<WatchMagicTab> createState() => _WatchMagicTabState();
@@ -95,6 +98,7 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
     }
 
     final voiceOn = widget.homeViewModel.progress.voiceEnabled;
+    final buddy = getBuddyById(widget.homeViewModel.progress.buddyAvatar);
     final isLast = _stepIdx == _walkthrough.length - 1;
 
     return ListView(
@@ -155,11 +159,11 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
           decoration: BoxDecoration(
             color: Colors.white,
             borderRadius: BorderRadius.circular(28),
-            border: Border.all(color: const Color(0xFF7DD3FC), width: 3),
+            border: Border.all(color: const Color(0xFF00D4FF), width: 3.5),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withValues(alpha: 0.08),
-                blurRadius: 14,
+                color: const Color(0xFF00D4FF).withValues(alpha: 0.35),
+                blurRadius: 18,
                 offset: const Offset(0, 6),
               ),
             ],
@@ -222,47 +226,100 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
                   ),
                 ],
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 10),
+
+              // Tappable Step Progress Pips
+              Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: List.generate(_walkthrough.length, (i) {
+                  final active = i == _stepIdx;
+                  final passed = i < _stepIdx;
+                  return GestureDetector(
+                    onTap: () {
+                      _timer?.cancel();
+                      setState(() => _isPlaying = false);
+                      _goToStep(i);
+                    },
+                    child: AnimatedContainer(
+                      duration: const Duration(milliseconds: 200),
+                      margin: const EdgeInsets.symmetric(horizontal: 4),
+                      width: active ? 26 : 10,
+                      height: 10,
+                      decoration: BoxDecoration(
+                        gradient: active
+                            ? const LinearGradient(
+                                colors: [Color(0xFF7C3AED), Color(0xFFEC4899)],
+                              )
+                            : null,
+                        color: active
+                            ? null
+                            : (passed ? const Color(0xFF34D399) : const Color(0xFFE2E8F0)),
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                    ),
+                  );
+                }),
+              ),
+              const SizedBox(height: 14),
 
               // Dynamic Visual Stage Renderer
               _buildVisualStage(),
               const SizedBox(height: 16),
 
-              // Animated Speech Bubble Explanation
-              AnimatedSwitcher(
-                duration: const Duration(milliseconds: 280),
-                child: Container(
-                  key: ValueKey('$_exampleIdx-$_stepIdx'),
-                  width: double.infinity,
-                  padding: const EdgeInsets.all(14),
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: isLast
-                          ? const [Color(0xFFFEF3C7), Color(0xFFDCFCE7)]
-                          : const [Color(0xFFF0F9FF), Color(0xFFF5F3FF)],
+              // Animated Speech Bubble Explanation (tap to re-read aloud!)
+              GestureDetector(
+                onTap: () {
+                  widget.homeViewModel.speechService.speak(_walkthrough[_stepIdx]);
+                },
+                child: AnimatedSwitcher(
+                  duration: const Duration(milliseconds: 280),
+                  child: Container(
+                    key: ValueKey('$_exampleIdx-$_stepIdx'),
+                    width: double.infinity,
+                    padding: const EdgeInsets.all(14),
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        colors: isLast
+                            ? const [Color(0xFFFEF3C7), Color(0xFFDCFCE7)]
+                            : const [Color(0xFFF0F9FF), Color(0xFFF5F3FF)],
+                      ),
+                      borderRadius: BorderRadius.circular(20),
+                      border: Border.all(
+                        color: isLast ? const Color(0xFFF59E0B) : const Color(0xFFBAE6FD),
+                        width: 2,
+                      ),
                     ),
-                    borderRadius: BorderRadius.circular(20),
-                    border: Border.all(
-                      color: isLast ? const Color(0xFFF59E0B) : const Color(0xFFBAE6FD),
-                      width: 2,
-                    ),
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(isLast ? '🎉' : '🦉', style: const TextStyle(fontSize: 26)),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          _walkthrough[_stepIdx],
-                          style: GoogleFonts.nunito(
-                            fontSize: 15.5,
-                            fontWeight: FontWeight.w800,
-                            color: const Color(0xFF0F172A),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(isLast ? '🎉' : buddy.emoji, style: const TextStyle(fontSize: 28)),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                _walkthrough[_stepIdx],
+                                style: GoogleFonts.nunito(
+                                  fontSize: 15.5,
+                                  fontWeight: FontWeight.w800,
+                                  color: const Color(0xFF0F172A),
+                                ),
+                              ),
+                              const SizedBox(height: 3),
+                              Text(
+                                '🔊 Tap bubble to hear ${buddy.name} again',
+                                style: GoogleFonts.nunito(
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w800,
+                                  color: const Color(0xFF64748B),
+                                ),
+                              ),
+                            ],
                           ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -295,14 +352,18 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
                             color: Colors.white,
                           ),
                           const SizedBox(width: 6),
-                          Text(
-                            _isPlaying
-                                ? 'Pause Magic'
-                                : (isLast ? 'Replay Magic' : 'Auto-Play'),
-                            style: GoogleFonts.fredoka(
-                              fontSize: 15.5,
-                              fontWeight: FontWeight.w700,
-                              color: Colors.white,
+                          Flexible(
+                            child: Text(
+                              _isPlaying
+                                  ? 'Pause Magic'
+                                  : (isLast ? 'Replay Magic' : 'Auto-Play'),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: GoogleFonts.fredoka(
+                                fontSize: 15.5,
+                                fontWeight: FontWeight.w700,
+                                color: Colors.white,
+                              ),
                             ),
                           ),
                         ],
@@ -321,6 +382,26 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
                   ),
                 ],
               ),
+              if (isLast && widget.onNextMode != null) ...[
+                const SizedBox(height: 12),
+                ToyButton3D(
+                  gradient: const [Color(0xFFF59E0B), Color(0xFFEC4899)],
+                  shadowColor: const Color(0xFFBE185D),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 11),
+                  onTap: widget.onNextMode,
+                  child: Center(
+                    child: Text(
+                      '🧩 Try Drag & Build!',
+                      textAlign: TextAlign.center,
+                      style: GoogleFonts.fredoka(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ),
+                ),
+              ],
             ],
           ),
         ),

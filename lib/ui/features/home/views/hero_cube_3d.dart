@@ -305,38 +305,43 @@ class _Cube3DPainter extends CustomPainter {
           ..strokeJoin = StrokeJoin.round,
       );
 
-      // Draw crisp math symbol centered on face
-      final center = Offset(
-        (p0.dx + p1.dx + p2.dx + p3.dx) / 4,
-        (p0.dy + p1.dy + p2.dy + p3.dy) / 4,
-      );
-      final tp = TextPainter(
-        text: TextSpan(
-          text: face.symbol,
-          style: const TextStyle(
-            fontSize: 30,
-            fontWeight: FontWeight.w900,
-            color: Colors.white,
-            shadows: [Shadow(color: Colors.black26, blurRadius: 4, offset: Offset(0, 2))],
+      // Draw crisp math symbol centered on face (clipped cleanly to face polygon)
+      if (cross > 2000) {
+        canvas.save();
+        canvas.clipPath(path);
+        final center = Offset(
+          (p0.dx + p1.dx + p2.dx + p3.dx) / 4,
+          (p0.dy + p1.dy + p2.dy + p3.dy) / 4,
+        );
+        final tp = TextPainter(
+          text: TextSpan(
+            text: face.symbol,
+            style: const TextStyle(
+              fontSize: 30,
+              fontWeight: FontWeight.w900,
+              color: Colors.white,
+              shadows: [Shadow(color: Colors.black26, blurRadius: 4, offset: Offset(0, 2))],
+            ),
           ),
-        ),
-        textDirection: TextDirection.ltr,
-      )..layout();
-      tp.paint(canvas, center - Offset(tp.width / 2, tp.height / 2 + 4));
+          textDirection: TextDirection.ltr,
+        )..layout();
+        tp.paint(canvas, center - Offset(tp.width / 2, tp.height / 2 + 4));
 
-      final lbl = TextPainter(
-        text: TextSpan(
-          text: face.label,
-          style: const TextStyle(
-            fontSize: 8.5,
-            fontWeight: FontWeight.w900,
-            letterSpacing: 0.8,
-            color: Colors.white,
+        final lbl = TextPainter(
+          text: TextSpan(
+            text: face.label,
+            style: const TextStyle(
+              fontSize: 8.5,
+              fontWeight: FontWeight.w900,
+              letterSpacing: 0.8,
+              color: Colors.white,
+            ),
           ),
-        ),
-        textDirection: TextDirection.ltr,
-      )..layout();
-      lbl.paint(canvas, center + Offset(-lbl.width / 2, 13));
+          textDirection: TextDirection.ltr,
+        )..layout();
+        lbl.paint(canvas, center + Offset(-lbl.width / 2, 13));
+        canvas.restore();
+      }
     }
   }
 

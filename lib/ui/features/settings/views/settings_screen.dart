@@ -147,6 +147,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
                                         ),
                                       ),
                                     ),
+                                    if (selected)
+                                      Container(
+                                        padding: const EdgeInsets.all(2),
+                                        decoration: const BoxDecoration(
+                                          color: Color(0xFF7C3AED),
+                                          shape: BoxShape.circle,
+                                        ),
+                                        child: const Icon(
+                                          Icons.check_rounded,
+                                          size: 14,
+                                          color: Colors.white,
+                                        ),
+                                      ),
                                   ],
                                 ),
                               ),
@@ -416,9 +429,11 @@ class _CrayonColorRow extends StatelessWidget {
             final active = c.colorValue == selectedColor;
             return GestureDetector(
               onTap: () => onPick(c.colorValue),
-              child: Container(
-                width: 36,
-                height: 36,
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 160),
+                width: 42,
+                height: 42,
+                alignment: Alignment.center,
                 decoration: BoxDecoration(
                   color: Color(c.colorValue),
                   shape: BoxShape.circle,
@@ -426,7 +441,18 @@ class _CrayonColorRow extends StatelessWidget {
                     color: active ? const Color(0xFF7C3AED) : const Color(0xFF94A3B8),
                     width: active ? 3.5 : 1.5,
                   ),
+                  boxShadow: active
+                      ? [
+                          BoxShadow(
+                            color: const Color(0xFF7C3AED).withValues(alpha: 0.3),
+                            blurRadius: 6,
+                          ),
+                        ]
+                      : null,
                 ),
+                child: active
+                    ? const Icon(Icons.check_rounded, size: 20, color: Color(0xFF5B21B6))
+                    : null,
               ),
             );
           }).toList(),
