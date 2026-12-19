@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="speed_math_adventure"
+        android:label="Speed Math Adventure"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

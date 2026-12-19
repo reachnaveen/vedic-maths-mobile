@@ -9,6 +9,7 @@ import 'ui/features/home/views/adventure_map_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  GoogleFonts.config.allowRuntimeFetching = false;
   runApp(const SpeedMathAdventureApp());
 }
 
