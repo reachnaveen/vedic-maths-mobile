@@ -45,6 +45,15 @@ class _StepByStepTabState extends State<StepByStepTab> {
   }
 
   @override
+  void didUpdateWidget(covariant StepByStepTab oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.method.id != widget.method.id ||
+        oldWidget.method.testYourself.length != widget.method.testYourself.length) {
+      _loadExercise(0);
+    }
+  }
+
+  @override
   void dispose() {
     _answerCtrl.dispose();
     super.dispose();

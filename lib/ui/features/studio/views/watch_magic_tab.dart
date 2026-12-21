@@ -40,6 +40,19 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
   }
 
   @override
+  void didUpdateWidget(covariant WatchMagicTab oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.method.id != widget.method.id ||
+        oldWidget.method.examples.length != widget.method.examples.length) {
+      _timer?.cancel();
+      _isPlaying = false;
+      _exampleIdx = 0;
+      _stepIdx = 0;
+      _speakCurrentStep();
+    }
+  }
+
+  @override
   void dispose() {
     _timer?.cancel();
     widget.homeViewModel.speechService.stop();
@@ -47,6 +60,7 @@ class _WatchMagicTabState extends State<WatchMagicTab> {
   }
 
   void _speakCurrentStep() {
+    if (widget.method.examples.isEmpty) return;
     if (!widget.homeViewModel.progress.voiceEnabled) return;
     widget.homeViewModel.speechService.speak(_walkthrough[_stepIdx]);
   }
